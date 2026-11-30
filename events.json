@@ -1,11 +1,68 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T21:43:42+03:00",
-    "sources_checked": 10,
-    "total_events": 1,
+    "updated_at": "2026-11-30T22:15:28+03:00",
+    "sources_checked": 15,
+    "total_events": 13,
     "status": "live"
   },
   "events": [
+    {
+      "id": "tg-1d6ac0953393",
+      "title": "4 ДЕКАБРЯ | OllO",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "4 ДЕКАБРЯ | OllO\nВечеринка команды OllO в RNDM. Хедлайнеры вечера SOFIA RODINA и ROMA PTASHENKO, гость из Ростова-на-Дону MISHKA (ЛКМ) и PAVEL VOLKOV. Остальную часть лайнапа играют резиденты OllO: техно, транс, грув, электро.\nROMA PTASHENKO\nSOFIA RODINA\nMISHKA | ЛКМ\nPAVEL VOLKOV\nSHISHKOVA\nEBN\nSARATSUKERMAN\nWI:T\nTAGIN\nSTAS KALISTA\nНачало: 22:00\nБилеты\nollo.ticketscloud.org",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/510",
+      "ticket_url": "https://ollo.ticketscloud.org/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-4764baf3847a",
+      "title": "В декабре — на рейв с Лироем из The Prodigy",
+      "date": "2026-12-04",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "В декабре — на рейв с Лироем из The Prodigy\n🔥\nRAVERS CON — новый фестиваль электронной музыки от создателей\nProdigy Con\n. Хедлайнер —\nLeeroy Thornhill\n(ex-The Prodigy), специальный гость —\nLady Waks\nи еще\n20\nартистов!\n9 часов музыки, несколько танцполов, брейкбит, драм-н-бейс и рейв-гимны трех десятилетий.\n📍\n4 декабря — Санкт-Петербург, SOUND\n📍\n5 декабря — Москва, DEX\nПервый уикенд зимы, две столицы, один рейв!\n🎟\nБилеты и лайнап\nВнимание - в пятницу, 20.11, произойдет подорожание билетов. Успевайте купить сегодня дешевле!",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4921",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-ca9af0094ceb",
+      "title": "5 ДЕКАБРЯ | VOLYA",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "5 ДЕКАБРЯ | VOLYA\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша первая дебютная вечеринка! наш последний яркий подарок в уходящем году.»\nAPOLLINARIS\nHORNY B2B VASILII VOLCHOK\nKATSURA\nLAVIA\nSTEPAN BORIN\nVASI RAVE\nVOLCHIY VOY\nНачало: 23:00\nБилеты\nflat.audio/tickets/1002870",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/511",
+      "ticket_url": "",
+      "is_demo": false
+    },
     {
       "id": "tg-9990ab91da7e",
       "title": "GRIM PILLARS",
@@ -25,6 +82,179 @@
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7397",
       "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-63e444cff918",
+      "title": "Dash Berlin выступит в Москве 12 декабря",
+      "date": "2026-12-12",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Dash Berlin выступит в Москве 12 декабря\n12 декабря в Atmosphere Moscow выступит Dash Berlin — один из главных артистов золотой эпохи вокального транса. Автор хитов Waiting, Till the Sky Falls Down и Man On The Run, три года подряд входивший в мировой Top 10 DJ Mag, представит сет из музыки, определившей звучание глобальной транс-сцены. Выступление Dash Berlin в Москве состоится при участии международного музыкального лейбла Effective Records и агентства Sagrado.\nЗа именем Dash Berlin стоит Джеффри Суториус — диджей и продюсер из Гааги, прев…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4937",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-bd58b6244646",
+      "title": "PRIVATE PERSONS X — ПЕРВАЯ ВОЛНА АРТИСТОВ",
+      "date": "2026-12-12",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Industrial"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "PRIVATE PERSONS X — ПЕРВАЯ ВОЛНА АРТИСТОВ\n12 декабря,\nDEX\nНачинаем раскрывать состав юбилейного события в честь 10-летия PRIVATE PERSONS.\nВ первой волне — резиденты лейбла, с которыми тесно связана его история. LOCKED CLUB, чьи первые пластинки выходили на PRIVATE PERSONS, основатель лейбла HESPERMEN и RLGN, стоявший у истоков Forever Punk. Вместе с ними — LOVE OBJECT, соединяющие в своей музыке электронику, постпанк и EBM, и ANY ACT, работающие на пересечении разных направлений электронной музыки. Дополнят состав POIMA — давние друзья и сор…",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1826",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-330a981e90c9",
+      "title": "PRIVATE PERSONS X — ВТОРАЯ ВОЛНА АРТИСТОВ",
+      "date": "2026-12-12",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Hardcore"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "PRIVATE PERSONS X — ВТОРАЯ ВОЛНА АРТИСТОВ\n12 декабря,\nDEX\nПродолжаем знакомить с составом артистов юбилейного события PRIVATE PERSONS.\nВо второй волне —\nElcore & NИMB\n, представители отечественной хардкор-сцены, которые возвращаются в DEX после успешного выступления на хэллоуинской вечеринке DEX[TER]. Вместе с ними — резиденты нашего лейбла\nAPO, Guinta и ADY\n. Из Санкт-Петербурга к празднованию десятилетия присоединится\nNapirelly\n— резидент К-30 и наша давняя подруга.\nВторая волна артистов события:\nElcore & NИMB\nAPO\nGuinta\nADY\nNapirelly\nБиле…",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1835",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-5ee20d3b63e1",
+      "title": "СКОТОБОЙНЯ × GALAXYDROME ft.",
+      "date": "2026-12-18",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Hardcore"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "СКОТОБОЙНЯ × GALAXYDROME ft.\n#INTERNETGHETTO\n18 декабря в DEX объединятся три промо с разным музыкальным характером. Специальный гость — Миюки Омура из Японии, основательница лейбла perfecteducation.hardcore и одна из ярких представительниц хардкор-сцены.\nВ карусели подробнее знакомим с каждым из трёх объединений и рассказываем, что готовим на 18 декабря.\nВсе ранее приобретённые билеты действительны на новую дату. Оформить возврат можно через Timepad.\nБилеты —\nDEXCLUB.NET",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1816",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-6919c1ed88f0",
+      "title": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I",
+      "date": "2026-12-19",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 400,
+      "price_text": "от 400 ₽",
+      "bpm": "",
+      "description": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I\nЭто больше, чем вечеринка — это встреча ветеранов сибирского рейва!\nØmnia Promo Group - организаторы с богатым фестивальным опытом, безупречным музыкальным вкусом и глубоким пониманием настоящей андеграунд-культуры.\nЧто будет:\nTRANCE от twilight до hi-tech\nDRUM & BASS на виниле\nФлюрный дизайн\nДемократичный бар\nPoi-performance\nВстречаемся в новом уютном заведении в самом центре города — месте, где качественный звук, правильный дизайн и особая атмосфера создадут идеальные условия для музыкального п…",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/2979",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-9b5bebe789ca",
+      "title": "Вторая часть отчета с WODB: Levels. Его главные герои - вы!",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Вторая часть отчета с WODB: Levels. Его главные герои - вы!\nДо встречи 27 февраля на Neuropunk: Project Leviathan\n🐙\nПолный отчет\nпо ссылке\n📸\n:\nLPNKV\n,\nKHANEEFIVE\n,\nDMalyy\nБилеты на Нейропанк:\ndrum.ru",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22468",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-0dbbe5c86499",
+      "title": "Главный рейв страны - 27 февраля! Neuropunk в VK Stadium",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Главный рейв страны - 27 февраля! Neuropunk в VK Stadium\nБилеты:\ndrum.ru",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22479",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-58ae9809854e",
+      "title": "Neuropunk — 27 февраля в VK Stadium!",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "🔥\nNeuropunk — 27 февраля в VK Stadium!\nБессмертный Numb в бэк-ту-бэке от Nuwei и Puchman на прошедшем Neuropunk Festival в Москве!\nЖдем новую пачку ремиксов на хиты от хэдлайнеров грядущего фестиваля 27 февраля!\nБилеты:\ndrum.ru",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22491",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-50f55b1c3476",
+      "title": "Zardonic & Coppa — Lose Control",
+      "date": "2027-03-12",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "🇻🇪\n🏴󠁧󠁢󠁥󠁮󠁧󠁿\nZardonic & Coppa — Lose Control\nВсеми любимый Zardonic представил новый сингл Lose Control. На фит залетел MC Coppa, зачитав про актуальную проблему цифрового контроля и зависимости общества от технологий и AI.\nПолучился интересный микс из нейрофанка, агрессивных барабанов и социального комментария. Послушать его можно в\nVK\nи на\nдругих площадках\n.\n🔥\nА 12 марта 2027 года Zardonic выпустит новый альбом —\nDIGICIDE\n. Ждете? Предзаказ\nуже доступен\n. Можно даже винил забрать!",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22486",
+      "ticket_url": "",
       "is_demo": false
     }
   ]
