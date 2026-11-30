@@ -1,32 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T21:18:19+03:00",
-    "sources_checked": 8,
-    "total_events": 3,
+    "updated_at": "2026-11-30T21:43:42+03:00",
+    "sources_checked": 10,
+    "total_events": 1,
     "status": "live"
   },
   "events": [
     {
-      "id": "tg-87fc218f51ba",
-      "title": "дайджест релизов и новостей от system 108",
-      "date": "2026-12-04",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "❗️\nдайджест релизов и новостей от system 108\nвышедшие релизы:\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nKito Jempere, Lovvlovver — 思考気雲 (System 108 mix\n)\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nBADGRUB, KACCETA — KAIFAVAI\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\njuravlove — Citi Boy\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nTAPENIGHT — а что дальше\n?\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nприду во сне — 12 часов\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nненастье! — 5 минут\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nSwetsi — angels\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nПРИТТИ ПИКЛЗ — НА ПОЛ\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nАндрей Катиков, ВИА Мужчины — Бэйби\nсвежие новости:\n-\nподкаст от HOLYMOLLY\n-\nплейлист обновил Jéeby\n-\nищите резиден…",
-      "source_channel": "@system108",
-      "source_url": "https://t.me/system108/14698",
-      "ticket_url": "https://band.link/system_108_mix",
-      "is_demo": false
-    },
-    {
-      "id": "tg-9fb888006b17",
+      "id": "tg-9990ab91da7e",
       "title": "GRIM PILLARS",
       "date": "2026-12-11",
       "time": "23:00",
@@ -43,27 +24,6 @@
       "description": "Дуэт\nGRIM PILLARS\nна премьерном сете вгонит тяжелые сваи во второй танцпол\nMONAS✚ERIO SEASON 2026 CLOSING\n!\n11 декабря ожидаем премьерный сет\nGRIM PILLARS\n– совместного проекта нашего резидента MRAC и исполнительницы SAYNASTYA из нижегородской техно-формации Creptonit. Артисты впервые отыграли дуэтом на 13-летии Monasterio в апреле. Тогда общая эстетика переросла в нечто большее, чем просто диджей-сет.\nGRIM PILLARS\n– столкновение сакрального и первобытного, ужаса и черного юмора, напряжения и хаоса. Темная мистика, хоррор и искаженная реальн…",
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7397",
-      "ticket_url": "https://monasterio.moscow/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-5cdb2794b6f9",
-      "title": "Голос нового техно-индастриала",
-      "date": "2026-12-11",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Hard Techno",
-        "Industrial",
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Голос нового техно-индастриала\nPALLAH\nпрозвучит на второй сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n.\nПсевдоним российского артиста закрепился в обиходе международной хардтехно-сцены, впитавшей последние записи\nPALLAH,\nвключая релизы на Sacred Court — лейбле SNTS. Композиции продюсера звучат в сетах гегемонов жанра на Blackworks, Verknipt и Awakenings. На столь яркий карьерный спринт повлиял лайв исполнителя на 12-летии Monasterio. Выпущенный в рамках подкаста Monasterio Chamber #321, он стал его визитной карточкой — час агрессивного хардтехно и…",
-      "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7401",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     }
