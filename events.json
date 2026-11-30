@@ -1,135 +1,71 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T19:00:00+03:00",
-    "sources_checked": 0,
-    "total_events": 6,
-    "status": "starter_demo"
+    "updated_at": "2026-11-30T21:18:19+03:00",
+    "sources_checked": 8,
+    "total_events": 3,
+    "status": "live"
   },
   "events": [
     {
-      "id": "demo-1",
-      "title": "MONASTERIO NIGHT // HARD INDUSTRIAL",
+      "id": "tg-87fc218f51ba",
+      "title": "дайджест релизов и новостей от system 108",
       "date": "2026-12-04",
-      "time": "23:55",
-      "club": "ARMA",
-      "metro": "Дубровка",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "❗️\nдайджест релизов и новостей от system 108\nвышедшие релизы:\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nKito Jempere, Lovvlovver — 思考気雲 (System 108 mix\n)\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nBADGRUB, KACCETA — KAIFAVAI\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\njuravlove — Citi Boy\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nTAPENIGHT — а что дальше\n?\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nприду во сне — 12 часов\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nненастье! — 5 минут\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nSwetsi — angels\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nПРИТТИ ПИКЛЗ — НА ПОЛ\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\n🧩\nАндрей Катиков, ВИА Мужчины — Бэйби\nсвежие новости:\n-\nподкаст от HOLYMOLLY\n-\nплейлист обновил Jéeby\n-\nищите резиден…",
+      "source_channel": "@system108",
+      "source_url": "https://t.me/system108/14698",
+      "ticket_url": "https://band.link/system_108_mix",
+      "is_demo": false
+    },
+    {
+      "id": "tg-9fb888006b17",
+      "title": "GRIM PILLARS",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
         "Hard Techno",
         "Industrial",
-        "Schranz"
-      ],
-      "price": 1800,
-      "price_text": "от 1 800 ₽",
-      "bpm": "150–160 BPM",
-      "description": "Стартовая демо-карточка. Как только запустишь автообновление в GitHub Actions (вкладка Actions → Update Rave Events → Run workflow), сюда автоматически подтянутся свежие посты из твоих Telegram-каналов.",
-      "source_channel": "demo",
-      "source_url": "https://t.me/",
-      "ticket_url": "",
-      "is_demo": true
-    },
-    {
-      "id": "demo-2",
-      "title": "SCHRANZ & GABBER SYSTEM // WAREHOUSE",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Schranz",
-        "Gabber",
-        "Uptempo"
-      ],
-      "price": 1500,
-      "price_text": "от 1 500 ₽",
-      "bpm": "165–190 BPM",
-      "description": "Две сцены тяжелой электроники: от индустриального шранца до раннего габбера и аптемпо. (Демо-событие — заменится автоматически после первого запуска парсера).",
-      "source_channel": "demo",
-      "source_url": "https://t.me/",
-      "ticket_url": "",
-      "is_demo": true
-    },
-    {
-      "id": "demo-3",
-      "title": "NEUROFUNK MASSIVE // SUB PRESSURE",
-      "date": "2026-12-11",
-      "time": "23:00",
-      "club": "PRAVDA",
-      "metro": "Нагатинская",
-      "genres": [
-        "Drum & Bass",
         "Rave"
       ],
-      "price": 1400,
-      "price_text": "от 1 400 ₽",
-      "bpm": "174 BPM",
-      "description": "Мощный саб-бас, нейрофанк и дарксайд до самого утра. (Демо-событие — заменится после запуска автообновления).",
-      "source_channel": "demo",
-      "source_url": "https://t.me/",
-      "ticket_url": "",
-      "is_demo": true
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Дуэт\nGRIM PILLARS\nна премьерном сете вгонит тяжелые сваи во второй танцпол\nMONAS✚ERIO SEASON 2026 CLOSING\n!\n11 декабря ожидаем премьерный сет\nGRIM PILLARS\n– совместного проекта нашего резидента MRAC и исполнительницы SAYNASTYA из нижегородской техно-формации Creptonit. Артисты впервые отыграли дуэтом на 13-летии Monasterio в апреле. Тогда общая эстетика переросла в нечто большее, чем просто диджей-сет.\nGRIM PILLARS\n– столкновение сакрального и первобытного, ужаса и черного юмора, напряжения и хаоса. Темная мистика, хоррор и искаженная реальн…",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7397",
+      "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
     },
     {
-      "id": "demo-4",
-      "title": "ACID OVERDRIVE // 303 RITUAL",
-      "date": "2026-12-12",
-      "time": "23:30",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Acid",
-        "Hard Techno"
-      ],
-      "price": 1200,
-      "price_text": "от 1 200 ₽",
-      "bpm": "145–155 BPM",
-      "description": "Кислотные линии TB-303 и жесткая прямая бочка в камерной атмосфере. (Демо-событие).",
-      "source_channel": "demo",
-      "source_url": "https://t.me/",
-      "ticket_url": "",
-      "is_demo": true
-    },
-    {
-      "id": "demo-5",
-      "title": "HARDCORE PROTOCOL // 180+ BPM",
-      "date": "2026-12-19",
-      "time": "23:55",
-      "club": "VK Stadium",
-      "metro": "Сокол",
-      "genres": [
-        "Hardcore",
-        "Uptempo",
-        "Gabber"
-      ],
-      "price": 2200,
-      "price_text": "от 2 200 ₽",
-      "bpm": "180–200 BPM",
-      "description": "Большой зимний рейв с усиленным светом и лазерным шоу. (Демо-событие).",
-      "source_channel": "demo",
-      "source_url": "https://t.me/",
-      "ticket_url": "",
-      "is_demo": true
-    },
-    {
-      "id": "demo-6",
-      "title": "NEW YEAR RAVE MARATHON // 24H",
-      "date": "2026-12-31",
+      "id": "tg-5cdb2794b6f9",
+      "title": "Голос нового техно-индастриала",
+      "date": "2026-12-11",
       "time": "23:00",
-      "club": "ARMA",
-      "metro": "Дубровка",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
         "Hard Techno",
-        "Rave",
-        "Acid",
-        "Industrial"
+        "Industrial",
+        "Rave"
       ],
-      "price": 3000,
-      "price_text": "от 3 000 ₽",
-      "bpm": "140–160 BPM",
-      "description": "Новогодний марафон на нескольких танцполах до вечера 1 января. (Демо-событие).",
-      "source_channel": "demo",
-      "source_url": "https://t.me/",
-      "ticket_url": "",
-      "is_demo": true
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Голос нового техно-индастриала\nPALLAH\nпрозвучит на второй сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n.\nПсевдоним российского артиста закрепился в обиходе международной хардтехно-сцены, впитавшей последние записи\nPALLAH,\nвключая релизы на Sacred Court — лейбле SNTS. Композиции продюсера звучат в сетах гегемонов жанра на Blackworks, Verknipt и Awakenings. На столь яркий карьерный спринт повлиял лайв исполнителя на 12-летии Monasterio. Выпущенный в рамках подкаста Monasterio Chamber #321, он стал его визитной карточкой — час агрессивного хардтехно и…",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7401",
+      "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
     }
   ]
 }
