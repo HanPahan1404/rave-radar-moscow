@@ -1,0 +1,40 @@
+name: Update Rave Events
+
+on:
+  schedule:
+    # Каждый день в 10:00 по Москве (07:00 UTC)
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Rave Radar scraper
+        run: python scraper.py
+
+      - name: Commit and push updated events.json
+        run: |
+          git config --local user.name "Rave Radar Bot"
+          git config --local user.email "bot@raveradar.local"
+          git add events.json
+          if git diff --staged --quiet; then
+            echo "No changes in events.json"
+          else
+            git commit -m "chore: auto-update Moscow rave events"
+            git push
+          fi
