@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "updated_at": "2026-11-30T19:00:00+03:00",
+    "sources_checked": 0,
+    "total_events": 6,
+    "status": "starter_demo"
+  },
+  "events": [
+    {
+      "id": "demo-1",
+      "title": "MONASTERIO NIGHT // HARD INDUSTRIAL",
+      "date": "2026-12-04",
+      "time": "23:55",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Hard Techno",
+        "Industrial",
+        "Schranz"
+      ],
+      "price": 1800,
+      "price_text": "от 1 800 ₽",
+      "bpm": "150–160 BPM",
+      "description": "Стартовая демо-карточка. Как только запустишь автообновление в GitHub Actions (вкладка Actions → Update Rave Events → Run workflow), сюда автоматически подтянутся свежие посты из твоих Telegram-каналов.",
+      "source_channel": "demo",
+      "source_url": "https://t.me/",
+      "ticket_url": "",
+      "is_demo": true
+    },
+    {
+      "id": "demo-2",
+      "title": "SCHRANZ & GABBER SYSTEM // WAREHOUSE",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Schranz",
+        "Gabber",
+        "Uptempo"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "165–190 BPM",
+      "description": "Две сцены тяжелой электроники: от индустриального шранца до раннего габбера и аптемпо. (Демо-событие — заменится автоматически после первого запуска парсера).",
+      "source_channel": "demo",
+      "source_url": "https://t.me/",
+      "ticket_url": "",
+      "is_demo": true
+    },
+    {
+      "id": "demo-3",
+      "title": "NEUROFUNK MASSIVE // SUB PRESSURE",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "PRAVDA",
+      "metro": "Нагатинская",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 1400,
+      "price_text": "от 1 400 ₽",
+      "bpm": "174 BPM",
+      "description": "Мощный саб-бас, нейрофанк и дарксайд до самого утра. (Демо-событие — заменится после запуска автообновления).",
+      "source_channel": "demo",
+      "source_url": "https://t.me/",
+      "ticket_url": "",
+      "is_demo": true
+    },
+    {
+      "id": "demo-4",
+      "title": "ACID OVERDRIVE // 303 RITUAL",
+      "date": "2026-12-12",
+      "time": "23:30",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Acid",
+        "Hard Techno"
+      ],
+      "price": 1200,
+      "price_text": "от 1 200 ₽",
+      "bpm": "145–155 BPM",
+      "description": "Кислотные линии TB-303 и жесткая прямая бочка в камерной атмосфере. (Демо-событие).",
+      "source_channel": "demo",
+      "source_url": "https://t.me/",
+      "ticket_url": "",
+      "is_demo": true
+    },
+    {
+      "id": "demo-5",
+      "title": "HARDCORE PROTOCOL // 180+ BPM",
+      "date": "2026-12-19",
+      "time": "23:55",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Hardcore",
+        "Uptempo",
+        "Gabber"
+      ],
+      "price": 2200,
+      "price_text": "от 2 200 ₽",
+      "bpm": "180–200 BPM",
+      "description": "Большой зимний рейв с усиленным светом и лазерным шоу. (Демо-событие).",
+      "source_channel": "demo",
+      "source_url": "https://t.me/",
+      "ticket_url": "",
+      "is_demo": true
+    },
+    {
+      "id": "demo-6",
+      "title": "NEW YEAR RAVE MARATHON // 24H",
+      "date": "2026-12-31",
+      "time": "23:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Hard Techno",
+        "Rave",
+        "Acid",
+        "Industrial"
+      ],
+      "price": 3000,
+      "price_text": "от 3 000 ₽",
+      "bpm": "140–160 BPM",
+      "description": "Новогодний марафон на нескольких танцполах до вечера 1 января. (Демо-событие).",
+      "source_channel": "demo",
+      "source_url": "https://t.me/",
+      "ticket_url": "",
+      "is_demo": true
+    }
+  ]
+}

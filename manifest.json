@@ -1,0 +1,26 @@
+{
+  "name": "RAVE RADAR // MSK",
+  "short_name": "RAVE RADAR",
+  "description": "Автообновляемая афиша рейвов, хард-техно, шранца, габбера и драм-н-бэйса в Москве",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070709",
+  "theme_color": "#070709",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070709" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="RAVE RADAR" />
+  <title>RAVE RADAR // MSK</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <style>
+    :root {
+      --bg: #070709;
+      --bg-card: #101015;
+      --bg-card-hover: #16161e;
+      --border: #22222d;
+      --text: #f3f3f7;
+      --muted: #8b8b9e;
+      --lime: #ccff00;
+      --lime-dim: rgba(204, 255, 0, 0.12);
+      --crimson: #ff2a5f;
+      --crimson-dim: rgba(255, 42, 95, 0.14);
+      --radius: 14px;
+      --mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      min-height: 100dvh;
+      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(204, 255, 0, 0.06), transparent 40%),
+        radial-gradient(circle at 90% 10%, rgba(255, 42, 95, 0.06), transparent 36%);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(7, 7, 9, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding-top: env(safe-area-inset-top);
+    }
+
+    .header-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pulse-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 12px var(--lime);
+      animation: pulse 2s infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .brand-title {
+      font-family: var(--mono);
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.06em;
+    }
+
+    .brand-title span { color: var(--lime); }
+
+    .brand-sub {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.15s ease;
+    }
+
+    .btn:active { transform: scale(0.97); }
+    .btn:hover { border-color: #3a3a4a; background: var(--bg-card-hover); }
+
+    .btn-primary {
+      background: var(--lime);
+      color: #070709;
+      border-color: var(--lime);
+      font-weight: 800;
+    }
+
+    .btn-primary:hover { background: #dcff4d; border-color: #dcff4d; }
+
+    /* Search & Controls */
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+      margin-bottom: 18px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-input:focus { border-color: var(--lime); }
+
+    .select-sort {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .tabs-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .tabs-scroll::-webkit-scrollbar { display: none; }
+
+    .chip {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s ease;
+    }
+
+    .chip.active {
+      background: var(--lime-dim);
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .chip.crimson.active {
+      background: var(--crimson-dim);
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+
+    /* Status banner */
+    .status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .status-bar strong { color: var(--text); }
+
+    /* Date groups */
+    .date-group { margin-bottom: 26px; }
+
+    .date-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border);
+      font-family: var(--mono);
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .date-header .day-label { color: var(--lime); font-weight: 700; }
+    .date-header .countdown { color: var(--muted); font-size: 11.5px; }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+
+    /* Event Card */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      border-color: #3b3b4d;
+      transform: translateY(-2px);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .card-meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .badge {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: #1a1a24;
+      color: var(--text);
+      border: 1px solid #2b2b38;
+    }
+
+    .badge-bpm { color: var(--lime); border-color: rgba(204, 255, 0, 0.3); }
+    .badge-demo { color: #ffae00; border-color: rgba(255, 174, 0, 0.35); background: rgba(255, 174, 0, 0.08); }
+
+    .fav-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 20px;
+      cursor: pointer;
+      padding: 2px 4px;
+      line-height: 1;
+    }
+
+    .fav-btn.is-fav { color: var(--crimson); }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.28;
+      margin: 0;
+    }
+
+    .card-venue {
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .card-venue strong { color: var(--text); }
+
+    .genres-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .genre-pill {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--lime-dim);
+      color: var(--lime);
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 12px;
+    }
+
+    .price-tag { color: var(--text); font-weight: 700; }
+    .source-tag { color: var(--muted); font-size: 11px; }
+
+    /* Empty state */
+    .empty-state {
+      text-align: center;
+      padding: 48px 20px;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    @media (min-width: 640px) {
+      .modal-backdrop { align-items: center; }
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 560px;
+      max-height: 88dvh;
+      overflow-y: auto;
+      background: #111117;
+      border: 1px solid #2d2d3b;
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .modal-close {
+      background: #1c1c26;
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .modal-desc {
+      white-space: pre-wrap;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: #d4d4e0;
+      background: #0a0a0f;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin: 14px 0;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .modal-actions a, .modal-actions button {
+      text-decoration: none;
+      justify-content: center;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .form-field label {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .form-field input, .form-field textarea {
+      background: #09090d;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: var(--sans);
+      outline: none;
+    }
+
+    .form-field textarea { min-height: 120px; resize: vertical; }
+    .form-field input:focus, .form-field textarea:focus { border-color: var(--lime); }
+
+    .toast {
+      position: fixed;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--lime);
+      color: #070709;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 10px 16px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: 0.22s ease;
+      z-index: 90;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* PWA Install Banner */
+    #installBanner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      background: var(--lime-dim);
+      border: 1px solid rgba(204, 255, 0, 0.35);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="pulse-dot"></div>
+      <div>
+        <div class="brand-title">RAVE RADAR <span>// MSK</span></div>
+        <div class="brand-sub" id="updatedLabel">Загрузка базы...</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn" id="refreshBtn" title="Обновить афишу">↻</button>
+      <button class="btn btn-primary" id="openAddBtn">+ Добавить</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div id="installBanner">
+    <span>📲 Установи <strong>RAVE RADAR</strong> на экран телефона как приложение</span>
+    <button class="btn btn-primary" id="installBtn">Установить</button>
+  </div>
+
+  <section class="controls">
+    <div class="search-row">
+      <input
+        type="search"
+        id="searchInput"
+        class="search-input"
+        placeholder="Поиск: клуб, диджей, стиль, метро..."
+      />
+      <select id="sortSelect" class="select-sort">
+        <option value="date">Сначала ближайшие</option>
+        <option value="price">Сначала дешевле</option>
+      </select>
+    </div>
+
+    <div class="tabs-scroll" id="periodTabs">
+      <button class="chip active" data-period="all">Все даты</button>
+      <button class="chip" data-period="weekend">Эти выходные</button>
+      <button class="chip" data-period="week">Ближайшие 7 дней</button>
+      <button class="chip crimson" data-period="fav">♥ Избранное (<span id="favCount">0</span>)</button>
+      <button class="chip" id="budgetToggle">До 2 000 ₽</button>
+    </div>
+
+    <div class="tabs-scroll" id="genreTabs">
+      <button class="chip active" data-genre="ALL">Все стили</button>
+      <button class="chip" data-genre="Hard Techno">Hard Techno</button>
+      <button class="chip" data-genre="Schranz">Schranz</button>
+      <button class="chip" data-genre="Gabber">Gabber</button>
+      <button class="chip" data-genre="Uptempo">Uptempo</button>
+      <button class="chip" data-genre="Hardcore">Hardcore</button>
+      <button class="chip" data-genre="Drum & Bass">Drum & Bass</button>
+      <button class="chip" data-genre="Industrial">Industrial</button>
+      <button class="chip" data-genre="Acid">Acid</button>
+      <button class="chip" data-genre="Rave">Rave</button>
+    </div>
+  </section>
+
+  <div class="status-bar" id="statusBar">
+    <span>Показано: <strong id="visibleCount">0</strong></span>
+    <span id="feedModeLabel">Режим: автобаза</span>
+  </div>
+
+  <div id="eventsContainer"></div>
+</main>
+
+<!-- Event Detail Modal -->
+<div class="modal-backdrop" id="detailModal">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <div class="card-meta-badges" id="mBadges" style="margin-bottom:8px;"></div>
+        <h2 id="mTitle" style="margin:0; font-size:19px;"></h2>
+      </div>
+      <button class="modal-close" id="closeDetailBtn">✕</button>
+    </div>
+    <div id="mVenue" style="color:var(--muted); font-size:13.5px; margin-bottom:10px;"></div>
+    <div class="genres-row" id="mGenres"></div>
+    <div class="modal-desc" id="mDesc"></div>
+    <div class="modal-actions" id="mActions"></div>
+  </div>
+</div>
+
+<!-- Add Event Modal -->
+<div class="modal-backdrop" id="addModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 style="margin:0; font-size:18px;">⚡ Добавить рейв из поста</h2>
+      <button class="modal-close" id="closeAddBtn">✕</button>
+    </div>
+    <p style="font-size:13px; color:var(--muted); margin-top:0;">
+      Вставь текст любого анонса из Telegram — приложение само вытащит дату, клуб, стиль и цену (сохранится у тебя на устройстве).
+    </p>
+    <div class="form-field">
+      <label>ТЕКСТ АНОНСА</label>
+      <textarea id="rawPostInput" placeholder="Например: 18 декабря в 23:55 — HARD TECHNO & SCHRANZ NIGHT в клубе DEX, билеты от 1500₽..."></textarea>
+    </div>
+    <div class="form-field">
+      <label>ССЫЛКА НА ПОСТ / БИЛЕТЫ (НЕОБЯЗАТЕЛЬНО)</label>
+      <input type="url" id="rawLinkInput" placeholder="https://t.me/..." />
+    </div>
+    <div style="display:flex; gap:8px; justify-content:flex-end;">
+      <button class="btn" id="clearCustomBtn" style="margin-right:auto; color:var(--crimson);">Сбросить мои</button>
+      <button class="btn btn-primary" id="parseAndAddBtn">Распознать и добавить</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  const FAV_KEY = 'rave_radar_favs_v1';
+  const CUSTOM_KEY = 'rave_radar_custom_v1';
+
+  let remoteEvents = [];
+  let customEvents = JSON.parse(localStorage.getItem(CUSTOM_KEY) || '[]');
+  let favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]'));
+
+  const state = {
+    period: 'all',
+    genre: 'ALL',
+    budgetOnly: false,
+    search: '',
+    sort: 'date'
+  };
+
+  const els = {
+    container: document.getElementById('eventsContainer'),
+    updatedLabel: document.getElementById('updatedLabel'),
+    visibleCount: document.getElementById('visibleCount'),
+    feedModeLabel: document.getElementById('feedModeLabel'),
+    favCount: document.getElementById('favCount'),
+    searchInput: document.getElementById('searchInput'),
+    sortSelect: document.getElementById('sortSelect'),
+    budgetToggle: document.getElementById('budgetToggle'),
+    detailModal: document.getElementById('detailModal'),
+    addModal: document.getElementById('addModal'),
+    toast: document.getElementById('toast')
+  };
+
+  function showToast(msg) {
+    els.toast.textContent = msg;
+    els.toast.classList.add('show');
+    setTimeout(() => els.toast.classList.remove('show'), 2200);
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function getTodayISO() {
+    const now = new Date();
+    const msk = new Date(now.toLocaleString('en-US', { timeZone: 'Europe/Moscow' }));
+    const y = msk.getFullYear();
+    const m = String(msk.getMonth() + 1).padStart(2, '0');
+    const d = String(msk.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
+  function parseDateISO(iso) {
+    const [y, m, d] = iso.split('-').map(Number);
+    return new Date(y, m - 1, d);
+  }
+
+  function formatDateHeader(iso) {
+    const dt = parseDateISO(iso);
+    const days = ['ВС', 'ПН', 'ВТ', 'СР', 'ЧТ', 'ПТ', 'СБ'];
+    const months = [
+      'ЯНВАРЯ', 'ФЕВРАЛЯ', 'МАРТА', 'АПРЕЛЯ', 'МАЯ', 'ИЮНЯ',
+      'ИЮЛЯ', 'АВГУСТА', 'СЕНТЯБРЯ', 'ОКТЯБРЯ', 'НОЯБРЯ', 'ДЕКАБРЯ'
+    ];
+    const label = `${days[dt.getDay()]}, ${dt.getDate()} ${months[dt.getMonth()]}`;
+
+    const today = parseDateISO(getTodayISO());
+    const diff = Math.round((dt - today) / 86400000);
+    let countdown = '';
+    if (diff < 0) countdown = 'ПРОШЛО';
+    else if (diff === 0) countdown = 'СЕГОДНЯ НОЧЬЮ 🔥';
+    else if (diff === 1) countdown = 'ЗАВТРА';
+    else countdown = `ЧЕРЕЗ ${diff} ДН.`;
+
+    return { label, countdown };
+  }
+
+  function isThisWeekend(iso) {
+    const dt = parseDateISO(iso);
+    const today = parseDateISO(getTodayISO());
+    const diff = Math.round((dt - today) / 86400000);
+    const dow = dt.getDay();
+    return diff >= 0 && diff <= 6 && (dow === 5 || dow === 6 || dow === 0);
+  }
+
+  function isWithinDays(iso, maxDays) {
+    const dt = parseDateISO(iso);
+    const today = parseDateISO(getTodayISO());
+    const diff = Math.round((dt - today) / 86400000);
+    return diff >= 0 && diff <= maxDays;
+  }
+
+  function getAllEvents() {
+    return [...remoteEvents, ...customEvents];
+  }
+
+  function saveFavs() {
+    localStorage.setItem(FAV_KEY, JSON.stringify([...favs]));
+    els.favCount.textContent = favs.size;
+  }
+
+  function toggleFav(id, e) {
+    if (e) e.stopPropagation();
+    if (favs.has(id)) {
+      favs.delete(id);
+      showToast('Убрано из избранного');
+    } else {
+      favs.add(id);
+      showToast('Сохранено в избранное ♥');
+    }
+    saveFavs();
+    render();
+  }
+
+  function render() {
+    saveFavs();
+    const q = state.search.trim().toLowerCase();
+    let list = getAllEvents().filter((ev) => {
+      if (state.period === 'fav' && !favs.has(ev.id)) return false;
+      if (state.period === 'weekend' && !isThisWeekend(ev.date)) return false;
+      if (state.period === 'week' && !isWithinDays(ev.date, 7)) return false;
+      if (state.genre !== 'ALL' && !(ev.genres || []).includes(state.genre)) return false;
+      if (state.budgetOnly && (ev.price === null || ev.price === undefined || ev.price > 2000)) return false;
+      if (q) {
+        const hay = `${ev.title} ${ev.club} ${ev.metro} ${(ev.genres || []).join(' ')} ${ev.description}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (state.sort === 'price') {
+      list.sort((a, b) => (a.price ?? 999999) - (b.price ?? 999999));
+    } else {
+      list.sort((a, b) => `${a.date} ${a.time || ''}`.localeCompare(`${b.date} ${b.time || ''}`));
+    }
+
+    els.visibleCount.textContent = list.length;
+
+    if (!list.length) {
+      els.container.innerHTML = `
+        <div class="empty-state">
+          <div style="font-size:28px; margin-bottom:8px;">📡</div>
+          <div style="font-weight:700; color:var(--text); margin-bottom:6px;">По этим фильтрам пока тихо</div>
+          <div style="font-size:13px;">Сбрось фильтры или добавь анонс вручную кнопкой «+ Добавить».</div>
+        </div>`;
+      return;
+    }
+
+    // Group by date
+    const groups = new Map();
+    for (const ev of list) {
+      if (!groups.has(ev.date)) groups.set(ev.date, []);
+      groups.get(ev.date).push(ev);
+    }
+
+    let html = '';
+    for (const [dateIso, items] of groups.entries()) {
+      const { label, countdown } = formatDateHeader(dateIso);
+      html += `<section class="date-group">
+        <div class="date-header">
+          <span class="day-label">${label}</span>
+          <span class="countdown">${countdown}</span>
+        </div>
+        <div class="cards-grid">
+          ${items.map((ev) => {
+            const isFav = favs.has(ev.id);
+            return `
+              <article class="card" data-id="${escapeHtml(ev.id)}">
+                <div class="card-top">
+                  <div class="card-meta-badges">
+                    <span class="badge">🕒 ${escapeHtml(ev.time || '23:00')}</span>
+                    ${ev.bpm ? `<span class="badge badge-bpm">${escapeHtml(ev.bpm)}</span>` : ''}
+                    ${ev.is_demo ? `<span class="badge badge-demo">DEMO</span>` : ''}
+                  </div>
+                  <button class="fav-btn ${isFav ? 'is-fav' : ''}" data-fav="${escapeHtml(ev.id)}" aria-label="Избранное">
+                    ${isFav ? '♥' : '♡'}
+                  </button>
+                </div>
+                <h3 class="card-title">${escapeHtml(ev.title)}</h3>
+                <div class="card-venue">
+                  <strong>${escapeHtml(ev.club)}</strong>
+                  ${ev.metro ? `<span>• м. ${escapeHtml(ev.metro)}</span>` : ''}
+                </div>
+                <div class="genres-row">
+                  ${(ev.genres || []).map(g => `<span class="genre-pill">${escapeHtml(g)}</span>`).join('')}
+                </div>
+                <div class="card-footer">
+                  <span class="price-tag">${escapeHtml(ev.price_text || 'Уточнять')}</span>
+                  <span class="source-tag">${escapeHtml(ev.source_channel || 'локально')}</span>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </section>`;
+    }
+
+    els.container.innerHTML = html;
+
+    els.container.querySelectorAll('.card').forEach((card) => {
+      card.addEventListener('click', () => openDetail(card.dataset.id));
+    });
+    els.container.querySelectorAll('.fav-btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => toggleFav(btn.dataset.fav, e));
+    });
+  }
+
+  function makeGoogleCalendarUrl(ev) {
+    const startDate = ev.date.replace(/-/g, '');
+    const [hh, mm] = (ev.time || '23:00').split(':');
+    const start = `${startDate}T${hh}${mm}00`;
+    const dt = parseDateISO(ev.date);
+    dt.setDate(dt.getDate() + 1);
+    const endY = dt.getFullYear();
+    const endM = String(dt.getMonth() + 1).padStart(2, '0');
+    const endD = String(dt.getDate()).padStart(2, '0');
+    const end = `${endY}${endM}${endD}T060000`;
+    const params = new URLSearchParams({
+      action: 'TEMPLATE',
+      text: `${ev.title} @ ${ev.club}`,
+      dates: `${start}/${end}`,
+      details: `${ev.description || ''}\n${ev.source_url || ''}`,
+      location: `${ev.club}, Москва`
+    });
+    return `https://calendar.google.com/calendar/render?${params.toString()}`;
+  }
+
+  function openDetail(id) {
+    const ev = getAllEvents().find((x) => x.id === id);
+    if (!ev) return;
+
+    const { label } = formatDateHeader(ev.date);
+    document.getElementById('mBadges').innerHTML = `
+      <span class="badge">${label} • ${escapeHtml(ev.time || '23:00')}</span>
+      ${ev.bpm ? `<span class="badge badge-bpm">${escapeHtml(ev.bpm)}</span>` : ''}
+      <span class="badge">${escapeHtml(ev.price_text || 'Уточнять')}</span>
+    `;
+    document.getElementById('mTitle').textContent = ev.title;
+    document.getElementById('mVenue').innerHTML = `📍 <strong>${escapeHtml(ev.club)}</strong> ${ev.metro ? `• м. ${escapeHtml(ev.metro)}` : ''}`;
+    document.getElementById('mGenres').innerHTML = (ev.genres || []).map(g => `<span class="genre-pill">${escapeHtml(g)}</span>`).join('');
+    document.getElementById('mDesc').textContent = ev.description || 'Описание отсутствует.';
+
+    const mapsUrl = `https://yandex.ru/maps/?text=${encodeURIComponent(ev.club + ' Москва')}`;
+    const calUrl = makeGoogleCalendarUrl(ev);
+    const targetUrl = ev.ticket_url || ev.source_url;
+
+    document.getElementById('mActions').innerHTML = `
+      ${targetUrl && targetUrl !== 'https://t.me/' ? `<a class="btn btn-primary" href="${escapeHtml(targetUrl)}" target="_blank" rel="noopener">🎟 Источник / Билеты</a>` : `<button class="btn btn-primary" id="copyInviteBtnPrimary">📋 Позвать друзей</button>`}
+      <a class="btn" href="${mapsUrl}" target="_blank" rel="noopener">🗺 Яндекс Карты</a>
+      <a class="btn" href="${calUrl}" target="_blank" rel="noopener">📅 В календарь</a>
+      <button class="btn" id="copyInviteBtn">🔗 Скопировать анонс</button>
+    `;
+
+    const copyHandler = () => {
+      const msg = `🔥 ${ev.title}\n📅 ${label} в ${ev.time || '23:00'}\n📍 ${ev.club} (м. ${ev.metro || 'Москва'})\n💸 ${ev.price_text || 'Уточнять'}${targetUrl && targetUrl !== 'https://t.me/' ? '\n🔗 ' + targetUrl : ''}`;
+      navigator.clipboard?.writeText(msg).then(() => showToast('Анонс скопирован!'));
+    };
+
+    document.getElementById('copyInviteBtn')?.addEventListener('click', copyHandler);
+    document.getElementById('copyInviteBtnPrimary')?.addEventListener('click', copyHandler);
+
+    els.detailModal.classList.add('open');
+  }
+
+  async function loadEvents(manual = false) {
+    try {
+      const res = await fetch(`./events.json?v=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      remoteEvents = Array.isArray(data.events) ? data.events : [];
+
+      if (data.meta?.updated_at) {
+        const dt = new Date(data.meta.updated_at);
+        const formatted = dt.toLocaleString('ru-RU', {
+          day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'
+        });
+        els.updatedLabel.textContent = `Обновлено: ${formatted}`;
+      } else {
+        els.updatedLabel.textContent = 'База загружена';
+      }
+
+      if (data.meta?.status === 'starter_demo') {
+        els.feedModeLabel.textContent = 'Стартовое демо • запусти GitHub Actions';
+      } else {
+        els.feedModeLabel.textContent = `LIVE • каналов: ${data.meta?.sources_checked || 0}`;
+      }
+
+      if (manual) showToast('Афиша обновлена');
+    } catch (err) {
+      els.updatedLabel.textContent = 'Офлайн-режим';
+      if (manual) showToast('Не удалось загрузить events.json');
+    }
+    render();
+  }
+
+  // Client-side smart post parser
+  function parseRawPost(text, link) {
+    const low = text.toLowerCase();
+    const now = new Date();
+    const months = {
+      'январ': 1, 'феврал': 2, 'март': 3, 'апрел': 4, 'ма': 5, 'июн': 6,
+      'июл': 7, 'август': 8, 'сентябр': 9, 'октябр': 10, 'ноябр': 11, 'декабр': 12
+    };
+
+    let dateIso = getTodayISO();
+    const mRu = low.match(/\b(\d{1,2})\s+(январ[яь]|феврал[яь]|март[а]?|апрел[яь]|ма[яй]|июн[яь]|июл[яь]|август[а]?|сентябр[яь]|октябр[яь]|ноябр[яь]|декабр[яь])/);
+    const mNum = low.match(/\b(\d{1,2})[./](\d{1,2})(?:[./](20\d{2}))?\b/);
+    if (mRu) {
+      const d = Number(mRu[1]);
+      let m = 1;
+      for (const [k, v] of Object.entries(months)) if (mRu[2].startsWith(k)) m = v;
+      let y = now.getFullYear();
+      if (now.getMonth() + 1 >= 10 && m <= 4) y += 1;
+      dateIso = `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    } else if (mNum) {
+      const d = Number(mNum[1]), m = Number(mNum[2]);
+      let y = mNum[3] ? Number(mNum[3]) : now.getFullYear();
+      if (!mNum[3] && now.getMonth() + 1 >= 10 && m <= 4) y += 1;
+      dateIso = `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    }
+
+    const clubs = [
+      ['ARMA', 'Дубровка', /arma|арма|mutabor|мутабор/i],
+      ['DEX', 'Волгоградский проспект', /\bdex\b|декс/i],
+      ['RNDM', 'Курская', /\brndm\b/i],
+      ['PRAVDA', 'Нагатинская', /pravda|правда/i],
+      ['VK Stadium', 'Сокол', /stadium|стадиум/i],
+      ['Gazgolder', 'Курская', /gazgolder|газгольдер/i],
+      ['ДК Кристалл', 'Площадь Ильича', /кристалл/i]
+    ];
+    let club = 'Москва', metro = 'Москва';
+    for (const [c, m, rx] of clubs) {
+      if (rx.test(text)) { club = c; metro = m; break; }
+    }
+
+    const genreMap = [
+      ['Hard Techno', /hard\s*-?\s*techno|хард\s*-?\s*техно/i],
+      ['Schranz', /schranz|шранц/i],
+      ['Gabber', /gabber|габбер/i],
+      ['Uptempo', /uptempo|аптемпо/i],
+      ['Hardcore', /hardcore|хардкор/i],
+      ['Drum & Bass', /drum|dnb|драм|нейрофанк|neurofunk/i],
+      ['Industrial', /industrial|индастриал/i],
+      ['Acid', /acid|эйсид|303/i],
+      ['Rave', /rave|рейв|техно|techno/i]
+    ];
+    const genres = genreMap.filter(([, rx]) => rx.test(text)).map(([g]) => g);
+    if (!genres.length) genres.push('Rave');
+
+    const timeM = text.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
+    const bpmM = text.match(/\b(\d{3}(?:\s*[-–]\s*\d{3})?)\s*bpm\b/i);
+    const priceM = low.match(/(\d{3,5})\s*(?:₽|руб|р\b)/);
+    const price = priceM ? Number(priceM[1]) : null;
+    const firstLine = (text.split('\n').map(s => s.trim()).find(s => s.length > 4) || `RAVE @ ${club}`).slice(0, 72);
+
+    return {
+      id: 'local-' + Date.now(),
+      title: firstLine,
+      date: dateIso,
+      time: timeM ? `${timeM[1].padStart(2, '0')}:${timeM[2]}` : '23:00',
+      club,
+      metro,
+      genres,
+      price,
+      price_text: price ? `от ${price.toLocaleString('ru-RU')} ₽` : 'Уточнять',
+      bpm: bpmM ? `${bpmM[1]} BPM` : '',
+      description: text.trim(),
+      source_channel: 'добавлено вручную',
+      source_url: link || '',
+      ticket_url: link || '',
+      is_demo: false
+    };
+  }
+
+  // Event listeners
+  document.querySelectorAll('#periodTabs [data-period]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#periodTabs [data-period]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.period = btn.dataset.period;
+      render();
+    });
+  });
+
+  document.querySelectorAll('#genreTabs [data-genre]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#genreTabs [data-genre]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.genre = btn.dataset.genre;
+      render();
+    });
+  });
+
+  els.budgetToggle.addEventListener('click', () => {
+    state.budgetOnly = !state.budgetOnly;
+    els.budgetToggle.classList.toggle('active', state.budgetOnly);
+    render();
+  });
+
+  els.searchInput.addEventListener('input', (e) => {
+    state.search = e.target.value;
+    render();
+  });
+
+  els.sortSelect.addEventListener('change', (e) => {
+    state.sort = e.target.value;
+    render();
+  });
+
+  document.getElementById('refreshBtn').addEventListener('click', () => loadEvents(true));
+  document.getElementById('closeDetailBtn').addEventListener('click', () => els.detailModal.classList.remove('open'));
+  els.detailModal.addEventListener('click', (e) => { if (e.target === els.detailModal) els.detailModal.classList.remove('open'); });
+
+  document.getElementById('openAddBtn').addEventListener('click', () => els.addModal.classList.add('open'));
+  document.getElementById('closeAddBtn').addEventListener('click', () => els.addModal.classList.remove('open'));
+  els.addModal.addEventListener('click', (e) => { if (e.target === els.addModal) els.addModal.classList.remove('open'); });
+
+  document.getElementById('parseAndAddBtn').addEventListener('click', () => {
+    const raw = document.getElementById('rawPostInput').value.trim();
+    const link = document.getElementById('rawLinkInput').value.trim();
+    if (raw.length < 6) {
+      showToast('Вставь текст анонса');
+      return;
+    }
+    const ev = parseRawPost(raw, link);
+    customEvents.push(ev);
+    localStorage.setItem(CUSTOM_KEY, JSON.stringify(customEvents));
+    document.getElementById('rawPostInput').value = '';
+    document.getElementById('rawLinkInput').value = '';
+    els.addModal.classList.remove('open');
+    showToast('Рейв добавлен в расписание ⚡');
+    render();
+  });
+
+  document.getElementById('clearCustomBtn').addEventListener('click', () => {
+    customEvents = [];
+    localStorage.removeItem(CUSTOM_KEY);
+    els.addModal.classList.remove('open');
+    showToast('Локальные события очищены');
+    render();
+  });
+
+  // PWA Service Worker + Install Prompt
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+
+  let deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    document.getElementById('installBanner').style.display = 'flex';
+  });
+
+  document.getElementById('installBtn').addEventListener('click', async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice;
+    deferredPrompt = null;
+    document.getElementById('installBanner').style.display = 'none';
+  });
+
+  loadEvents(false);
+</script>
+</body>
+</html>
