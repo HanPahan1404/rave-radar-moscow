@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T13:50:52+03:00",
+    "updated_at": "2026-12-01T19:59:36+03:00",
     "sources_checked": 25,
-    "total_events": 31,
+    "total_events": 32,
     "status": "live"
   },
   "events": [
@@ -199,6 +199,25 @@
       "source_channel": "@rndmciub",
       "source_url": "https://t.me/rndmcIub/511",
       "ticket_url": "https://flat.audio/tickets/1002870",
+      "is_demo": false
+    },
+    {
+      "id": "tg-b25148cd79ae",
+      "title": "05.12 ПОХМЕЛ ПАТИ",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "❗️\n05.12 ПОХМЕЛ ПАТИ\nпо решению ростовского отделения семьи BADGRUB объявляется второй рейв\nне афтепати и не посиделки, а полноценный рейв, только без дистанции. на дне рождения BADGRUB будут на сцене, а 5 декабря смоют грим и будут в березке среди вас. начнём с закусок, а когда все похмелятся, кузены включат свои треки\n🎫\n:\nбилеты",
+      "source_channel": "@system108",
+      "source_url": "https://t.me/system108/14709",
+      "ticket_url": "https://system108.com/e051226",
       "is_demo": false
     },
     {
@@ -438,8 +457,8 @@
       "is_demo": false
     },
     {
-      "id": "web-7900b190d796",
-      "title": "1 час назад",
+      "id": "web-07e17bf32d92",
+      "title": "7 часов назад",
       "date": "2026-12-31",
       "time": "22:00",
       "club": "DEX",
@@ -451,7 +470,7 @@
       "price": 3500,
       "price_text": "от 3 500 ₽",
       "bpm": "",
-      "description": "1 час назад\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+11 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0\n0\n0",
+      "description": "7 часов назад\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+11 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6485",
       "ticket_url": "https://gotoparty.ru/place/view/6485",
@@ -492,7 +511,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "1 час назад\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
+      "description": "7 часов назад\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
