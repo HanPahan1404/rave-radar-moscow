@@ -1,14 +1,10 @@
 #!/usr/bin/env python3
 """
-RAVE RADAR // MSK v2 — Автоматический сборщик московских рейвов.
+RAVE RADAR // MSK v2.2 — Автоматический сборщик московских рейвов.
 Источники:
-  1. Rupor.events (Москва)
-  2. GoToParty (hardtechno, techno, hardcore, dnb — Москва)
+  1. Rupor.events (Москва: /msk)
+  2. GoToParty (Москва: вечеринки + hardtechno, hardcore, dnb, techno)
   3. Публичные Telegram-каналы из channels.json (t.me/s/<channel>)
-
-Работает без API-ключей. Автоматически отсеивает релизы/подкасты/немосковские
-события, определяет клуб, метро, жанры, BPM и цену, убирает дубли и
-сортирует афишу по дате.
 """
 
 import hashlib
@@ -17,7 +13,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -37,25 +33,60 @@ HEADERS = {
     "Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7",
 }
 
-# Страницы сайтов-агрегаторов (Москва)
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+
 RUPOR_URLS = [
-    "https://rupor.events/moscow",
+    "https://rupor.events/msk",
     "https://rupor.events/",
 ]
 
 GOTOPARTY_URLS: List[Tuple[str, Optional[str]]] = [
-    ("https://gotoparty.ru/moskva/hardtechno", "Hard Techno"),
-    ("https://gotoparty.ru/moskva/hardcore", "Hardcore"),
-    ("https://gotoparty.ru/moskva/dnb", "Drum & Bass"),
-    ("https://gotoparty.ru/moskva/techno", "Rave"),
-    ("https://gotoparty.ru/moskva/rave", "Rave"),
+    ("https://gotoparty.ru/events/moscow?ct=c1", None),
+    ("https://gotoparty.ru/events/?m=hardtechno&c=14688", "Hard Techno"),
+    ("https://gotoparty.ru/events/?m=hardcore&c=14688", "Hardcore"),
+    ("https://gotoparty.ru/events/?m=hardcoretechno&c=14688", "Hardcore"),
+    ("https://gotoparty.ru/events/?m=dnb&c=14688", "Drum & Bass"),
+    ("https://gotoparty.ru/events/?m=techno&c=14688", "Rave"),
 ]
 
-# Расширенная база московских площадок и метро
+AGGREGATOR_CHANNELS = {
+    "@techno_kalendar",
+    "@udelalsya",
+    "@tusovkimoskvaturbina",
+    "@mskevents_ru",
+    "@dnb_nation",
+    "@dnb2day",
+    "@napervom",
+    "@swalka20",
+}
+
+CHANNEL_DEFAULT_CLUB: Dict[str, Tuple[str, str]] = {
+    "club_dex": ("DEX", "Волгоградский проспект"),
+    "rndmciub": ("RNDM", "Курская"),
+    "neuroticlub": ("Невротик", "Китай-город"),
+    "pravda_club": ("PRAVDA", "Нагатинская"),
+    "pravdaclub": ("PRAVDA", "Нагатинская"),
+    "dk_kristall": ("ДК Кристалл", "Площадь Ильича"),
+    "vk_stadium": ("VK Stadium", "Сокол"),
+    "gazgolderclub": ("Gazgolder", "Курская"),
+}
+
+CHANNEL_DEFAULT_GENRE: Dict[str, str] = {
+    "dnb_nation": "Drum & Bass",
+    "dnb2day": "Drum & Bass",
+    "neuropunk": "Drum & Bass",
+    "piratestation": "Drum & Bass",
+    "timeofnight": "Drum & Bass",
+    "bassland": "Drum & Bass",
+    "monasteriomoscow": "Hard Techno",
+    "privatepersons": "Industrial",
+}
+
 MOSCOW_CLUBS: List[Tuple[str, str, List[str]]] = [
     ("ARMA", "Дубровка", [r"\barma\b", r"\bарм[аеуы]\b", r"mutabor", r"мутабор", r"шарикоподшипниковск"]),
     ("DEX", "Волгоградский проспект", [r"\bdex\b", r"\bдекс[ае]?\b", r"волгоградский проспект,?\s*32"]),
-    ("RNDM", "Курская", [r"\brndm\b", r"наставническ"]),
+    ("RNDM", "Курская", [r"\brndm\b", r"\bрндм\b", r"наставническ"]),
     ("PRAVDA", "Нагатинская", [r"\bpravda\b", r"клуб[еа]?\s+правд[аеу]", r"варшавское шоссе,?\s*26"]),
     ("VK Stadium", "Сокол", [r"vk\s*stadium", r"\bstadium\b", r"стадиум", r"ленинградский проспект,?\s*80"]),
     ("Gazgolder", "Курская", [r"gazgolder", r"газгольдер", r"нижний сусальный"]),
@@ -82,28 +113,43 @@ MOSCOW_CLUBS: List[Tuple[str, str, List[str]]] = [
     ("Свобода", "Дмитровская", [r"свобода\s*концерт", r"клуб\s+свобода"]),
     ("Клуб Город", "Менделеевская", [r"клуб\s+город", r"лесная,?\s*30"]),
     ("Powerhouse", "Таганская", [r"powerhouse", r"пауэрхаус", r"гончарная,?\s*7"]),
+    ("Невротик", "Китай-город", [r"невротик", r"neurotic"]),
+    ("Treff8", "Курская", [r"treff8", r"трефф8"]),
+    ("Атмосфера", "Шелепиха", [r"атмосфер[аеу]", r"atmosphere\s*moscow", r"шмитовский"]),
+    ("IZI Moscow", "Бауманская", [r"\bizi\s*moscow\b", r"басманный\s+переулок"]),
     ("16 Тонн", "Улица 1905 года", [r"16\s*тонн"]),
     ("Артплей / Artplay", "Курская", [r"artplay", r"артплей"]),
     ("Винзавод", "Курская", [r"винзавод"]),
 ]
 
-# Жанровые правила
 GENRE_RULES: List[Tuple[str, List[str]]] = [
-    ("Hard Techno", [r"hard\s*-?\s*techno", r"хард\s*-?\s*техно", r"hardtechno", r"нео\s*-?\s*рейв", r"neorave"]),
-    ("Schranz", [r"schranz", r"шранц"]),
-    ("Gabber", [r"gabber", r"габбер", r"габба"]),
-    ("Uptempo", [r"uptempo", r"аптемпо", r"frenchcore", r"френчкор", r"terrorcore"]),
-    ("Hardcore", [r"hardcore", r"хардкор", r"хардстайл", r"hardstyle", r"rawstyle"]),
-    ("Drum & Bass", [
-        r"drum\s*(?:&|and|n)\s*bass", r"\bdnb\b", r"\bднб\b", r"драм[\s-]*н[\s-]*бэйс",
-        r"neurofunk", r"нейрофанк", r"jump\s*up", r"\bjungle\b", r"джангл"
+    ("Hard Techno", [
+        r"hard\s*-?\s*techno", r"хард\s*-?\s*техно", r"hardtechno",
+        r"нео\s*-?\s*рейв", r"neorave", r"hard\s*groove", r"хардгрув"
     ]),
-    ("Industrial", [r"industrial", r"индастриал", r"\bebm\b", r"dark\s*techno"]),
-    ("Acid", [r"\bacid\b", r"эйсид", r"\b303\b"]),
+    ("Schranz", [r"schranz", r"shranz", r"шранц", r"шранз"]),
+    ("Gabber", [r"gabber", r"габбер", r"габба", r"early\s*hardcore", r"millennium\s*hardcore"]),
+    ("Uptempo", [
+        r"uptempo", r"аптемпо", r"frenchcore", r"френчкор",
+        r"terrorcore", r"терроркор", r"speedcore", r"спидкор"
+    ]),
+    ("Hardcore", [
+        r"hardcore", r"хардкор", r"хардстайл", r"hardstyle", r"rawstyle",
+        r"hardtek", r"хардтек", r"hardtekk", r"crossbreed", r"кроссбрид",
+        r"breakcore", r"брейккор", r"mainstream\s*hardcore"
+    ]),
+    ("Drum & Bass", [
+        r"drum\s*(?:&|and|n|'n')\s*bass", r"\bdnb\b", r"\bднб\b", r"драм[\s-]*н[\s-]*б[еэ]йс",
+        r"neurofunk", r"нейрофанк", r"нейропанк", r"neuropunk",
+        r"jump\s*up", r"джамп[\s-]*ап", r"\bjungle\b", r"джангл",
+        r"liquid\s*funk", r"ликвид", r"pirate\s*station", r"пиратская\s+станция",
+        r"world\s+of\s+drum", r"halftime", r"rollers"
+    ]),
+    ("Industrial", [r"industrial", r"индастриал", r"\bebm\b", r"dark\s*techno", r"darktechno"]),
+    ("Acid", [r"\bacid\b", r"эйсид", r"\b303\b", r"acidcore", r"эйсидкор"]),
     ("Rave", [r"\brave\b", r"рейв", r"рэйв", r"техно", r"techno", r"trance", r"транс", r"psytrance", r"electronic"]),
 ]
 
-# Стоп-фразы: отсекаем новости про релизы, подкасты, мерч, попсу и фотоотчёты
 NOISE_PATTERNS = [
     r"дайджест\s+релиз",
     r"дайджест\s+новост",
@@ -121,7 +167,6 @@ NOISE_PATTERNS = [
     r"квиз|quiz|стендап|stand\s*up",
 ]
 
-# Признаки того, что пост в Telegram — именно анонс вечеринки, а не просто текст с датой
 EVENT_CUES = [
     r"билет", r"tickets?", r"вход", r"лайнап", r"line[\s-]?up",
     r"танцпол", r"сцен[аыу]", r"fc\s*/\s*dc", r"двери", r"старт\s+в",
@@ -154,8 +199,21 @@ OTHER_CITIES = [
 TICKET_DOMAINS = [
     "ticketscloud", "qtickets", "timepad", "afisha.yandex", "ra.co",
     "kassir", "radario", "mts.ru", "vk.com/app", "band.link", "tele-club",
-    "monasterio", "system108", "arma", "rndm", "gotoparty", "rupor.events"
+    "monasterio", "system108", "arma", "rndm", "gotoparty", "rupor.events",
+    "dexclub", "drum.ru", "pravdaclub", "piratestation", "neuropunk",
+    "timeofnight", "widget.afisha", "intickets", "bileton", "ponominalu",
+    "redkassa", "concert.ru", "live.mts", "clck.ru", "taplink.cc", "t.me/tickets"
 ]
+
+SKIP_FETCH_DOMAINS = {
+    "t.me", "telegram.me", "vk.com", "instagram.com", "youtube.com",
+    "youtu.be", "soundcloud.com", "spotify.com", "music.yandex.ru",
+    "apple.com", "tiktok.com"
+}
+
+PRICE_CACHE: Dict[str, Tuple[Optional[int], str]] = {}
+MAX_REMOTE_PRICE_FETCHES = 28
+REMOTE_FETCH_COUNT = 0
 
 
 def load_channels() -> Tuple[List[str], List[str]]:
@@ -168,10 +226,7 @@ def load_channels() -> Tuple[List[str], List[str]]:
 
 
 def is_noise_text(text_low: str) -> bool:
-    for pat in NOISE_PATTERNS:
-        if re.search(pat, text_low, re.IGNORECASE):
-            return True
-    return False
+    return any(re.search(pat, text_low, re.IGNORECASE) for pat in NOISE_PATTERNS)
 
 
 def has_event_cue(text_low: str, club_name: str) -> bool:
@@ -185,10 +240,7 @@ def is_other_city_only(text_low: str, club_name: str) -> bool:
         return False
     if re.search(r"\bмоскв|\bмск\b|\bmoscow\b", text_low):
         return False
-    for city in OTHER_CITIES:
-        if re.search(rf"\b{re.escape(city)}", text_low):
-            return True
-    return False
+    return any(re.search(rf"\b{re.escape(city)}", text_low) for city in OTHER_CITIES)
 
 
 def detect_club(text_low: str) -> Tuple[str, str]:
@@ -213,7 +265,6 @@ def extract_date(text: str, ref_dt: datetime) -> Optional[str]:
     text_low = text.lower()
     base_year = ref_dt.year
 
-    # 0. ISO формат YYYY-MM-DD (часто встречается в JSON-LD и атрибутах)
     m_iso = re.search(r"(?<!\d)(202[5-9])-(\d{2})-(\d{2})(?!\d)", text)
     if m_iso:
         try:
@@ -222,7 +273,6 @@ def extract_date(text: str, ref_dt: datetime) -> Optional[str]:
         except ValueError:
             pass
 
-    # 1. Русские месяцы: "12 декабря", "4-5 января", "19 дек"
     m_ru = re.search(
         r"\b(\d{1,2})(?:\s*[-–—/]\s*\d{1,2})?\s+"
         r"(январ[яь]|янв\.?|феврал[яь]|фев\.?|март[а]?|мар\.?|апрел[яь]|апр\.?|"
@@ -248,7 +298,6 @@ def extract_date(text: str, ref_dt: datetime) -> Optional[str]:
             except ValueError:
                 pass
 
-    # 2. Цифровой формат DD.MM.YYYY или DD.MM или DD/MM
     for m_num in re.finditer(r"\b(\d{1,2})[./](\d{1,2})(?:[./](20\d{2}|\d{2}))?\b", text):
         day = int(m_num.group(1))
         month = int(m_num.group(2))
@@ -268,7 +317,6 @@ def extract_date(text: str, ref_dt: datetime) -> Optional[str]:
         except ValueError:
             continue
 
-    # 3. Относительные фразы
     if re.search(r"\bсегодня\s+ночью|\bуже\s+сегодня", text_low):
         return ref_dt.strftime("%Y-%m-%d")
     if re.search(r"\bзавтра\s+ночью|\bуже\s+завтра", text_low):
@@ -290,22 +338,151 @@ def extract_time(text: str) -> str:
     return "23:00"
 
 
+def format_price(val: int, is_from: bool = True) -> str:
+    if val == 0:
+        return "Бесплатно"
+    formatted = f"{val:,}".replace(",", " ")
+    return f"от {formatted} ₽" if is_from else f"{formatted} ₽"
+
+
+def _is_valid_ticket_price(val: int) -> bool:
+    if not (200 <= val <= 35000):
+        return False
+    if 2024 <= val <= 2029:
+        return False
+    return True
+
+
 def extract_price(text: str) -> Tuple[Optional[int], str]:
     text_low = text.lower()
-    if re.search(r"\b(?:вход\s+свободный|бесплатн|free\s+entry|fc/dc\s+free)\b", text_low):
-        return 0, "Бесплатно"
+    prices: List[int] = []
 
-    # Поддержка цен с пробелом внутри: "1 500 ₽", "3 200 руб", "от 1800₽"
-    m = re.search(
-        r"(?:от\s*)?(\d{1,2}\s?\d{3}|\d{3,5})\s*(?:₽|руб\.?|р\b|rub)",
+    # 1. Явная цена с валютой: "1 500 ₽", "1.500 руб", "2000р", "1500p" (лат. p!), "от 1800 rub"
+    for m in re.finditer(
+        r"(?<!\d)(\d{1,2}[\s\u00a0.]\d{3}|\d{3,5})\s*(?:₽|руб\.?|р\.?(?![а-яa-z0-9])|p\.?(?![а-яa-z0-9])|rub\b)",
         text_low
-    )
-    if m:
-        val = int(re.sub(r"\s+", "", m.group(1)))
+    ):
+        val = int(re.sub(r"[\s\u00a0.]+", "", m.group(1)))
         if 200 <= val <= 35000:
-            formatted = f"{val:,}".replace(",", " ")
-            return val, f"от {formatted} ₽"
+            prices.append(val)
+
+    # 2. Разговорный формат с "к" / "k": "вход 1.5к", "от 2к", "билеты 2,5k"
+    for m in re.finditer(
+        r"(?:билет\w*|вход\w*|цен\w*|стоим\w*|pre-?sale|early\s*bird|от|на\s+входе|до\s+\d{1,2}:\d{2}|после\s+\d{1,2}:\d{2})[^\n]{0,22}?"
+        r"(?<!\d)(\d{1,2}(?:[.,]\d)?)\s*[кk](?![а-яa-z0-9])",
+        text_low
+    ):
+        try:
+            val = int(round(float(m.group(1).replace(",", ".")) * 1000))
+            if 300 <= val <= 30000:
+                prices.append(val)
+        except ValueError:
+            pass
+
+    # 3. Контекстные цены БЕЗ знака валюты:
+    #    "Вход: 1000 / 1500", "Билеты от 1200", "Early bird — 1500", "до 00:00 — 800"
+    cue_pattern = (
+        r"(?:билет\w*|tickets?|вход\w*|enter|entry|pre-?sale|предпродаж\w*|"
+        r"early\s*bird\w*|first\s*release|second\s*release|первая\s+волна|"
+        r"стоимост\w*|цена|price|с\s+репостом|без\s+репоста|по\s+спискам|"
+        r"на\s+дверях|на\s+входе|до\s+\d{1,2}:\d{2}|после\s+\d{1,2}:\d{2})"
+        r"(?:[\s:—–\-]+(?:от|from))?[\s:—–\-]{1,10}"
+        r"(\d{1,2}[\s\u00a0]\d{3}|\d{3,5})"
+        r"(?:\s*/\s*(\d{1,2}[\s\u00a0]\d{3}|\d{3,5}))?"
+    )
+    for m in re.finditer(cue_pattern, text_low):
+        for grp in (m.group(1), m.group(2)):
+            if not grp:
+                continue
+            val = int(re.sub(r"[\s\u00a0]+", "", grp))
+            if _is_valid_ticket_price(val):
+                prices.append(val)
+
+    # 4. Бесплатный вход (строгие фразы, без ложных срабатываний на случайное "free")
+    has_free = bool(re.search(
+        r"(?:вход\s+(?:свободный|бесплатн\w*|free)|free\s+(?:entry|enter|pass|до\s+\d)|"
+        r"бесплатн\w*\s+(?:вход|по\s+рег|по\s+списк|до\s+\d)|свободный\s+вход)",
+        text_low
+    ))
+
+    if prices:
+        min_p = min(prices)
+        return min_p, format_price(min_p, is_from=True)
+    if has_free:
+        return 0, "Бесплатно"
     return None, "Уточнять"
+
+
+def fetch_price_from_ticket_page(url: str) -> Tuple[Optional[int], str]:
+    """Если в посте Telegram нет цены, аккуратно заглядываем на страницу билетов."""
+    global REMOTE_FETCH_COUNT
+    if not url or not url.startswith("http"):
+        return None, "Уточнять"
+
+    if url in PRICE_CACHE:
+        return PRICE_CACHE[url]
+
+    host = urlparse(url).netloc.lower().lstrip("www.")
+    if any(host == d or host.endswith("." + d) for d in SKIP_FETCH_DOMAINS):
+        PRICE_CACHE[url] = (None, "Уточнять")
+        return None, "Уточнять"
+
+    if REMOTE_FETCH_COUNT >= MAX_REMOTE_PRICE_FETCHES:
+        return None, "Уточнять"
+    REMOTE_FETCH_COUNT += 1
+
+    try:
+        resp = SESSION.get(url, timeout=6, allow_redirects=True)
+        if resp.status_code != 200 or len(resp.text) < 100:
+            PRICE_CACHE[url] = (None, "Уточнять")
+            return None, "Уточнять"
+    except Exception:
+        PRICE_CACHE[url] = (None, "Уточнять")
+        return None, "Уточнять"
+
+    html = resp.text
+    found_prices: List[int] = []
+
+    soup = BeautifulSoup(html, "html.parser")
+    for script in soup.select('script[type="application/ld+json"]'):
+        raw = script.string or script.get_text()
+        if not raw:
+            continue
+        for m in re.finditer(r'"(?:lowPrice|price)"\s*:\s*"?(\d{3,6})(?:\.\d+)?"?', raw):
+            val = int(m.group(1))
+            if _is_valid_ticket_price(val):
+                found_prices.append(val)
+
+    meta_texts = []
+    for meta in soup.select("meta[content]"):
+        name = (meta.get("property") or meta.get("name") or "").lower()
+        content = meta.get("content", "")
+        if "price" in name and re.fullmatch(r"\s*\d{3,6}(?:\.\d+)?\s*", content):
+            val = int(float(content.strip()))
+            if _is_valid_ticket_price(val):
+                found_prices.append(val)
+        elif name in ("description", "og:description", "og:title"):
+            meta_texts.append(content)
+
+    for m in re.finditer(
+        r'"(?:min_?price|minPrice|ticket_?price|lowestPrice|price_min|amount)"\s*:\s*"?(\d{3,6})(?:\.\d+)?"?',
+        html,
+        re.IGNORECASE,
+    ):
+        val = int(m.group(1))
+        if _is_valid_ticket_price(val):
+            found_prices.append(val)
+
+    if found_prices:
+        min_p = min(found_prices)
+        res = (min_p, format_price(min_p, is_from=True))
+        PRICE_CACHE[url] = res
+        return res
+
+    visible_text = "\n".join(meta_texts) + "\n" + soup.get_text(" ", strip=True)[:6000]
+    p_num, p_text = extract_price(visible_text)
+    PRICE_CACHE[url] = (p_num, p_text)
+    return p_num, p_text
 
 
 def extract_bpm(text: str) -> str:
@@ -337,6 +514,10 @@ def extract_ticket_url(links: List[str]) -> str:
     for url in links:
         low = url.lower()
         if any(dom in low for dom in TICKET_DOMAINS):
+            return url
+    for url in links:
+        host = urlparse(url).netloc.lower().lstrip("www.")
+        if host and not any(host == d or host.endswith("." + d) for d in SKIP_FETCH_DOMAINS):
             return url
     return ""
 
@@ -378,9 +559,6 @@ def build_event_obj(
     }
 
 
-# ---------------------------------------------------------
-# Парсинг JSON-LD (универсальный способ для сайтов-агрегаторов)
-# ---------------------------------------------------------
 def extract_events_from_jsonld(
     soup: BeautifulSoup,
     base_url: str,
@@ -446,21 +624,19 @@ def extract_events_from_jsonld(
         if not genres:
             genres = ["Rave"]
 
-        # Цена из offers
         price_num, price_text = None, "Уточнять"
         offers = node.get("offers")
         if isinstance(offers, list) and offers:
             offers = offers[0]
         if isinstance(offers, dict):
-            raw_p = offers.get("price") or offers.get("lowPrice")
+            raw_p = offers.get("lowPrice") or offers.get("price")
             if raw_p is not None:
                 try:
                     val = int(float(str(raw_p).replace(" ", "")))
                     if val == 0:
                         price_num, price_text = 0, "Бесплатно"
                     elif 100 <= val <= 50000:
-                        price_num = val
-                        price_text = f"от {val:,}".replace(",", " ") + " ₽"
+                        price_num, price_text = val, format_price(val, is_from=True)
                 except ValueError:
                     pass
         if price_num is None:
@@ -505,11 +681,8 @@ def extract_events_from_jsonld(
     return events
 
 
-# ---------------------------------------------------------
-# HTML-фоллбек для карточек агрегаторов (Rupor.events / GoToParty)
-# ---------------------------------------------------------
-def extract_events_from_cards(
-    soup: BeautifulSoup,
+def parse_candidate_elements(
+    candidates,
     base_url: str,
     source_label: str,
     default_genre: Optional[str],
@@ -519,14 +692,6 @@ def extract_events_from_cards(
     events: List[Dict] = []
     yesterday_str = (now_msk - timedelta(days=1)).strftime("%Y-%m-%d")
     seen_hrefs = set()
-
-    # Ищем карточки событий или ссылки на страницы событий
-    candidates = soup.select(
-        "article, [class*='event-card'], [class*='event_card'], "
-        "[class*='EventCard'], [class*='party-card'], [class*='card']"
-    )
-    if not candidates:
-        candidates = soup.select("a[href*='/event'], a[href*='/party'], a[href*='/afisha']")
 
     for el in candidates:
         link_el = el if el.name == "a" else el.select_one("a[href]")
@@ -560,7 +725,6 @@ def extract_events_from_cards(
         if not genres:
             genres = ["Rave"]
 
-        # Заголовок берем из h1-h4 или первой осмысленной строки
         h_el = el.select_one("h1, h2, h3, h4, [class*='title'], [class*='name']")
         if h_el and len(h_el.get_text(strip=True)) >= 3:
             title = clean_title(h_el.get_text(" ", strip=True), club)
@@ -597,6 +761,29 @@ def extract_events_from_cards(
     return events
 
 
+def extract_events_from_cards(
+    soup: BeautifulSoup,
+    base_url: str,
+    source_label: str,
+    default_genre: Optional[str],
+    now_msk: datetime,
+    require_rave_genre: bool = False,
+) -> List[Dict]:
+    card_sel = (
+        "article, [class*='event-card'], [class*='event_card'], "
+        "[class*='EventCard'], [class*='party-card'], [class*='card']"
+    )
+    events = parse_candidate_elements(
+        soup.select(card_sel), base_url, source_label, default_genre, now_msk, require_rave_genre
+    )
+    if not events:
+        link_sel = "a[href*='/event'], a[href*='/party'], a[href*='/afisha']"
+        events = parse_candidate_elements(
+            soup.select(link_sel), base_url, source_label, default_genre, now_msk, require_rave_genre
+        )
+    return events
+
+
 def scrape_web_source(
     url: str,
     source_label: str,
@@ -605,12 +792,12 @@ def scrape_web_source(
     require_rave_genre: bool = False,
 ) -> List[Dict]:
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=18)
+        resp = SESSION.get(url, timeout=8)
         if resp.status_code != 200:
             print(f"[WARN] {source_label} ({url}): HTTP {resp.status_code}")
             return []
     except Exception as exc:
-        print(f"[WARN] {source_label} ({url}): ошибка сети ({exc})")
+        print(f"[WARN] {source_label} ({url}): таймаут/сеть ({exc})")
         return []
 
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -642,15 +829,13 @@ def scrape_gotoparty(now_msk: datetime) -> List[Dict]:
     return all_found
 
 
-# ---------------------------------------------------------
-# Парсинг публичных Telegram-каналов (t.me/s/<channel>)
-# ---------------------------------------------------------
 def scrape_telegram_channel(channel: str, keywords: List[str], now_msk: datetime) -> List[Dict]:
     url = f"https://t.me/s/{channel}"
     events: List[Dict] = []
+    ch_low = channel.lower()
 
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp = SESSION.get(url, timeout=10)
         if resp.status_code != 200:
             print(f"[WARN] @{channel}: HTTP {resp.status_code}")
             return events
@@ -660,6 +845,10 @@ def scrape_telegram_channel(channel: str, keywords: List[str], now_msk: datetime
 
     soup = BeautifulSoup(resp.text, "html.parser")
     messages = soup.select(".tgme_widget_message")
+    if not messages:
+        print(f"[EMPTY] @{channel}: нет публичных постов (канал закрыт или неверный ник)")
+        return events
+
     yesterday_str = (now_msk - timedelta(days=1)).strftime("%Y-%m-%d")
 
     for msg in messages:
@@ -692,9 +881,14 @@ def scrape_telegram_channel(channel: str, keywords: List[str], now_msk: datetime
             continue
 
         club, metro = detect_club(text_low)
-        genres = detect_genres(text_low)
-        has_kw = any(kw in text_low for kw in keywords)
+        if club == "Москва (площадка уточняется)" and ch_low in CHANNEL_DEFAULT_CLUB:
+            club, metro = CHANNEL_DEFAULT_CLUB[ch_low]
 
+        genres = detect_genres(text_low)
+        if ch_low in CHANNEL_DEFAULT_GENRE and CHANNEL_DEFAULT_GENRE[ch_low] not in genres:
+            genres.append(CHANNEL_DEFAULT_GENRE[ch_low])
+
+        has_kw = any(kw in text_low for kw in keywords)
         if not genres and not has_kw:
             continue
         if not has_event_cue(text_low, club):
@@ -711,7 +905,12 @@ def scrape_telegram_channel(channel: str, keywords: List[str], now_msk: datetime
 
         post_id = msg.get("data-post", "")
         source_url = f"https://t.me/{post_id}" if post_id else url
+
         links = [a["href"] for a in text_el.select("a[href]") if a["href"].startswith("http")]
+        for btn in msg.select("a.tgme_widget_message_inline_button[href], a.tgme_widget_message_link_preview[href]"):
+            href = btn.get("href", "")
+            if href.startswith("http") and href not in links:
+                links.append(href)
         ticket_url = extract_ticket_url(links)
 
         price_num, price_text = extract_price(raw_text)
@@ -744,6 +943,22 @@ def scrape_telegram_channel(channel: str, keywords: List[str], now_msk: datetime
     return events
 
 
+def enrich_missing_prices(events: List[Dict]) -> int:
+    enriched = 0
+    for ev in events:
+        if ev.get("price") is not None:
+            continue
+        t_url = ev.get("ticket_url") or ""
+        if not t_url:
+            continue
+        p_num, p_text = fetch_price_from_ticket_page(t_url)
+        if p_num is not None:
+            ev["price"] = p_num
+            ev["price_text"] = p_text
+            enriched += 1
+    return enriched
+
+
 def event_quality_score(ev: Dict) -> int:
     score = 0
     if ev.get("club") and ev["club"] != "Москва (площадка уточняется)":
@@ -763,11 +978,14 @@ def deduplicate_events(events: List[Dict]) -> List[Dict]:
     for ev in events:
         norm_title = re.sub(r"\W+", "", ev["title"].lower())[:22]
         club_key = ev["club"].lower()
+        src_low = ev["source_channel"].lower()
 
-        # Если один и тот же клуб/промо-канал в Телеге запостил 5 анонсов артистов на одну дату —
-        # склеиваем по (дата, канал), оставляя самый информативный пост.
-        if ev["source_channel"].startswith("@") and club_key == "москва (площадка уточняется)":
-            dedup_key = ("tg_same_day", ev["date"], ev["source_channel"].lower())
+        if (
+            src_low.startswith("@")
+            and src_low not in AGGREGATOR_CHANNELS
+            and club_key == "москва (площадка уточняется)"
+        ):
+            dedup_key = ("tg_same_day", ev["date"], src_low)
         else:
             dedup_key = ("ev", ev["date"], club_key, norm_title)
 
@@ -775,10 +993,15 @@ def deduplicate_events(events: List[Dict]) -> List[Dict]:
             by_key[dedup_key] = ev
         else:
             prev = by_key[dedup_key]
-            # Объединяем жанры из дублей и оставляем более полную карточку
             merged_genres = list(dict.fromkeys((prev.get("genres") or []) + (ev.get("genres") or [])))[:4]
             winner = ev if event_quality_score(ev) > event_quality_score(prev) else prev
+            loser = prev if winner is ev else ev
             winner["genres"] = merged_genres
+            if winner.get("price") is None and loser.get("price") is not None:
+                winner["price"] = loser["price"]
+                winner["price_text"] = loser["price_text"]
+            if not winner.get("ticket_url") and loser.get("ticket_url"):
+                winner["ticket_url"] = loser["ticket_url"]
             by_key[dedup_key] = winner
 
     return list(by_key.values())
@@ -806,23 +1029,24 @@ def load_existing_clean(now_msk: datetime) -> List[Dict]:
 def main():
     now_msk = datetime.now(MSK_TZ)
     channels, keywords = load_channels()
-    print(f"=== RAVE RADAR // MSK v2 ({now_msk.strftime('%Y-%m-%d %H:%M MSK')}) ===")
+    print(f"=== RAVE RADAR // MSK v2.2 ({now_msk.strftime('%Y-%m-%d %H:%M MSK')}) ===")
 
     scraped: List[Dict] = []
 
-    # 1. Сайты-агрегаторы
     scraped.extend(scrape_rupor(now_msk))
     scraped.extend(scrape_gotoparty(now_msk))
 
-    # 2. Telegram-каналы
     print(f"Telegram-каналов в channels.json: {len(channels)}")
     for ch in channels:
         scraped.extend(scrape_telegram_channel(ch, keywords, now_msk))
 
-    sources_total = len(channels) + 2  # + Rupor + GoToParty
+    sources_total = len(channels) + 2
 
     if scraped:
         merged = deduplicate_events(scraped)
+        enriched_count = enrich_missing_prices(merged)
+        with_price = sum(1 for e in merged if e.get("price") is not None)
+        print(f"[PRICE] Подтянуто цен со страниц билетов: {enriched_count} | Всего с ценой: {with_price}/{len(merged)}")
         status = "live"
     else:
         existing = load_existing_clean(now_msk)
