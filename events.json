@@ -1,11 +1,70 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T22:15:28+03:00",
-    "sources_checked": 15,
-    "total_events": 13,
+    "updated_at": "2026-12-01T12:31:18+03:00",
+    "sources_checked": 25,
+    "total_events": 32,
     "status": "live"
   },
   "events": [
+    {
+      "id": "tg-56be225c3be6",
+      "title": "04.12.26 -",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 700,
+      "price_text": "от 700 ₽",
+      "bpm": "",
+      "description": "✨\n04.12.26 -\nGreеngoo's Proof Of Fuzz\nФестиваль гаражного рока Greengoo's Proof Of Fuzz посвящён памяти одного из основателей garage rock-коллектива\nThe Cavestompers!\n-\nГриши Ениосова\n.\nС 2007 года Proof Of Fuzz проводил сам Гриша, а после его ухода коллеги по цеху продолжают его дело, бережно чтя традиции и давая фуззу новую жизнь.\nВ этом году в фестивале примут участие легенды и восходящие звёзды российской гаражной сцены:\n🌩\nThe Thunderbeats\n🫈\nThe Cavestompers!\n🎞️\nThe Tape Rollers\n🧠\nThe Outheads\n🎧\nDJ Misty Lane\nВсем фузз, друзья!\n🗓️\n04.12.…",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5865",
+      "ticket_url": "https://vk.ru/eniosov",
+      "is_demo": false
+    },
+    {
+      "id": "web-1573743073b5",
+      "title": "fābula HQ Арт пространство г Москва",
+      "date": "2026-12-04",
+      "time": "20:39",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 1400,
+      "price_text": "от 1 400 ₽",
+      "bpm": "",
+      "description": "09.11.2026 в 20:39\nfābula HQ\nАрт пространство\nг Москва\nот 1400 ₽\nсобытие\nWires\n04 декабря 2026\n23:00\nМы долго ждали правильного момента и идеальной локации, чтобы снова сойтись в едином ритме. Индустриальные стены, бетон, темнота. Пространство Fābula HQ на «Кристалле» с его брутальными промышленными масштабами буквально создано для этой ночи.\nВас ждет аудиовизуальный...\nfuturebass\nwitchhouse\nhardcore\nhappyhardcore\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6332",
+      "ticket_url": "https://gotoparty.ru/place/view/6332",
+      "is_demo": false
+    },
+    {
+      "id": "web-a853feae81c4",
+      "title": "RNDM Бар г Москва",
+      "date": "2026-12-04",
+      "time": "21:21",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "24.11.2026 в 21:21\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nOIIO\n04 декабря 2026\n22:00\nВечеринка команды OllO в RNDM. Хедлайнеры вечера SOFIA RODINA и ROMA PTASHENKO, гость из Ростова-на-Дону MISHKA (ЛКМ) и PAVEL VOLKOV. Остальную часть лайнапа играют резиденты OllO: техно, транс, грув, электро...\nRoma Ptashenko\n,\nSofia Rodina\ntechno\ntrance\nhardgroove\nelectro\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
     {
       "id": "tg-1d6ac0953393",
       "title": "4 ДЕКАБРЯ | OllO",
@@ -16,8 +75,8 @@
       "genres": [
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 200,
+      "price_text": "от 200 ₽",
       "bpm": "",
       "description": "4 ДЕКАБРЯ | OllO\nВечеринка команды OllO в RNDM. Хедлайнеры вечера SOFIA RODINA и ROMA PTASHENKO, гость из Ростова-на-Дону MISHKA (ЛКМ) и PAVEL VOLKOV. Остальную часть лайнапа играют резиденты OllO: техно, транс, грув, электро.\nROMA PTASHENKO\nSOFIA RODINA\nMISHKA | ЛКМ\nPAVEL VOLKOV\nSHISHKOVA\nEBN\nSARATSUKERMAN\nWI:T\nTAGIN\nSTAS KALISTA\nНачало: 22:00\nБилеты\nollo.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -33,15 +92,94 @@
       "club": "DEX",
       "metro": "Волгоградский проспект",
       "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "В декабре — на рейв с Лироем из The Prodigy\n🔥\nRAVERS CON — новый фестиваль электронной музыки от создателей\nProdigy Con\n. Хедлайнер —\nLeeroy Thornhill\n(ex-The Prodigy), специальный гость —\nLady Waks\nи еще\n20\nартистов!\n9 часов музыки, несколько танцполов, брейкбит, драм-н-бейс и рейв-гимны трех десятилетий.\n📍\n4 декабря — Санкт-Петербург, SOUND\n📍\n5 декабря — Москва, DEX\nПервый уикенд зимы, две столицы, один рейв!\n🎟\nБилеты и лайнап\nВнимание - в пятницу, 20.11, произойдет подорожание билетов. Успевайте купить сегодня дешевле!",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4921",
+      "ticket_url": "https://raverscon.ru/spb?utm_source=telegram&amp;utm_medium=technocalendar&amp;utm_content=posev1711",
+      "is_demo": false
+    },
+    {
+      "id": "web-ad4ee7810c08",
+      "title": "Prodigy Con Family Фестиваль г Москва",
+      "date": "2026-12-05",
+      "time": "03:12",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 2900,
+      "price_text": "от 2 900 ₽",
+      "bpm": "",
+      "description": "10.11.2026 в 03:12\nProdigy Con Family\nФестиваль\nг Москва\nот 2900 ₽\nсобытие\nRavers Con\n05 декабря 2026\n21:00\nRavers Con — масштабный фестиваль электронной музыки в Москве! От создателей нашумевшего Prodigy Con!\n5 декабря московский клуб DEX превратится в эпицентр рейв-культуры! 9 часов музыки, 3 танцпола, 20 артистов и атмосфера настоящего...\nLeeroy Thornhill\n,\nLady Waks\n,\nAddams\n+4 artist\nbreakbeat\ndrumnbass\ndrumandbass\nbreaks\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6230",
+      "ticket_url": "https://gotoparty.ru/promo/view/6230",
+      "is_demo": false
+    },
+    {
+      "id": "web-c4b0eff7a654",
+      "title": "fābula HQ Арт пространство г Москва",
+      "date": "2026-12-05",
+      "time": "03:26",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "10.11.2026 в 03:26\nfābula HQ\nАрт пространство\nг Москва\nот 1500 ₽\nсобытие\nЛКМ\n05 декабря 2026\n22:00\nВосемь лет ростовская публика проверяла, насколько круто мы делаем вечеринки. Пора признать — круто.\nТеперь пришло время Москве нас тоже затестить. 5 декабря — первая самостоятельная вечеринка ЛКМ в столице. Везём с собой друзей, музыку, немного...\nWelleW\n,\nAbelle\n,\nMark S\n,\nNikita Zabelin\n+2 artist\ntechno\ntrance\nidm\nhardtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6332",
+      "ticket_url": "https://gotoparty.ru/place/view/6332",
+      "is_demo": false
+    },
+    {
+      "id": "web-2d411405ffc6",
+      "title": "Kelayx Dj / продюсер г Балашиха",
+      "date": "2026-12-05",
+      "time": "19:35",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "09.11.2026 в 19:35\nKelayx\nDj / продюсер\nг Балашиха\nFREE\nсобытие\nПрешас\n05 декабря 2026\n19:00\nЗакрываем 2026 год громко. Завезём вам декабрьский годный грув, синтез и пару лишних килограммов баса. Последняя вечеринка - не пропусти финальный замес. Встречаемся на танцполе в 19:00...\nDj Puza TGK\n,\nKelayx\n,\nAnton Make\n,\nNeinzge\n,\nGogen\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/4228",
+      "ticket_url": "https://gotoparty.ru/artist/view/4228",
+      "is_demo": false
+    },
+    {
+      "id": "tg-97cbc037510a",
+      "title": "ПЛЕМЕННАЯ ꐠ 5.12.26 ꐠ РИТМЫ",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
         "Rave"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "В декабре — на рейв с Лироем из The Prodigy\n🔥\nRAVERS CON — новый фестиваль электронной музыки от создателей\nProdigy Con\n. Хедлайнер —\nLeeroy Thornhill\n(ex-The Prodigy), специальный гость —\nLady Waks\nи еще\n20\nартистов!\n9 часов музыки, несколько танцполов, брейкбит, драм-н-бейс и рейв-гимны трех десятилетий.\n📍\n4 декабря — Санкт-Петербург, SOUND\n📍\n5 декабря — Москва, DEX\nПервый уикенд зимы, две столицы, один рейв!\n🎟\nБилеты и лайнап\nВнимание - в пятницу, 20.11, произойдет подорожание билетов. Успевайте купить сегодня дешевле!",
+      "description": "ПЛЕМЕННАЯ ꐠ 5.12.26 ꐠ РИТМЫ\nВ современной жизни мы слишком многое проживаем головой — думаем, планируем, решаем, спешим. Но в нас всё ещё живёт простая и древняя потребность слышать ритм, двигаться и танцевать вместе с другими.\n🗿\nПЛЕМЕННАЯ\n🗿\n— вечеринка с атмосферой фестиваля, где этническая музыка, танец и пространство соединяются ради одного — первобытного удовольствия двигаться.\nOrganic House ◇ Live ◇ Tribal Bass:\n◈ ANIGAMIS\n◈ ARILOU\n◈ GYPSYDOG\n◈ QUANTUM GREG\n◈ SVAROG\n◈ DJULIYA\n◈ EVE CALIP\n◈ KAMBO & YAGAA\n◈ LAKSMI\n◈ RAFUZE\n◈ SPACEBUDDHA\n◈…",
       "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4921",
-      "ticket_url": "",
+      "source_url": "https://t.me/techno_kalendar/4938",
+      "ticket_url": "https://w.rupor.biz/tickets/33146",
       "is_demo": false
     },
     {
@@ -60,7 +198,48 @@
       "description": "5 ДЕКАБРЯ | VOLYA\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша первая дебютная вечеринка! наш последний яркий подарок в уходящем году.»\nAPOLLINARIS\nHORNY B2B VASILII VOLCHOK\nKATSURA\nLAVIA\nSTEPAN BORIN\nVASI RAVE\nVOLCHIY VOY\nНачало: 23:00\nБилеты\nflat.audio/tickets/1002870",
       "source_channel": "@rndmciub",
       "source_url": "https://t.me/rndmcIub/511",
-      "ticket_url": "",
+      "ticket_url": "https://flat.audio/tickets/1002870",
+      "is_demo": false
+    },
+    {
+      "id": "tg-3822e8b9e734",
+      "title": "PRIVATE PERSONS X — ЯРОСЛАВЛЬ, UF",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "PRIVATE PERSONS X — ЯРОСЛАВЛЬ, UF\n5 декабря\nПредставляем состав артистов ярославльской даты юбилейной серии PRIVATE PERSONS.\nЗа неделю до большого юбилея в Москве отправляемся в UF вместе с основателем лейбла Hespermen и резидентами RLGN и Any Act, чьи релизы стали важной частью каталога PRIVATE PERSONS. В Ярославле к команде лейбла присоединится Arkadich — диджей и селектор, неоднократно выступавший на событиях PRIVATE PERSONS, Forever Punk и СТВОЛ.\nСостав артистов\n:\nHespermen\nRLGN\nAny Act\nArkadich\nБИЛЕТЫ ДОСТУПНЫ ПО ССЫЛКЕ",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2385",
+      "ticket_url": "https://privatepersons.net/",
+      "is_demo": false
+    },
+    {
+      "id": "web-d798e5297450",
+      "title": "Monasterio Промокоманда г Москва",
+      "date": "2026-12-11",
+      "time": "01:21",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 3200,
+      "price_text": "от 3 200 ₽",
+      "bpm": "",
+      "description": "04.11.2026 в 01:21\nMonasterio\nПромокоманда\nг Москва\nот 3200 ₽\nсобытие\nMonasterio Season 2026 Closing\n11 декабря 2026\n23:00\nMonasterio представляет танцевальное фаталити года – 11 декабря в Москве. Провожать год булут празднично в компании десятка зарубежных артистов из Нидерландов, Италии, Германии, Испании, Франции, Уругвая, Эквадора, Чили, Колумбии и сильнейших...\nkyk\n,\nYaroslav Lebedinskiy\n,\nMrac\n,\nGemüt\ntechno\nhardtechno\nshranz\ndarktechno…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/868",
+      "ticket_url": "https://gotoparty.ru/promo/view/868",
       "is_demo": false
     },
     {
@@ -85,12 +264,31 @@
       "is_demo": false
     },
     {
+      "id": "web-529776e81908",
+      "title": "Hespermen Dj / продюсер г Москва",
+      "date": "2026-12-12",
+      "time": "20:54",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 3000,
+      "price_text": "от 3 000 ₽",
+      "bpm": "",
+      "description": "11.11.2026 в 20:54\nHespermen\nDj / продюсер\nг Москва\nот 3000 ₽\nсобытие\nPrivate Persons X\n12 декабря 2026\n23:00\nДолгожданный юбилей — нашему лейблу исполняется 10 лет.\nЦелая декада, которую сложно уместить в несколько строк. За это время менялись города, пространства, поколения и контекст вокруг, но кое-что оставалось неизменным: собственный курс, стиль, независимость и музыка, ради...\nelectropunk\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/3805",
+      "ticket_url": "https://gotoparty.ru/artist/view/3805",
+      "is_demo": false
+    },
+    {
       "id": "tg-63e444cff918",
       "title": "Dash Berlin выступит в Москве 12 декабря",
       "date": "2026-12-12",
       "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
       "genres": [
         "Rave"
       ],
@@ -100,7 +298,7 @@
       "description": "Dash Berlin выступит в Москве 12 декабря\n12 декабря в Atmosphere Moscow выступит Dash Berlin — один из главных артистов золотой эпохи вокального транса. Автор хитов Waiting, Till the Sky Falls Down и Man On The Run, три года подряд входивший в мировой Top 10 DJ Mag, представит сет из музыки, определившей звучание глобальной транс-сцены. Выступление Dash Berlin в Москве состоится при участии международного музыкального лейбла Effective Records и агентства Sagrado.\nЗа именем Dash Berlin стоит Джеффри Суториус — диджей и продюсер из Гааги, прев…",
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4937",
-      "ticket_url": "",
+      "ticket_url": "https://dashberlin.ru/",
       "is_demo": false
     },
     {
@@ -119,45 +317,104 @@
       "description": "PRIVATE PERSONS X — ПЕРВАЯ ВОЛНА АРТИСТОВ\n12 декабря,\nDEX\nНачинаем раскрывать состав юбилейного события в честь 10-летия PRIVATE PERSONS.\nВ первой волне — резиденты лейбла, с которыми тесно связана его история. LOCKED CLUB, чьи первые пластинки выходили на PRIVATE PERSONS, основатель лейбла HESPERMEN и RLGN, стоявший у истоков Forever Punk. Вместе с ними — LOVE OBJECT, соединяющие в своей музыке электронику, постпанк и EBM, и ANY ACT, работающие на пересечении разных направлений электронной музыки. Дополнят состав POIMA — давние друзья и сор…",
       "source_channel": "@club_dex",
       "source_url": "https://t.me/club_dex/1826",
-      "ticket_url": "",
+      "ticket_url": "https://privatepersons.net/",
       "is_demo": false
     },
     {
-      "id": "tg-330a981e90c9",
+      "id": "tg-db34dd54127f",
       "title": "PRIVATE PERSONS X — ВТОРАЯ ВОЛНА АРТИСТОВ",
       "date": "2026-12-12",
       "time": "23:00",
       "club": "DEX",
       "metro": "Волгоградский проспект",
       "genres": [
-        "Hardcore"
+        "Hardcore",
+        "Industrial"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
       "description": "PRIVATE PERSONS X — ВТОРАЯ ВОЛНА АРТИСТОВ\n12 декабря,\nDEX\nПродолжаем знакомить с составом артистов юбилейного события PRIVATE PERSONS.\nВо второй волне —\nElcore & NИMB\n, представители отечественной хардкор-сцены, которые возвращаются в DEX после успешного выступления на хэллоуинской вечеринке DEX[TER]. Вместе с ними — резиденты нашего лейбла\nAPO, Guinta и ADY\n. Из Санкт-Петербурга к празднованию десятилетия присоединится\nNapirelly\n— резидент К-30 и наша давняя подруга.\nВторая волна артистов события:\nElcore & NИMB\nAPO\nGuinta\nADY\nNapirelly\nБиле…",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1835",
-      "ticket_url": "",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2391",
+      "ticket_url": "https://privatepersons.net/",
       "is_demo": false
     },
     {
-      "id": "tg-5ee20d3b63e1",
-      "title": "СКОТОБОЙНЯ × GALAXYDROME ft.",
+      "id": "web-71aa6518b62f",
+      "title": "internetghetto Лейбл г Москва",
       "date": "2026-12-18",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
+      "time": "01:21",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
+        "Uptempo",
         "Hardcore"
+      ],
+      "price": 2300,
+      "price_text": "от 2 300 ₽",
+      "bpm": "",
+      "description": "17.11.2026 в 01:21\ninternetghetto\nЛейбл\nг Москва\nот 2300 ₽\nсобытие\nСКТБ X Galaxydrome\n18 декабря 2026\n23:00\nСпециальный гость вечеринки — основательница японского лейбла perfecteducation.hardcore и звезда хардкор-сцены Миюки Омура, которая выступит на сцене GALAXYDROME.\nВажно! Событие переносится на 18 декабря.\nВсе ранее приобретённые билеты остаются...\nBroosnica\n,\nMetelitsa\n,\nSummer of Haze\n,\nAL-90\n+4 artist\nhardcore\nhappyhardcore\nuptempo\nwit…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6690",
+      "ticket_url": "https://gotoparty.ru/promo/view/6690",
+      "is_demo": false
+    },
+    {
+      "id": "web-22cc96b10579",
+      "title": "KOS.MOS.MUSIC / Русский Космос Лейбл г Москва",
+      "date": "2026-12-18",
+      "time": "14:13",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "СКОТОБОЙНЯ × GALAXYDROME ft.\n#INTERNETGHETTO\n18 декабря в DEX объединятся три промо с разным музыкальным характером. Специальный гость — Миюки Омура из Японии, основательница лейбла perfecteducation.hardcore и одна из ярких представительниц хардкор-сцены.\nВ карусели подробнее знакомим с каждым из трёх объединений и рассказываем, что готовим на 18 декабря.\nВсе ранее приобретённые билеты действительны на новую дату. Оформить возврат можно через Timepad.\nБилеты —\nDEXCLUB.NET",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1816",
-      "ticket_url": "",
+      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nAnna Sunnet\n,\nChillhomers\n+2 artist\ndnb\ntechstep…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6560",
+      "ticket_url": "https://gotoparty.ru/promo/view/6560",
+      "is_demo": false
+    },
+    {
+      "id": "web-1fea0d4295da",
+      "title": "Orange (Ex Goa TV) Промокоманда г Москва",
+      "date": "2026-12-19",
+      "time": "13:57",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 2000,
+      "price_text": "от 2 000 ₽",
+      "bpm": "",
+      "description": "04.11.2026 в 13:57\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 2000 ₽\nсобытие\nГде мой Евро Транс?\n19 декабря 2026\n20:00\nПомнишь время, когда Tiësto ещё играл транс? \nКогда музыка строилась как настоящее путешествие, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, Andy Moor и другие артисты золотой эры.\n19 декабря мы...\nAnastasia Dinastia\neurodance\ntrance\nprogressivetrance\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2764",
+      "ticket_url": "https://gotoparty.ru/promo/view/2764",
+      "is_demo": false
+    },
+    {
+      "id": "web-1fe953ff142d",
+      "title": "Pravda Концертная площадка г Москва",
+      "date": "2026-12-19",
+      "time": "20:45",
+      "club": "PRAVDA",
+      "metro": "Нагатинская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1130,
+      "price_text": "от 1 130 ₽",
+      "bpm": "",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival: Infinity\n19 декабря 2026\n23:30\nОткрой для себя захватывающий мир Drum and Bass и Jungle саунда.\nГлубокие басы, световое шоу, кипящие ритмы и невероятная атмосфера ждут тебя!\nGREEN VIBES и HEADZZ OFF TEAM совместно с AROUND SOUND и OUT OF REALITY GROUP представляют Jungle...\nProfit\n,\nSteppa Style\n,\nDJ 007\n,\nGreen Vibes\njungle\ndrumandbass\ndnb\ndrumnba…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/684",
+      "ticket_url": "https://gotoparty.ru/place/view/684",
       "is_demo": false
     },
     {
@@ -165,8 +422,8 @@
       "title": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I",
       "date": "2026-12-19",
       "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
       "genres": [
         "Drum & Bass",
         "Rave"
@@ -181,6 +438,86 @@
       "is_demo": false
     },
     {
+      "id": "web-0b8ecb7af4a6",
+      "title": "Dex Арт пространство г Москва",
+      "date": "2026-12-25",
+      "time": "18:28",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "26.10.2026 в 18:28\nDex\nАрт пространство\nг Москва\nот 1500 ₽\nсобытие\nJudder\n25 декабря 2026\n23:00\nНовая дата события — 25 декабря\nСобытие посвящено выходу первого и второго виниловых релизов лейбла — JRV001 и JRV002...\nThematic\n,\nNattah\n,\nOddkut\n,\nDawn Razor\nbass\ndrumandbass\ndubstep\n2step\nukgarage\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6485",
+      "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "is_demo": false
+    },
+    {
+      "id": "web-024a4beaa9ff",
+      "title": "Applique Лейбл г Москва",
+      "date": "2026-12-25",
+      "time": "20:24",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "19.11.2026 в 20:24\nApplique\nЛейбл\nг Москва\nот 1000 ₽\nсобытие\nПредновогодний бал\n25 декабря 2026\n22:00\n25 декабря приглашаем вас на предновогодний бал для всех знаков зодиака — в преддверии наступающего 2027\n \nApplique подготовил большой новогодний сюрприз и приглашает на встречу Красной Огненной Лошади с Красной Огненной Козой в индустриальном пространстве fābula HQ,...\ntechno\nidm\nelectro\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2429",
+      "ticket_url": "https://gotoparty.ru/promo/view/2429",
+      "is_demo": false
+    },
+    {
+      "id": "web-b95048c7dd87",
+      "title": "Monasterio Промокоманда г Москва",
+      "date": "2027-02-09",
+      "time": "19:38",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Uptempo",
+        "Hardcore",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 2000,
+      "price_text": "от 2 000 ₽",
+      "bpm": "",
+      "description": "11.01.2024 в 19:38\nMonasterio\nПромокоманда\nг Москва\nот 2000 ₽\nсобытие\nMonasterio Season 2024 Opening\n09 февраля 2024\n23:00\nMonasterio ворвется в 2024 год большим московским ивентом MONASTERIO SEASON 2024 OPENING, который пройдет 9 февраля.\nМейн задышит сетом одного из триумфаторов Monasterio 10 Years — лучшего ивента 2023 года — Volunt Barbati, который за последний...\nGemüt\n,\nIgor Starshinov\n,\nkyk\n,\nMrac\n,\nRoks\n+2 artist\ntechno\nspeedcore\nhardc…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/868",
+      "ticket_url": "https://gotoparty.ru/promo/view/868",
+      "is_demo": false
+    },
+    {
+      "id": "web-77b6629dd520",
+      "title": "Interplay Records Лейбл г Москва",
+      "date": "2027-02-21",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 2500,
+      "price_text": "от 2 500 ₽",
+      "bpm": "",
+      "description": "менее получаса назад\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/5178",
+      "ticket_url": "https://gotoparty.ru/promo/view/5178",
+      "is_demo": false
+    },
+    {
       "id": "tg-9b5bebe789ca",
       "title": "Вторая часть отчета с WODB: Levels. Его главные герои - вы!",
       "date": "2027-02-27",
@@ -188,7 +525,7 @@
       "club": "Москва (площадка уточняется)",
       "metro": "Москва",
       "genres": [
-        "Rave"
+        "Drum & Bass"
       ],
       "price": null,
       "price_text": "Уточнять",
@@ -196,7 +533,7 @@
       "description": "Вторая часть отчета с WODB: Levels. Его главные герои - вы!\nДо встречи 27 февраля на Neuropunk: Project Leviathan\n🐙\nПолный отчет\nпо ссылке\n📸\n:\nLPNKV\n,\nKHANEEFIVE\n,\nDMalyy\nБилеты на Нейропанк:\ndrum.ru",
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22468",
-      "ticket_url": "",
+      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
@@ -207,6 +544,7 @@
       "club": "VK Stadium",
       "metro": "Сокол",
       "genres": [
+        "Drum & Bass",
         "Rave"
       ],
       "price": null,
@@ -215,7 +553,26 @@
       "description": "Главный рейв страны - 27 февраля! Neuropunk в VK Stadium\nБилеты:\ndrum.ru",
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22479",
-      "ticket_url": "",
+      "ticket_url": "http://drum.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-076555e991f3",
+      "title": "Москва! У вас последний шанс забрать ложу на Neuropunk 27 февраля",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "🔥\nМосква! У вас последний шанс забрать ложу на Neuropunk 27 февраля\n!\nВ продаже осталось всего\nДВЕ\nштуки!\nЕсли планировали отдыхать своей компанией с лучшим видом на зал и сцену — самое время забирать! Больше их не будет.\nОстальные категории билетов тоже\nстремительно тают\n. Успеваем!\nБилеты:\ndrum.ru",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22482",
+      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
@@ -226,7 +583,7 @@
       "club": "VK Stadium",
       "metro": "Сокол",
       "genres": [
-        "Rave"
+        "Drum & Bass"
       ],
       "price": null,
       "price_text": "Уточнять",
@@ -234,7 +591,7 @@
       "description": "🔥\nNeuropunk — 27 февраля в VK Stadium!\nБессмертный Numb в бэк-ту-бэке от Nuwei и Puchman на прошедшем Neuropunk Festival в Москве!\nЖдем новую пачку ремиксов на хиты от хэдлайнеров грядущего фестиваля 27 февраля!\nБилеты:\ndrum.ru",
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22491",
-      "ticket_url": "",
+      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
@@ -254,7 +611,29 @@
       "description": "🇻🇪\n🏴󠁧󠁢󠁥󠁮󠁧󠁿\nZardonic & Coppa — Lose Control\nВсеми любимый Zardonic представил новый сингл Lose Control. На фит залетел MC Coppa, зачитав про актуальную проблему цифрового контроля и зависимости общества от технологий и AI.\nПолучился интересный микс из нейрофанка, агрессивных барабанов и социального комментария. Послушать его можно в\nVK\nи на\nдругих площадках\n.\n🔥\nА 12 марта 2027 года Zardonic выпустит новый альбом —\nDIGICIDE\n. Ждете? Предзаказ\nуже доступен\n. Можно даже винил забрать!",
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22486",
-      "ticket_url": "",
+      "ticket_url": "https://vk.ru/wall-27923075_102334",
+      "is_demo": false
+    },
+    {
+      "id": "web-28f4a052d19c",
+      "title": "RNDM Бар г Москва",
+      "date": "2027-03-15",
+      "time": "12:33",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Hard Techno",
+        "Uptempo",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "06.03.2024 в 12:33\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\n△EKA▽ANCE\n15 марта 2024\n22:00\nКоманда Декаденс открывает весенний сезон в Рандоме: новый балетный техно-перформанс, музыкальная оттепель и разгон пульса в такт ускоренной бочки в свежей хард-техно программе...\nNastya Zimens\n,\nGemüt\ntechno\nhardcoretechno\nhardtechno\nspeedcore\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
       "is_demo": false
     }
   ]
