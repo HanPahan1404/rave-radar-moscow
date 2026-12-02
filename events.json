@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T19:59:36+03:00",
+    "updated_at": "2026-12-02T12:49:00+03:00",
     "sources_checked": 25,
-    "total_events": 32,
+    "total_events": 33,
     "status": "live"
   },
   "events": [
@@ -438,6 +438,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-9fb36de11a6d",
+      "title": "ОЧЕНЬ СТРАННЫЙ ГИГ",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Hardcore"
+      ],
+      "price": 0,
+      "price_text": "Бесплатно",
+      "bpm": "",
+      "description": "ОЧЕНЬ СТРАННЫЙ ГИГ\n24.12               19:00-23:00\nКажется, мы решили собрать все, что обычно не ставят в один лайнап.\nПредновогодняя шумная тусовка, переходящая в dj сет\nРезец Цербер\n- хардкор-панк\nПолурак\n- абстрактный хип-хоп из Калуги\norisunomiii\n&        - альт метал\nmicrokosmos\nf1uter\nb2b\nYUNG-SKAUT\n(dj)\ndesign by\nSydsmpl\nВход свободный, 18+",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5875",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
       "id": "web-964a86970217",
       "title": "Applique",
       "date": "2026-12-25",
@@ -457,8 +476,8 @@
       "is_demo": false
     },
     {
-      "id": "web-07e17bf32d92",
-      "title": "7 часов назад",
+      "id": "web-089442f28b90",
+      "title": "событие",
       "date": "2026-12-31",
       "time": "22:00",
       "club": "DEX",
@@ -470,7 +489,7 @@
       "price": 3500,
       "price_text": "от 3 500 ₽",
       "bpm": "",
-      "description": "7 часов назад\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+11 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0\n0\n0",
+      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+11 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6485",
       "ticket_url": "https://gotoparty.ru/place/view/6485",
@@ -511,7 +530,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "7 часов назад\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
+      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
