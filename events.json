@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-02T12:49:00+03:00",
+    "updated_at": "2026-12-02T20:08:30+03:00",
     "sources_checked": 25,
-    "total_events": 33,
+    "total_events": 32,
     "status": "live"
   },
   "events": [
@@ -23,26 +23,6 @@
       "source_channel": "@neuroticlub",
       "source_url": "https://t.me/neuroticlub/5865",
       "ticket_url": "https://vk.ru/eniosov",
-      "is_demo": false
-    },
-    {
-      "id": "web-4c659a14fd6d",
-      "title": "RNDM",
-      "date": "2026-12-04",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Hard Techno",
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "24.11.2026 в 21:21\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nOIIO\n04 декабря 2026\n22:00\nВечеринка команды OllO в RNDM. Хедлайнеры вечера SOFIA RODINA и ROMA PTASHENKO, гость из Ростова-на-Дону MISHKA (ЛКМ) и PAVEL VOLKOV. Остальную часть лайнапа играют резиденты OllO: техно, транс, грув, электро...\nRoma Ptashenko\n,\nSofia Rodina\ntechno\ntrance\nhardgroove\nelectro\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
       "is_demo": false
     },
     {
@@ -164,6 +144,27 @@
       "is_demo": false
     },
     {
+      "id": "web-e6671afb870d",
+      "title": "RNDM",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Hard Techno",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 1350,
+      "price_text": "от 1 350 ₽",
+      "bpm": "",
+      "description": "5 часов назад\nRNDM\nБар\nг Москва\nот 1350 ₽\nсобытие\nVolya\n05 декабря 2026\n23:00\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша...\nKatsura\n,\nHorny\n,\nStepan Borin\ntechno\nhardtechno\nidm\nindustrialtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
       "id": "tg-97cbc037510a",
       "title": "ПЛЕМЕННАЯ ꐠ 5.12.26 ꐠ РИТМЫ",
       "date": "2026-12-05",
@@ -218,6 +219,25 @@
       "source_channel": "@system108",
       "source_url": "https://t.me/system108/14709",
       "ticket_url": "https://system108.com/e051226",
+      "is_demo": false
+    },
+    {
+      "id": "tg-3c54780a4005",
+      "title": "5 декабря наши ростовские друзья ЛКМ впервые проведут свою вечеринку в Москве.",
+      "date": "2026-12-05",
+      "time": "23:00",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1800,
+      "price_text": "от 1 800 ₽",
+      "bpm": "",
+      "description": "5 декабря наши ростовские друзья ЛКМ впервые проведут свою вечеринку в Москве.\nВ этом году промо отметило восьмилетие и теперь везёт частичку южного рейва в столицу.\nВ лайнапе Abelle, Nikita Zabelin, Roma Ptashenko, представители московской, питерской и южной сцен с бэктубэками, о которых вы могли только мечтать. От нашей банды выступят ROKS и Wellew.\nПомимо музыкальной программы гостей ждут воздушные перформансы и выставка «Хрупкость» от Timeless Landscapes.\nДля наших гостей действует дружеский промокод\nЛКМЛЮБИТРНДМ\nсо скидкой 20%.\n5 декабр…",
+      "source_channel": "@tusovkimoskvaturbina",
+      "source_url": "https://t.me/tusovkimoskvaturbina/2289",
+      "ticket_url": "http://lkm-moscow.ticketscloud.org/",
       "is_demo": false
     },
     {
@@ -534,45 +554,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
-      "is_demo": false
-    },
-    {
-      "id": "tg-9b5bebe789ca",
-      "title": "Вторая часть отчета с WODB: Levels. Его главные герои - вы!",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Вторая часть отчета с WODB: Levels. Его главные герои - вы!\nДо встречи 27 февраля на Neuropunk: Project Leviathan\n🐙\nПолный отчет\nпо ссылке\n📸\n:\nLPNKV\n,\nKHANEEFIVE\n,\nDMalyy\nБилеты на Нейропанк:\ndrum.ru",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22468",
-      "ticket_url": "http://drum.ru/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-0dbbe5c86499",
-      "title": "Главный рейв страны - 27 февраля! Neuropunk в VK Stadium",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "VK Stadium",
-      "metro": "Сокол",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Главный рейв страны - 27 февраля! Neuropunk в VK Stadium\nБилеты:\ndrum.ru",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22479",
-      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
