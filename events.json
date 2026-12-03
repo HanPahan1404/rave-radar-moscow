@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-02T20:08:30+03:00",
+    "updated_at": "2026-12-03T12:59:04+03:00",
     "sources_checked": 25,
-    "total_events": 32,
+    "total_events": 35,
     "status": "live"
   },
   "events": [
@@ -117,7 +117,7 @@
       "price": 2900,
       "price_text": "от 2 900 ₽",
       "bpm": "",
-      "description": "10.11.2026 в 03:12\nProdigy Con Family\nФестиваль\nг Москва\nот 2900 ₽\nсобытие\nRavers Con\n05 декабря 2026\n21:00\nRavers Con — масштабный фестиваль электронной музыки в Москве! От создателей нашумевшего Prodigy Con!\n5 декабря московский клуб DEX превратится в эпицентр рейв-культуры! 9 часов музыки, 3 танцпола, 20 артистов и атмосфера настоящего...\nLeeroy Thornhill\n,\nLady Waks\n,\nAddams\n+4 artist\nbreakbeat\ndrumnbass\ndrumandbass\nbreaks\n+\n0\n0\n0",
+      "description": "10.11.2026 в 03:12\nProdigy Con Family\nФестиваль\nг Москва\nот 2900 ₽\nсобытие\nRavers Con\n05 декабря 2026\n21:00\nRavers Con — масштабный фестиваль электронной музыки в Москве! От создателей нашумевшего Prodigy Con!\n5 декабря московский клуб DEX превратится в эпицентр рейв-культуры! 9 часов музыки, 3 танцпола, 20 артистов и атмосфера настоящего...\nLeeroy Thornhill\n,\nLady Waks\n,\nAddams\n+3 artist\nbreakbeat\ndrumnbass\ndrumandbass\nbreaks\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6230",
       "ticket_url": "https://gotoparty.ru/promo/view/6230",
@@ -158,7 +158,7 @@
       "price": 1350,
       "price_text": "от 1 350 ₽",
       "bpm": "",
-      "description": "5 часов назад\nRNDM\nБар\nг Москва\nот 1350 ₽\nсобытие\nVolya\n05 декабря 2026\n23:00\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша...\nKatsura\n,\nHorny\n,\nStepan Borin\ntechno\nhardtechno\nidm\nindustrialtechno\n0\n0\n0",
+      "description": "22 часа назад\nRNDM\nБар\nг Москва\nот 1350 ₽\nсобытие\nVolya\n05 декабря 2026\n23:00\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша...\nKatsura\n,\nHorny\n,\nStepan Borin\ntechno\nhardtechno\nidm\nindustrialtechno\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
@@ -282,8 +282,29 @@
       "is_demo": false
     },
     {
-      "id": "tg-9546b303e115",
-      "title": "Дуэт",
+      "id": "tg-f5c1e76730c6",
+      "title": "11 ДЕКАБРЯ | CORE UNDEGROUND",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Schranz",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "11 ДЕКАБРЯ | CORE UNDEGROUND\nПрезентация IIIYM - Roma Zuckerman\nИстория IIIYM началась в Красноярске. В период затишья на местной электронной сцене Рома запустил проект «ШУМ», который называл «станцией для экспериментов». Теперь эта история продолжается новым EP Roma Zuckerman\nДля релиза ребята решили соединить две школы техно в одном материале и пригласили резидента Monasterio Chain Damage записать несколько ремиксов. В его версиях гипнотические петли Ромы становятся основой жёсткого индустриального техно.\nВ лайнапе Roma Zuckerman, Chain Da…",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/512",
+      "ticket_url": "http://w.rupor.events/tickets/39661",
+      "is_demo": false
+    },
+    {
+      "id": "tg-7e9a70e4921f",
+      "title": "Голос нового техно-индастриала",
       "date": "2026-12-11",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
@@ -296,10 +317,29 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "Дуэт\nGRIM PILLARS\nна премьерном сете вгонит тяжелые сваи во второй танцпол\nMONAS✚ERIO SEASON 2026 CLOSING\n!\n11 декабря ожидаем премьерный сет\nGRIM PILLARS\n– совместного проекта нашего резидента MRAC и исполнительницы SAYNASTYA из нижегородской техно-формации Creptonit. Артисты впервые отыграли дуэтом на 13-летии Monasterio в апреле. Тогда общая эстетика переросла в нечто большее, чем просто диджей-сет.\nGRIM PILLARS\n– столкновение сакрального и первобытного, ужаса и черного юмора, напряжения и хаоса. Темная мистика, хоррор и искаженная реальн…",
+      "description": "Голос нового техно-индастриала\nPALLAH\nпрозвучит на второй сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n.\nПсевдоним российского артиста закрепился в обиходе международной хардтехно-сцены, впитавшей последние записи\nPALLAH,\nвключая релизы на Sacred Court — лейбле SNTS. Композиции продюсера звучат в сетах гегемонов жанра на Blackworks, Verknipt и Awakenings. На столь яркий карьерный спринт повлиял лайв исполнителя на 12-летии Monasterio. Выпущенный в рамках подкаста Monasterio Chamber #321, он стал его визитной карточкой — час агрессивного хардтехно и…",
       "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7397",
+      "source_url": "https://t.me/monasteriomoscow/7401",
       "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-11130e7d5997",
+      "title": "12 ДЕКАБРЯ | :data",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1200,
+      "price_text": "от 1 200 ₽",
+      "bpm": "",
+      "description": "12 ДЕКАБРЯ | :data\nП\nроекту :data исполняется 8 лет!\nЭту дату команда отмечает в компании нашего давнего друга Tobax, который специально прилетит к нам из Германии с единственным выступлением.\nTobax прошёл впечатляющий путь: от провинциальной России 2000-х до крупнейших drum and bass фестивалей мира - Let It Roll и Rampage, оставив заметный след на мировой сцене. Его история, начавшаяся более 15 лет назад, постепенно подходит к своему завершению.\nРезидентский состав :data тоже заряжен на полную. Здесь мы услышим как сольные, так и мощнейшие…",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/513",
+      "ticket_url": "https://moscow.qtickets.events/278086-data-8-years-in-motion",
       "is_demo": false
     },
     {
@@ -454,6 +494,25 @@
       "description": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I\nЭто больше, чем вечеринка — это встреча ветеранов сибирского рейва!\nØmnia Promo Group - организаторы с богатым фестивальным опытом, безупречным музыкальным вкусом и глубоким пониманием настоящей андеграунд-культуры.\nЧто будет:\nTRANCE от twilight до hi-tech\nDRUM & BASS на виниле\nФлюрный дизайн\nДемократичный бар\nPoi-performance\nВстречаемся в новом уютном заведении в самом центре города — месте, где качественный звук, правильный дизайн и особая атмосфера создадут идеальные условия для музыкального п…",
       "source_channel": "@udelalsya",
       "source_url": "https://t.me/raveadvisor/2979",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-399ac2ea0c49",
+      "title": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и…",
+      "date": "2026-12-23",
+      "time": "20:30",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и 85 SOUND SYSTEM.\nДва музыкальных мира, два совершенно разных подхода к звуку.\nHETERONIMO TRIO — авторский инструментальный джаз на пересечении академической музыки, рока и фанка. Музыкальные странствия, свободная импровизация и эксперименты с формой.\n85 SOUND SYSTEM — качающий хип-хоп с отсылками к классическому бристольскому звучанию, где речитатив и живые барабаны переплетаются с винтажными, ламповыми сэмплами и сочными синтезаторами.\nТанцевать можно. Сидеть…",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5883",
       "ticket_url": "",
       "is_demo": false
     },
