@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T11:26:01+03:00",
+    "updated_at": "2026-12-05T18:54:23+03:00",
     "sources_checked": 25,
-    "total_events": 41,
+    "total_events": 42,
     "status": "live"
   },
   "events": [
@@ -202,6 +202,26 @@
       "is_demo": false
     },
     {
+      "id": "tg-62bb29eefaa5",
+      "title": "Шарикоподшипниковская, 13с32",
+      "date": "2026-12-05",
+      "time": "21:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "1/2\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nRAVERS CON: LEEROY THORNHILL, суббота, 5 декабря\n⏱️\n21:00\n😎\nLeeroy Thornhill, LADY WAKS, Addams, Afro, Armodine, Burger, Chinarev, DJ DAN, Dzhura, Fonarev, GORDY, LIRA, Matrosov MJ, Mizo, Prime Punk, Saint Rider, Softskilla & Bass Buddy, STEPSKI MC / HOST, Virus19xx\n🕺\n💃\nот 3200₽,\nhttps://raverscon.ru/msk\n🎼\n#breakbeat\n#dnb\n🖥\nhttps://t.me/prodigycon/2002\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nМунк Бар\n📍\nНижняя Сыромятническая, 1/4с11\n🚨\nMilkShake#11 by TechFunk Russia, суббота, 5 декабря\n⏱️\n21:00-05:00\n😎\nContent of Voi…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4944",
+      "ticket_url": "https://lkm-moscow.ticketscloud.org/",
+      "is_demo": false
+    },
+    {
       "id": "web-25d2c5778f99",
       "title": "fābula HQ",
       "date": "2026-12-05",
@@ -231,7 +251,8 @@
       "genres": [
         "Hard Techno",
         "Industrial",
-        "Rave"
+        "Rave",
+        "Drum & Bass"
       ],
       "price": 1350,
       "price_text": "от 1 350 ₽",
@@ -421,23 +442,22 @@
       "is_demo": false
     },
     {
-      "id": "tg-7e9a70e4921f",
-      "title": "Голос нового техно-индастриала",
+      "id": "tg-7d2307fd596f",
+      "title": "Monasterio представляет: эксклюзивные выступления международной команды артистов в…",
       "date": "2026-12-11",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
       "metro": "Москва",
       "genres": [
         "Hard Techno",
-        "Industrial",
         "Rave"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "Голос нового техно-индастриала\nPALLAH\nпрозвучит на второй сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n.\nПсевдоним российского артиста закрепился в обиходе международной хардтехно-сцены, впитавшей последние записи\nPALLAH,\nвключая релизы на Sacred Court — лейбле SNTS. Композиции продюсера звучат в сетах гегемонов жанра на Blackworks, Verknipt и Awakenings. На столь яркий карьерный спринт повлиял лайв исполнителя на 12-летии Monasterio. Выпущенный в рамках подкаста Monasterio Chamber #321, он стал его визитной карточкой — час агрессивного хардтехно и…",
+      "description": "Monasterio представляет: эксклюзивные выступления международной команды артистов в Москве 11 декабря.\nIDENTITY MADRID\nготовит хард-шоукейс на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n!\nВпервые за долгое время в России пройдет полнокровный шоукейс европейского промо\nIDENTITY MADRID\n, за пару лет ставших звонким голосом европейского хардтехно-андеграунда. В течение ночи на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nвыступит интернациональная рейв-сборная: уроженцы Италии, Турции, Уругвая, Колумбии и Нидерландов, объединившихся в столице…",
       "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7401",
+      "source_url": "https://t.me/monasteriomoscow/7413",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
@@ -694,6 +714,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-729deb91abd1",
+      "title": "HappyNewDEX 2027",
+      "date": "2026-12-31",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Acid"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "HappyNewDEX 2027\n— Kovyazin D в составе артистов!\n31 декабря\nОдин из самых узнаваемых и востребованных диджеев электронной сцены,\nKovyazin D\nпроведёт новогоднюю ночь вместе с нами.\nЗа плечами Дмитрия более двадцати лет увлечения электронной музыкой, выступления на знаковых площадках и фестивалях, а также релизы на зарубежных лейблах M>O>S, Craigie Knowes, Brokntoys и Chiwax. Особое место в его музыкальной коллекции занимают электро, эйсид-хаус и нью-бит.\nБилеты на HAPPYNEWDEX 2027 уже в продаже.",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1856",
+      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
+      "is_demo": false
+    },
+    {
       "id": "web-1c325c4480d7",
       "title": "Monasterio",
       "date": "2027-02-09",
@@ -732,25 +771,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
-      "is_demo": false
-    },
-    {
-      "id": "tg-076555e991f3",
-      "title": "Москва! У вас последний шанс забрать ложу на Neuropunk 27 февраля",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "🔥\nМосква! У вас последний шанс забрать ложу на Neuropunk 27 февраля\n!\nВ продаже осталось всего\nДВЕ\nштуки!\nЕсли планировали отдыхать своей компанией с лучшим видом на зал и сцену — самое время забирать! Больше их не будет.\nОстальные категории билетов тоже\nстремительно тают\n. Успеваем!\nБилеты:\ndrum.ru",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22482",
-      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
