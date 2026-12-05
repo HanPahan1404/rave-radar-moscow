@@ -1,30 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-04T19:11:37+03:00",
+    "updated_at": "2026-12-05T11:26:01+03:00",
     "sources_checked": 25,
     "total_events": 41,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-3981d4801161",
-      "title": "Запретный запрет",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Acid"
-      ],
-      "price": 0,
-      "price_text": "Бесплатно",
-      "bpm": "",
-      "description": "03/12\n20:00\nЗапретный запрет\nПневмоторакс\nCops On Acid\nДед ковбой\nЖйва\nвход свободный\n18+",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5885",
-      "ticket_url": "",
-      "is_demo": false
-    },
     {
       "id": "tg-efd1cab5a733",
       "title": "ЛАЙН АП",
@@ -64,6 +45,45 @@
       "is_demo": false
     },
     {
+      "id": "tg-b65921a8ed5c",
+      "title": "ОКТА",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "1/2\n🚘\nОКТА\n📍\nПодкопаевский пер., 2/6с1\n🚨\nNO WAVE! 5 ЛЕТ, пятница, 4 декабря\n⏱️\n21:00\n😎\nЛето в городе (live), Кирилл Городний (импров-лайв), Тимур Птахин (live), Хассан Мустафин и Владимир Сидоров (live), Ranishe Niyaak, Silver, Bogdamn, Ильдар Иксанов, Андрей Клинг\n🕺\n💃\nот 2500₽,\nhttps://nowave.ticketscloud.org\n🎼\n#electronic\n#live\n🖥\nhttps://t.me/Vspiskah/20283\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nСТВОЛОВИДЕНИЕ 2027, пятница, 4 декабря\n⏱️\n23:00\n😎\nCream Soda, Locked Club, RLGN, Sasha Khizhnyakov и другие\n🕺\n💃\nот 8000₽,\nhttp…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4942",
+      "ticket_url": "https://nowave.ticketscloud.org/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-7c8b68bcb6e2",
+      "title": "OMUT by Cyclone",
+      "date": "2026-12-04",
+      "time": "22:00",
+      "club": "ДК Кристалл",
+      "metro": "Площадь Ильича",
+      "genres": [
+        "Acid",
+        "Rave"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "2/2\n🚘\nOMUT by Cyclone\n📍\nБольшая Никитская, 58\n🚨\nPEREDEL YARD x OMUT, пятница, 4 декабря\n⏱️\n22:00-04:00\n😎\nBlaktone, Peredel\n🕺\n💃\n🎼\n#housemusic\n#techno\n#hypnotic\n🖥\nhttps://t.me/omutbycyclone/811\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nATLAS\n📍\nСтолярный пер., 3к17\n🚨\nBassmaticBOX Face2Face, пятница, 4 декабря\n⏱️\n23:00\n😎\nW.D.L & Nobe, Highlite, Stereoporno, Deflee, F.A.R, Agata & Vlad Che, Re Power, Monado & Arsia, Gezin, Vaalor, Sham Jam, Sorkin, Roberto Gajanny, Georgie Navi, Nopopstar, Kholina, Kirru, MC Shayon\n🕺\n💃\nот 2000Р билеты\n🎼\n#house\n#melodichouse\n#indieda…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4943",
+      "ticket_url": "https://rupor.events/event/2026-12-04-alfa-kristall-badgrub",
+      "is_demo": false
+    },
+    {
       "id": "tg-1d6ac0953393",
       "title": "4 ДЕКАБРЯ | OllO",
       "date": "2026-12-04",
@@ -73,8 +93,8 @@
       "genres": [
         "Rave"
       ],
-      "price": 200,
-      "price_text": "от 200 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
       "description": "4 ДЕКАБРЯ | OllO\nВечеринка команды OllO в RNDM. Хедлайнеры вечера SOFIA RODINA и ROMA PTASHENKO, гость из Ростова-на-Дону MISHKA (ЛКМ) и PAVEL VOLKOV. Остальную часть лайнапа играют резиденты OllO: техно, транс, грув, электро.\nROMA PTASHENKO\nSOFIA RODINA\nMISHKA | ЛКМ\nPAVEL VOLKOV\nSHISHKOVA\nEBN\nSARATSUKERMAN\nWI:T\nTAGIN\nSTAS KALISTA\nНачало: 22:00\nБилеты\nollo.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -100,6 +120,26 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6332",
       "ticket_url": "https://gotoparty.ru/place/view/6332",
+      "is_demo": false
+    },
+    {
+      "id": "web-e710e95571d5",
+      "title": "Окта",
+      "date": "2026-12-05",
+      "time": "00:30",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "04.12.2026 в 00:30\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nСуббота\n05 декабря 2026\n22:00\nЧетыре часа музыкальной химии — София Родина и Рома Пташенко отыграют совместный сет 5 декабря в «Окте»\nСубботнюю ночь откроет Rolias — сооснователь музыкального объединения w8rhythm и обладатель интересной коллекции винила, которую уже успела...\nSofia Rodina\n,\nVlas Leskin\n,\nRoma Ptashenko\ntechno\nbreakbeat\ntrance\nidm\nebm\ntribal\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6843",
+      "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     },
     {
@@ -179,26 +219,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6332",
       "ticket_url": "https://gotoparty.ru/place/view/6332",
-      "is_demo": false
-    },
-    {
-      "id": "web-e710e95571d5",
-      "title": "Окта",
-      "date": "2026-12-05",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Industrial",
-        "Rave"
-      ],
-      "price": 1500,
-      "price_text": "от 1 500 ₽",
-      "bpm": "",
-      "description": "18 часов назад\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nСуббота\n05 декабря 2026\n22:00\nЧетыре часа музыкальной химии — София Родина и Рома Пташенко отыграют совместный сет 5 декабря в «Окте»\nСубботнюю ночь откроет Rolias — сооснователь музыкального объединения w8rhythm и обладатель интересной коллекции винила, которую уже успела...\nSofia Rodina\n,\nVlas Leskin\n,\nRoma Ptashenko\ntechno\nbreakbeat\ntrance\nidm\nebm\ntribal\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6843",
-      "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     },
     {
@@ -289,8 +309,8 @@
       "genres": [
         "Rave"
       ],
-      "price": 1900,
-      "price_text": "от 1 900 ₽",
+      "price": 200,
+      "price_text": "от 200 ₽",
       "bpm": "",
       "description": "5 декабря наши ростовские друзья ЛКМ впервые проведут свою вечеринку в Москве.\nВ этом году промо отметило восьмилетие и теперь везёт частичку южного рейва в столицу.\nВ лайнапе Abelle, Nikita Zabelin, Roma Ptashenko, представители московской, питерской и южной сцен с бэктубэками, о которых вы могли только мечтать. От нашей банды выступят ROKS и Wellew.\nПомимо музыкальной программы гостей ждут воздушные перформансы и выставка «Хрупкость» от Timeless Landscapes.\nДля наших гостей действует дружеский промокод\nЛКМЛЮБИТРНДМ\nсо скидкой 20%.\n5 декабр…",
       "source_channel": "@tusovkimoskvaturbina",
@@ -373,7 +393,7 @@
       "price": 700,
       "price_text": "от 700 ₽",
       "bpm": "",
-      "description": "19 часов назад\nRNDM\nБар\nг Москва\nот 700 ₽\nсобытие\nCore Undeground\n11 декабря 2026\n23:00\nПрезентация IIIYM - Roma Zuckerman\nИстория IIIYM началась в Красноярске. В период затишья на местной электронной сцене Рома запустил проект «ШУМ», который называл «станцией для экспериментов». Теперь эта история продолжается новым EP Roma Zuckerman...\nRoma Zuckerman\ntechno\nindustrialtechno\nhypnotic\nshranz\n+\n0\n0\n0",
+      "description": "04.12.2026 в 00:03\nRNDM\nБар\nг Москва\nот 700 ₽\nсобытие\nCore Undeground\n11 декабря 2026\n23:00\nПрезентация IIIYM - Roma Zuckerman\nИстория IIIYM началась в Красноярске. В период затишья на местной электронной сцене Рома запустил проект «ШУМ», который называл «станцией для экспериментов». Теперь эта история продолжается новым EP Roma Zuckerman...\nRoma Zuckerman\ntechno\nindustrialtechno\nhypnotic\nshranz\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
@@ -434,7 +454,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "18 часов назад\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data 8 лет\n12 декабря 2026\n22:00\nПроекту :data исполняется 8 лет!\nЭту дату команда отмечает в компании нашего давнего друга Tobax, который специально прилетит к нам из Германии с единственным выступлением.\nTobax прошёл впечатляющий путь: от провинциальной России 2000-х до...\nTobax\n,\nSubwave\n,\nCutworx\n,\nUntrue\n,\nCnof\n+3 artist\ndrumandbass\ndnb\ndrumnbass\njungle\njumpup\n+\n0\n0\n0",
+      "description": "04.12.2026 в 00:40\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data 8 лет\n12 декабря 2026\n22:00\nПроекту :data исполняется 8 лет!\nЭту дату команда отмечает в компании нашего давнего друга Tobax, который специально прилетит к нам из Германии с единственным выступлением.\nTobax прошёл впечатляющий путь: от провинциальной России 2000-х до...\nTobax\n,\nSubwave\n,\nCutworx\n,\nUntrue\n,\nCnof\n+3 artist\ndrumandbass\ndnb\ndrumnbass\njungle\njumpup\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2807",
       "ticket_url": "https://gotoparty.ru/promo/view/2807",
@@ -631,25 +651,6 @@
       "description": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и 85 SOUND SYSTEM.\nДва музыкальных мира, два совершенно разных подхода к звуку.\nHETERONIMO TRIO — авторский инструментальный джаз на пересечении академической музыки, рока и фанка. Музыкальные странствия, свободная импровизация и эксперименты с формой.\n85 SOUND SYSTEM — качающий хип-хоп с отсылками к классическому бристольскому звучанию, где речитатив и живые барабаны переплетаются с винтажными, ламповыми сэмплами и сочными синтезаторами.\nТанцевать можно. Сидеть…",
       "source_channel": "@neuroticlub",
       "source_url": "https://t.me/neuroticlub/5883",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "tg-9fb36de11a6d",
-      "title": "ОЧЕНЬ СТРАННЫЙ ГИГ",
-      "date": "2026-12-24",
-      "time": "19:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Hardcore"
-      ],
-      "price": 0,
-      "price_text": "Бесплатно",
-      "bpm": "",
-      "description": "ОЧЕНЬ СТРАННЫЙ ГИГ\n24.12               19:00-23:00\nКажется, мы решили собрать все, что обычно не ставят в один лайнап.\nПредновогодняя шумная тусовка, переходящая в dj сет\nРезец Цербер\n- хардкор-панк\nПолурак\n- абстрактный хип-хоп из Калуги\norisunomiii\n&        - альт метал\nmicrokosmos\nf1uter\nb2b\nYUNG-SKAUT\n(dj)\ndesign by\nSydsmpl\nВход свободный, 18+",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5875",
       "ticket_url": "",
       "is_demo": false
     },
