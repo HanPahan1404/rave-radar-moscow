@@ -1,127 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T18:54:23+03:00",
+    "updated_at": "2026-12-06T11:23:10+03:00",
     "sources_checked": 25,
-    "total_events": 42,
+    "total_events": 37,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-efd1cab5a733",
-      "title": "ЛАЙН АП",
-      "date": "2026-12-04",
-      "time": "18:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 700,
-      "price_text": "от 700 ₽",
-      "bpm": "",
-      "description": "⚡\nЛАЙН АП\nGreengoo's Proof Of Fuzz\nГараж-рок фестиваль 4.12\n⚡\n18:00-19:00\nDJ Misty Lane\n19:00-19:30\nThe Outheads\n19:45-20:30\nThe Tape Rollers\n20:45-21:30\nThe Thunderbeats\n21:45-22:30\nThe Cavestompers!\n🎟️\nПросьба для входа по возможности подготовить наличные без сдачи\n🙏\n🗓️\n04.12.26\n⏰\nНачало: 18:00\n⚡\nВход: донат от 700р\n🍹\nМесто проведения: Москва,\nНевротик\n, ул. Яузская, д. 5\n#djgreengoo\n#greengoosproofoffuzz\n#proofoffuzz\n#thunderbeats\n#cavestompers\n#taperollers\n#outheads\n#mistylane\n#garage\n#garagerock\n#surfrockparty\n#hawaiiansurfrockparty\n#не…",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5897",
-      "ticket_url": "https://vk.ru/misty_lane",
-      "is_demo": false
-    },
-    {
-      "id": "tg-c43fb3981ed7",
-      "title": "FAQ: СТВОЛОВИДЕНИЕ 2027",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "club": "ARMA",
-      "metro": "Дубровка",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "FAQ: СТВОЛОВИДЕНИЕ 2027\n💖\nУже сегодня встречаемся на главном музыкальном конкурсе этого года! Пока вы собираете праздничные образы и определяетесь с фаворитами, отвечаем на самые популярные вопросы.\n❤️\nОСНОВНАЯ ИНФОРМАЦИЯ\nГде и когда пройдет Стволовидение?\n❤️\nDEX\n, Шарикоподшипниковская улица, 13, стр. 32, Москва\n4 декабря, пятница\nЛокация для удобства:\nhttps://yandex.ru/maps/-/CLW0uKN1\nВо сколько приходить? Что делать, если опаздываю?\n❤️\nДвери DEX откроются в 19:00, начало мероприятия и съемки Стволовидения – в 20:00. Вход работает весь веч…",
-      "source_channel": "@stvolrecords",
-      "source_url": "https://t.me/stvolrecords/2369",
-      "ticket_url": "https://yandex.ru/maps/-/CLW0uKN1",
-      "is_demo": false
-    },
-    {
-      "id": "tg-b65921a8ed5c",
-      "title": "ОКТА",
-      "date": "2026-12-04",
-      "time": "21:00",
-      "club": "ARMA",
-      "metro": "Дубровка",
-      "genres": [
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "1/2\n🚘\nОКТА\n📍\nПодкопаевский пер., 2/6с1\n🚨\nNO WAVE! 5 ЛЕТ, пятница, 4 декабря\n⏱️\n21:00\n😎\nЛето в городе (live), Кирилл Городний (импров-лайв), Тимур Птахин (live), Хассан Мустафин и Владимир Сидоров (live), Ranishe Niyaak, Silver, Bogdamn, Ильдар Иксанов, Андрей Клинг\n🕺\n💃\nот 2500₽,\nhttps://nowave.ticketscloud.org\n🎼\n#electronic\n#live\n🖥\nhttps://t.me/Vspiskah/20283\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nСТВОЛОВИДЕНИЕ 2027, пятница, 4 декабря\n⏱️\n23:00\n😎\nCream Soda, Locked Club, RLGN, Sasha Khizhnyakov и другие\n🕺\n💃\nот 8000₽,\nhttp…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4942",
-      "ticket_url": "https://nowave.ticketscloud.org/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-7c8b68bcb6e2",
-      "title": "OMUT by Cyclone",
-      "date": "2026-12-04",
-      "time": "22:00",
-      "club": "ДК Кристалл",
-      "metro": "Площадь Ильича",
-      "genres": [
-        "Acid",
-        "Rave"
-      ],
-      "price": 500,
-      "price_text": "от 500 ₽",
-      "bpm": "",
-      "description": "2/2\n🚘\nOMUT by Cyclone\n📍\nБольшая Никитская, 58\n🚨\nPEREDEL YARD x OMUT, пятница, 4 декабря\n⏱️\n22:00-04:00\n😎\nBlaktone, Peredel\n🕺\n💃\n🎼\n#housemusic\n#techno\n#hypnotic\n🖥\nhttps://t.me/omutbycyclone/811\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nATLAS\n📍\nСтолярный пер., 3к17\n🚨\nBassmaticBOX Face2Face, пятница, 4 декабря\n⏱️\n23:00\n😎\nW.D.L & Nobe, Highlite, Stereoporno, Deflee, F.A.R, Agata & Vlad Che, Re Power, Monado & Arsia, Gezin, Vaalor, Sham Jam, Sorkin, Roberto Gajanny, Georgie Navi, Nopopstar, Kholina, Kirru, MC Shayon\n🕺\n💃\nот 2000Р билеты\n🎼\n#house\n#melodichouse\n#indieda…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4943",
-      "ticket_url": "https://rupor.events/event/2026-12-04-alfa-kristall-badgrub",
-      "is_demo": false
-    },
-    {
-      "id": "tg-1d6ac0953393",
-      "title": "4 ДЕКАБРЯ | OllO",
-      "date": "2026-12-04",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "4 ДЕКАБРЯ | OllO\nВечеринка команды OllO в RNDM. Хедлайнеры вечера SOFIA RODINA и ROMA PTASHENKO, гость из Ростова-на-Дону MISHKA (ЛКМ) и PAVEL VOLKOV. Остальную часть лайнапа играют резиденты OllO: техно, транс, грув, электро.\nROMA PTASHENKO\nSOFIA RODINA\nMISHKA | ЛКМ\nPAVEL VOLKOV\nSHISHKOVA\nEBN\nSARATSUKERMAN\nWI:T\nTAGIN\nSTAS KALISTA\nНачало: 22:00\nБилеты\nollo.ticketscloud.org",
-      "source_channel": "@rndmciub",
-      "source_url": "https://t.me/rndmcIub/510",
-      "ticket_url": "https://ollo.ticketscloud.org/",
-      "is_demo": false
-    },
-    {
-      "id": "web-f459c660cd53",
-      "title": "fābula HQ",
-      "date": "2026-12-04",
-      "time": "23:00",
-      "club": "fābula HQ",
-      "metro": "Курская / Бауманская",
-      "genres": [
-        "Hardcore",
-        "Rave"
-      ],
-      "price": 1400,
-      "price_text": "от 1 400 ₽",
-      "bpm": "",
-      "description": "09.11.2026 в 20:39\nfābula HQ\nАрт пространство\nг Москва\nот 1400 ₽\nсобытие\nWires\n04 декабря 2026\n23:00\nМы долго ждали правильного момента и идеальной локации, чтобы снова сойтись в едином ритме. Индустриальные стены, бетон, темнота. Пространство Fābula HQ на «Кристалле» с его брутальными промышленными масштабами буквально создано для этой ночи.\nВас ждет аудиовизуальный...\nfuturebass\nwitchhouse\nhardcore\nhappyhardcore\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6332",
-      "ticket_url": "https://gotoparty.ru/place/view/6332",
-      "is_demo": false
-    },
     {
       "id": "web-e710e95571d5",
       "title": "Окта",
@@ -330,8 +214,8 @@
       "genres": [
         "Rave"
       ],
-      "price": 200,
-      "price_text": "от 200 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
       "description": "5 декабря наши ростовские друзья ЛКМ впервые проведут свою вечеринку в Москве.\nВ этом году промо отметило восьмилетие и теперь везёт частичку южного рейва в столицу.\nВ лайнапе Abelle, Nikita Zabelin, Roma Ptashenko, представители московской, питерской и южной сцен с бэктубэками, о которых вы могли только мечтать. От нашей банды выступят ROKS и Wellew.\nПомимо музыкальной программы гостей ждут воздушные перформансы и выставка «Хрупкость» от Timeless Landscapes.\nДля наших гостей действует дружеский промокод\nЛКМЛЮБИТРНДМ\nсо скидкой 20%.\n5 декабр…",
       "source_channel": "@tusovkimoskvaturbina",
@@ -571,7 +455,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nAnna Sunnet\n,\nChillhomers\n+2 artist\ndnb\ntechstep…",
+      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nChillhomers\n,\nJazzman\ndnb\ntechstep\npostliquid\nli…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6560",
       "ticket_url": "https://gotoparty.ru/promo/view/6560",
@@ -691,6 +575,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2429",
       "ticket_url": "https://gotoparty.ru/promo/view/2429",
+      "is_demo": false
+    },
+    {
+      "id": "tg-f26969882bc8",
+      "title": "Sisters with transistors III",
+      "date": "2026-12-26",
+      "time": "23:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": 700,
+      "price_text": "от 700 ₽",
+      "bpm": "",
+      "description": "Sisters with transistors III\nA day and evening of outrageous women's electronics\n⚔️\nОднодневный фестиваль женской экспериментальной электроники. От нойза и DIY-синтезаторов до сетов для прослушивания на мягком мху, где флейты переплетаются с вокалом и полевыми записями. В лайнапе уже знакомые имена и музыкантки, которые подались на наш опен-колл. Начнем в 17:00, а закончим ночью серией диджей-сетов.\nHeadliners\nAdelheid\nPolina Shmonina\nVYRVALEKS\nGonaitei\nxsla\nCall them Joe\nOpen-call artists\nAnka O\nNordrose\nSofia Ivanova\nSo fa(r)\n(Киров)\nMarie…",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5903",
+      "ticket_url": "https://band.link/alea",
       "is_demo": false
     },
     {
