@@ -1,264 +1,66 @@
 {
   "meta": {
-    "updated_at": "2026-12-06T18:55:25+03:00",
+    "updated_at": "2026-12-07T11:57:55+03:00",
     "sources_checked": 25,
-    "total_events": 36,
+    "total_events": 27,
     "status": "live"
   },
   "events": [
     {
-      "id": "web-e710e95571d5",
-      "title": "Окта",
-      "date": "2026-12-05",
-      "time": "00:30",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
+      "id": "tg-85325ad7be96",
+      "title": "события на этой неделе",
+      "date": "2026-12-07",
+      "time": "18:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
       "genres": [
-        "Industrial",
-        "Rave"
+        "Drum & Bass"
       ],
-      "price": 1500,
-      "price_text": "от 1 500 ₽",
+      "price": 0,
+      "price_text": "Бесплатно",
       "bpm": "",
-      "description": "04.12.2026 в 00:30\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nСуббота\n05 декабря 2026\n22:00\nЧетыре часа музыкальной химии — София Родина и Рома Пташенко отыграют совместный сет 5 декабря в «Окте»\nСубботнюю ночь откроет Rolias — сооснователь музыкального объединения w8rhythm и обладатель интересной коллекции винила, которую уже успела...\nSofia Rodina\n,\nVlas Leskin\n,\nRoma Ptashenko\ntechno\nbreakbeat\ntrance\nidm\nebm\ntribal\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6843",
-      "ticket_url": "https://gotoparty.ru/place/view/6843",
+      "description": "события на этой неделе:\n07.12.26\nчтобы танцевать\n- вход свободный\n08.12.26\nкинопоказ «гордость и предубеждение и зомби»\n-  вход по регистрации\n09.12.26\nурбан джангл\n- вход свободный\n10.12.26\nдед отморозок, курочка и олень людоед-мутант\n- вход по регистрации\n11.12.26\nбромовское движение\n- вход свободный\n12.12.26\nmake abstract dead again\n12.12.26\nвесёлые диджеи - вход свободный\n13.12.26\nseattle sound fest\n…\nНАПОМИНАЕМ, что по будням теперь работаем с 18:00 до 02:00",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5913",
+      "ticket_url": "",
       "is_demo": false
     },
     {
-      "id": "web-2d411405ffc6",
-      "title": "Kelayx Dj / продюсер г Балашиха",
-      "date": "2026-12-05",
+      "id": "tg-40f17d0db8a5",
+      "title": "невротик",
+      "date": "2026-12-07",
+      "time": "23:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 0,
+      "price_text": "Бесплатно",
+      "bpm": "",
+      "description": "невротик\npinned «\nсобытия на этой неделе:  07.12.26 чтобы танцевать - вход свободный  08.12.26 кинопоказ «гордость и предубеждение и зомби» -  вход по регистрации  09.12.26 урбан джангл - вход свободный  10.12.26  дед отморозок, курочка и олень людоед-мутант  - вход по регистрации…\n»",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5915",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-40e0d89ae623",
+      "title": "УРБАН ДЖАНГЛ!",
+      "date": "2026-12-09",
       "time": "19:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
+      "club": "Невротик",
+      "metro": "Китай-город",
       "genres": [
         "Drum & Bass"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 0,
+      "price_text": "Бесплатно",
       "bpm": "",
-      "description": "09.11.2026 в 19:35\nKelayx\nDj / продюсер\nг Балашиха\nFREE\nсобытие\nПрешас\n05 декабря 2026\n19:00\nЗакрываем 2026 год громко. Завезём вам декабрьский годный грув, синтез и пару лишних килограммов баса. Последняя вечеринка - не пропусти финальный замес. Встречаемся на танцполе в 19:00...\nDj Puza TGK\n,\nKelayx\n,\nAnton Make\n,\nNeinzge\n,\nGogen\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/artist/view/4228",
-      "ticket_url": "https://gotoparty.ru/artist/view/4228",
-      "is_demo": false
-    },
-    {
-      "id": "web-77f0842643ae",
-      "title": "Prodigy Con Family",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 2900,
-      "price_text": "от 2 900 ₽",
-      "bpm": "",
-      "description": "10.11.2026 в 03:12\nProdigy Con Family\nФестиваль\nг Москва\nот 2900 ₽\nсобытие\nRavers Con\n05 декабря 2026\n21:00\nRavers Con — масштабный фестиваль электронной музыки в Москве! От создателей нашумевшего Prodigy Con!\n5 декабря московский клуб DEX превратится в эпицентр рейв-культуры! 9 часов музыки, 3 танцпола, 20 артистов и атмосфера настоящего...\nLeeroy Thornhill\n,\nFonarev\n,\nLady Waks\n,\nMIZO\n+6 artist\nbreakbeat\ndrumnbass\ndrumandbass\nbreaks\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/6230",
-      "ticket_url": "https://gotoparty.ru/promo/view/6230",
-      "is_demo": false
-    },
-    {
-      "id": "tg-daabb7e005f2",
-      "title": "4 и 5 декабря RAVERS CON (от создателей",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 600,
-      "price_text": "от 600 ₽",
-      "bpm": "",
-      "description": "4 и 5 декабря RAVERS CON (от создателей\nPRODIGY\nCON\n)\nПо промокоду TECHNOKALENDAR лови скидку\n🎁\nХедлайнеры — LEEROY THORNHILL и несравненная LADY WAKS!\nСооснователь The Prodigy, прошедший с группой путь от первых британских рейвов до мировых стадионов. Десять лет в оригинальном составе — с 1990 по 2000 год. После — собственная музыка и карьера диджея. В декабре Лирой привезёт свою энергию на Ravers Con — в Питер и Москву!\n9 часов брейкбита, драм-н-бейса и рейва без жанровых границ. А на Tribute Arena — сеты, посвящённые легендам электронной…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4939",
-      "ticket_url": "https://raverscon.ru/spb?utm_source=telegram&amp;utm_medium=technocalendarspb&amp;utm_campaign=technocalendar",
-      "is_demo": false
-    },
-    {
-      "id": "tg-62bb29eefaa5",
-      "title": "Шарикоподшипниковская, 13с32",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "club": "ARMA",
-      "metro": "Дубровка",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 1500,
-      "price_text": "от 1 500 ₽",
-      "bpm": "",
-      "description": "1/2\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nRAVERS CON: LEEROY THORNHILL, суббота, 5 декабря\n⏱️\n21:00\n😎\nLeeroy Thornhill, LADY WAKS, Addams, Afro, Armodine, Burger, Chinarev, DJ DAN, Dzhura, Fonarev, GORDY, LIRA, Matrosov MJ, Mizo, Prime Punk, Saint Rider, Softskilla & Bass Buddy, STEPSKI MC / HOST, Virus19xx\n🕺\n💃\nот 3200₽,\nhttps://raverscon.ru/msk\n🎼\n#breakbeat\n#dnb\n🖥\nhttps://t.me/prodigycon/2002\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nМунк Бар\n📍\nНижняя Сыромятническая, 1/4с11\n🚨\nMilkShake#11 by TechFunk Russia, суббота, 5 декабря\n⏱️\n21:00-05:00\n😎\nContent of Voi…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4944",
-      "ticket_url": "https://lkm-moscow.ticketscloud.org/",
-      "is_demo": false
-    },
-    {
-      "id": "web-25d2c5778f99",
-      "title": "fābula HQ",
-      "date": "2026-12-05",
-      "time": "22:00",
-      "club": "fābula HQ",
-      "metro": "Курская / Бауманская",
-      "genres": [
-        "Hard Techno",
-        "Rave"
-      ],
-      "price": 1500,
-      "price_text": "от 1 500 ₽",
-      "bpm": "",
-      "description": "10.11.2026 в 03:26\nfābula HQ\nАрт пространство\nг Москва\nот 1500 ₽\nсобытие\nЛКМ\n05 декабря 2026\n22:00\nВосемь лет ростовская публика проверяла, насколько круто мы делаем вечеринки. Пора признать — круто.\nТеперь пришло время Москве нас тоже затестить. 5 декабря — первая самостоятельная вечеринка ЛКМ в столице. Везём с собой друзей, музыку, немного...\nWelleW\n,\nAbelle\n,\nMark S\n,\nNikita Zabelin\n+2 artist\ntechno\ntrance\nidm\nhardtechno\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6332",
-      "ticket_url": "https://gotoparty.ru/place/view/6332",
-      "is_demo": false
-    },
-    {
-      "id": "web-e6671afb870d",
-      "title": "RNDM",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Hard Techno",
-        "Industrial",
-        "Rave",
-        "Drum & Bass"
-      ],
-      "price": 1350,
-      "price_text": "от 1 350 ₽",
-      "bpm": "",
-      "description": "02.12.2026 в 14:45\nRNDM\nБар\nг Москва\nот 1350 ₽\nсобытие\nVolya\n05 декабря 2026\n23:00\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша...\nKatsura\n,\nHorny\n,\nStepan Borin\ntechno\nhardtechno\nidm\nindustrialtechno\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
-      "is_demo": false
-    },
-    {
-      "id": "tg-97cbc037510a",
-      "title": "ПЛЕМЕННАЯ ꐠ 5.12.26 ꐠ РИТМЫ",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "ПЛЕМЕННАЯ ꐠ 5.12.26 ꐠ РИТМЫ\nВ современной жизни мы слишком многое проживаем головой — думаем, планируем, решаем, спешим. Но в нас всё ещё живёт простая и древняя потребность слышать ритм, двигаться и танцевать вместе с другими.\n🗿\nПЛЕМЕННАЯ\n🗿\n— вечеринка с атмосферой фестиваля, где этническая музыка, танец и пространство соединяются ради одного — первобытного удовольствия двигаться.\nOrganic House ◇ Live ◇ Tribal Bass:\n◈ ANIGAMIS\n◈ ARILOU\n◈ GYPSYDOG\n◈ QUANTUM GREG\n◈ SVAROG\n◈ DJULIYA\n◈ EVE CALIP\n◈ KAMBO & YAGAA\n◈ LAKSMI\n◈ RAFUZE\n◈ SPACEBUDDHA\n◈…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4938",
-      "ticket_url": "https://w.rupor.biz/tickets/33146",
-      "is_demo": false
-    },
-    {
-      "id": "tg-ca9af0094ceb",
-      "title": "5 ДЕКАБРЯ | VOLYA",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "5 ДЕКАБРЯ | VOLYA\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша первая дебютная вечеринка! наш последний яркий подарок в уходящем году.»\nAPOLLINARIS\nHORNY B2B VASILII VOLCHOK\nKATSURA\nLAVIA\nSTEPAN BORIN\nVASI RAVE\nVOLCHIY VOY\nНачало: 23:00\nБилеты\nflat.audio/tickets/1002870",
-      "source_channel": "@rndmciub",
-      "source_url": "https://t.me/rndmcIub/511",
-      "ticket_url": "https://flat.audio/tickets/1002870",
-      "is_demo": false
-    },
-    {
-      "id": "tg-0cb21f4e3d81",
-      "title": "05.12 ПОХМЕЛ ПАТИ",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "❗️\n05.12 ПОХМЕЛ ПАТИ\nBADGRUB решили, что одного дня рождения мало. в субботу в березке будет второй рейв, и теперь они не на сцене, а вместе со всеми, так что приходите сначала на закуски, а потом на танцпол\nКАРАОКЕ/ЦЫГАНЕ\nSKANDAL\nКАССЕТА\nХАУС СЕТ ОТ BADGRUB\nАУДИОВИРУСЫ\nBADGRUB\nEOSTRA\nарт от ИРЫ БЕСПАЛОВОЙ\n🎫\n:\nбилеты",
-      "source_channel": "@system108",
-      "source_url": "https://t.me/system108/14720",
-      "ticket_url": "https://system108.com/e051226",
-      "is_demo": false
-    },
-    {
-      "id": "tg-3c54780a4005",
-      "title": "5 декабря наши ростовские друзья ЛКМ впервые проведут свою вечеринку в Москве.",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "fābula HQ",
-      "metro": "Курская / Бауманская",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "5 декабря наши ростовские друзья ЛКМ впервые проведут свою вечеринку в Москве.\nВ этом году промо отметило восьмилетие и теперь везёт частичку южного рейва в столицу.\nВ лайнапе Abelle, Nikita Zabelin, Roma Ptashenko, представители московской, питерской и южной сцен с бэктубэками, о которых вы могли только мечтать. От нашей банды выступят ROKS и Wellew.\nПомимо музыкальной программы гостей ждут воздушные перформансы и выставка «Хрупкость» от Timeless Landscapes.\nДля наших гостей действует дружеский промокод\nЛКМЛЮБИТРНДМ\nсо скидкой 20%.\n5 декабр…",
-      "source_channel": "@tusovkimoskvaturbina",
-      "source_url": "https://t.me/tusovkimoskvaturbina/2289",
-      "ticket_url": "http://lkm-moscow.ticketscloud.org/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-3822e8b9e734",
-      "title": "PRIVATE PERSONS X — ЯРОСЛАВЛЬ, UF",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Industrial"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "PRIVATE PERSONS X — ЯРОСЛАВЛЬ, UF\n5 декабря\nПредставляем состав артистов ярославльской даты юбилейной серии PRIVATE PERSONS.\nЗа неделю до большого юбилея в Москве отправляемся в UF вместе с основателем лейбла Hespermen и резидентами RLGN и Any Act, чьи релизы стали важной частью каталога PRIVATE PERSONS. В Ярославле к команде лейбла присоединится Arkadich — диджей и селектор, неоднократно выступавший на событиях PRIVATE PERSONS, Forever Punk и СТВОЛ.\nСостав артистов\n:\nHespermen\nRLGN\nAny Act\nArkadich\nБИЛЕТЫ ДОСТУПНЫ ПО ССЫЛКЕ",
-      "source_channel": "@privatepersons",
-      "source_url": "https://t.me/privatepersons/2385",
-      "ticket_url": "https://privatepersons.net/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-594388961458",
-      "title": "PRIVATE PERSONS X — 2016–2026",
-      "date": "2026-12-05",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Industrial"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "PRIVATE PERSONS X — 2016–2026\n05.12 / UF / Ярославль\n12.12 / DEX / Москва\nВ преддверии юбилейных событий собрали небольшую ретроспективу PRIVATE PERSONS.\nВ карусели рассказываем, с чего начиналась история лейбла, как его пластинки оказались в сетах мировых артистов и к чему за десять лет привела идея выпуска первого винилового релиза.\nБилеты:\nprivatepersons.net\n⁠\nSTAY TRUE, STAY PRIVATE",
-      "source_channel": "@privatepersons",
-      "source_url": "https://t.me/privatepersons/2396",
-      "ticket_url": "https://privatepersons.net/?utm_source=chatgpt.com",
+      "description": "УРБАН ДЖАНГЛ!\nВ среду 9 декабря закрываем сезон заключительной в этом году вечеринкой Урбан Джангл.\nНа этот раз дадим максимальную свободу творчеству и импровизации!\nРэйдж\nи\nБукей\nготовят свои самые убойные пластинки,\nЭспума\nи\nИнкей\nскрестят свои коллекции, смешают непривычное и попытаются дополнить (или даже превзойти) друг друга, а\nЛоутек\nбудет зажигать танцпол насыщенными амен-брейками!\nОсобым деликатесом станет выступление\nСережи Элоун\n, который отыграет собственный материал, вышедший на виниле за последние несколько лет.\nЭту вечеринку м…",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5911",
+      "ticket_url": "https://yandex.ru/maps/-/CDx2YC7T",
       "is_demo": false
     },
     {
@@ -501,25 +303,6 @@
       "is_demo": false
     },
     {
-      "id": "web-28f62398482c",
-      "title": "Pravda",
-      "date": "2026-12-19",
-      "time": "20:45",
-      "club": "PRAVDA",
-      "metro": "Нагатинская",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 1130,
-      "price_text": "от 1 130 ₽",
-      "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival: Infinity\n19 декабря 2026\n23:30\nОткрой для себя захватывающий мир Drum and Bass и Jungle саунда.\nГлубокие басы, световое шоу, кипящие ритмы и невероятная атмосфера ждут тебя!\nGREEN VIBES и HEADZZ OFF TEAM совместно с AROUND SOUND и OUT OF REALITY GROUP представляют Jungle...\nProfit\n,\nSteppa Style\n,\nDJ 007\n,\nGreen Vibes\njungle\ndrumandbass\ndnb\ndrumnba…",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/684",
-      "ticket_url": "https://gotoparty.ru/place/view/684",
-      "is_demo": false
-    },
-    {
       "id": "tg-6919c1ed88f0",
       "title": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I",
       "date": "2026-12-19",
@@ -553,10 +336,29 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "19.11.2026 в 20:24\nApplique\nЛейбл\nг Москва\nот 1000 ₽\nсобытие\nПредновогодний бал\n25 декабря 2026\n22:00\n25 декабря приглашаем вас на предновогодний бал для всех знаков зодиака — в преддверии наступающего 2027\n \nApplique подготовил большой новогодний сюрприз и приглашает на встречу Красной Огненной Лошади с Красной Огненной Козой в индустриальном...\nShapovalov\n,\nRaumtester\n,\nSÉXXXSTASY\n+5 artist\ntechno\nidm\nelectro\nebm\nbass\ntrance\n0\n0\n0",
+      "description": "19.11.2026 в 20:24\nApplique\nЛейбл\nг Москва\nот 1000 ₽\nсобытие\nApplique\n25 декабря 2026\n22:00\n25 декабря приглашаем вас на предновогодний бал для всех знаков зодиака — в преддверии наступающего 2027.\n \nApplique подготовил большой новогодний сюрприз и приглашает на встречу Красной Огненной Лошади с Красной Огненной Козой в индустриальном...\nShapovalov\n,\nRaumtester\n,\nSÉXXXSTASY\n+5 artist\ntechno\nidm\nelectro\nebm\nbass\ntrance\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2429",
       "ticket_url": "https://gotoparty.ru/promo/view/2429",
+      "is_demo": false
+    },
+    {
+      "id": "web-dd59fa0af614",
+      "title": "Pravda",
+      "date": "2026-12-26",
+      "time": "20:45",
+      "club": "PRAVDA",
+      "metro": "Нагатинская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1130,
+      "price_text": "от 1 130 ₽",
+      "bpm": "",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/684",
+      "ticket_url": "https://gotoparty.ru/place/view/684",
       "is_demo": false
     },
     {
@@ -576,6 +378,25 @@
       "source_channel": "@neuroticlub",
       "source_url": "https://t.me/neuroticlub/5903",
       "ticket_url": "https://band.link/alea",
+      "is_demo": false
+    },
+    {
+      "id": "web-67a3cc371099",
+      "title": "Диско-клуб",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 2800,
+      "price_text": "от 2 800 ₽",
+      "bpm": "",
+      "description": "4 часа назад\nДиско-клуб\nБар\nг Москва\nот 2800 ₽\nсобытие\nСказочное Бали 2027\n31 декабря 2026\n21:00\n31.12 — забудьте всё, что вы знали о Новом годе! В этом году волшебство выходит на МАКСИМУМ (О-МАЙ, О-МАЙ).\nДО ПОЛУНОЧИ — театр, кабаре, икра, шампанское и роскошный праздничный ужин. Платья, пиджаки и вайб на миллион (ШИК-ШИК, ДЕНЬГИ-ДЕНЬГИ)...\nBiicla\n,\nErrortica\n,\nEostra\n,\nKovyazin D\n+2 artist\nbasshouse\nukbass\nelectro\nhouse\nacidhouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/5050",
+      "ticket_url": "https://gotoparty.ru/place/view/5050",
       "is_demo": false
     },
     {
