@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T11:57:55+03:00",
+    "updated_at": "2026-12-07T19:18:08+03:00",
     "sources_checked": 25,
-    "total_events": 27,
+    "total_events": 30,
     "status": "live"
   },
   "events": [
@@ -121,7 +121,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "11 ДЕКАБРЯ | CORE UNDEGROUND\nПрезентация IIIYM - Roma Zuckerman\nИстория IIIYM началась в Красноярске. В период затишья на местной электронной сцене Рома запустил проект «ШУМ», который называл «станцией для экспериментов». Теперь эта история продолжается новым EP Roma Zuckerman\nДля релиза ребята решили соединить две школы техно в одном материале и пригласили резидента Monasterio Chain Damage записать несколько ремиксов. В его версиях гипнотические петли Ромы становятся основой жёсткого индустриального техно.\nВ лайнапе Roma Zuckerman, Chain Da…",
+      "description": "11 ДЕКАБРЯ | CORE UNDEGROUND\nПрезентация IIIYM - Roma Zuckerman\nИстория названия уходит в Красноярск. В период затишья на местной электронной сцене появился «ШУМ» — проект, который Рома описывает как «станцию для экспериментов». Теперь мы выпускаем\nIIIYM\n— новый EP Ромы в продолжение этой истории.\nДля релиза мы решили соединить две школы техно. Мы пригласили резидента Monasterio Chain Damage записать несколько ремиксов. В его версиях гипнотические петли Ромы становятся основой жёсткого индустриального техно.\nРелиз выйдет только на нашем band…",
       "source_channel": "@rndmciub",
       "source_url": "https://t.me/rndmcIub/512",
       "ticket_url": "http://w.rupor.events/tickets/39661",
@@ -245,6 +245,44 @@
       "is_demo": false
     },
     {
+      "id": "tg-13d20d3e52d2",
+      "title": "PRIVATE PERSONS X — ТРЕТЬЯ ВОЛНА АРТИСТОВ",
+      "date": "2026-12-12",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Industrial"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "PRIVATE PERSONS X — ТРЕТЬЯ ВОЛНА АРТИСТОВ\n12 декабря,\nDEX\nДо юбилея PRIVATE PERSONS остаётся несколько дней — представляем третью волну артистов.\nК юбилейному лайнапу присоединяются Easy Fresh и Kiryah, хорошо знакомые аудитории PRIVATE PERSONS, а также Tim Aminov, музыкант и продюсер с узнаваемым авторским звучанием и вниманием к экспериментальным формам электронной музыки. Вместе с ними выступят Omra Manava и Sergey Timoshov, за плечами которого многолетняя история выступлений на московской электронной сцене.\nТретья волна артистов:\nEasy Fr…",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2405",
+      "ticket_url": "https://privatepersons.net/?utm_source=chatgpt.com",
+      "is_demo": false
+    },
+    {
+      "id": "tg-5d51bb819a9c",
+      "title": "PRIVATE PERSONS X — ФИНАЛЬНЫЙ СОСТАВ АРТИСТОВ",
+      "date": "2026-12-12",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Industrial"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "PRIVATE PERSONS X — ФИНАЛЬНЫЙ СОСТАВ АРТИСТОВ\n12 декабря, DEX\nПредставляем финальную афишу и полный состав артистов юбилейного события в честь десятилетия нашего лейбла.\nЗа десять лет лейбл объединил вокруг себя множество артистов, друзей и единомышленников, сохранив собственный курс и независимость. В эту субботу отмечаем юбилей в компании резидентов лейбла и наших давних друзей, разделяющих наши взгляды на музыку и клубную культуру. Также в эту ночь состоится презентация дебютного альбома Locked Club.\nСостав артистов:\nLocked Club\nHespermen…",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2410",
+      "ticket_url": "http://privatepersons.net/",
+      "is_demo": false
+    },
+    {
       "id": "web-e47650a99988",
       "title": "KOS.MOS.MUSIC / Русский Космос",
       "date": "2026-12-18",
@@ -323,6 +361,44 @@
       "is_demo": false
     },
     {
+      "id": "tg-b811e8d0ce60",
+      "title": "SATURNALIA | 19 ДЕКАБРЯ",
+      "date": "2026-12-19",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Acid"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "SATURNALIA | 19 ДЕКАБРЯ\nНочь 19 декабря в RNDM: acidcore, французское tekno, tribecore и нео-бочка.\nОрганизаторы о вечеринке:\n«Звучание сосредоточится на редких направлениях, быстрых и гипнотичных. Интенсивный прямой ритм, обилие 303-го баса и мистическая атмосфера.»\nAPOLLINARIS\nSQUIRT MACHINE\nXTON\nHALE J\nBELACQUA\nOSIXED\nLELAPINU\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/271361-saturnalia",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/515",
+      "ticket_url": "https://moscow.qtickets.events/271361-saturnalia",
+      "is_demo": false
+    },
+    {
+      "id": "tg-da8338efe285",
+      "title": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и…",
+      "date": "2026-12-23",
+      "time": "20:30",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и 85 SOUND SYSTEM.\nДва музыкальных мира, два совершенно разных подхода к звуку.\nHETERONIMO TRIO — авторский инструментальный джаз на пересечении академической музыки, рока и фанка. Музыкальные странствия, свободная импровизация и эксперименты с формой.\n85 SOUND SYSTEM — качающий хип-хоп с отсылками к классическому бристольскому звучанию, где речитатив и живые барабаны переплетаются с винтажными, ламповыми сэмплами и сочными синтезаторами.\nТанцевать можно. Сидеть…",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5922",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
       "id": "web-964a86970217",
       "title": "Applique",
       "date": "2026-12-25",
@@ -362,25 +438,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-f26969882bc8",
-      "title": "Sisters with transistors III",
-      "date": "2026-12-26",
-      "time": "23:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Rave"
-      ],
-      "price": 700,
-      "price_text": "от 700 ₽",
-      "bpm": "",
-      "description": "Sisters with transistors III\nA day and evening of outrageous women's electronics\n⚔️\nОднодневный фестиваль женской экспериментальной электроники. От нойза и DIY-синтезаторов до сетов для прослушивания на мягком мху, где флейты переплетаются с вокалом и полевыми записями. В лайнапе уже знакомые имена и музыкантки, которые подались на наш опен-колл. Начнем в 17:00, а закончим ночью серией диджей-сетов.\nHeadliners\nAdelheid\nPolina Shmonina\nVYRVALEKS\nGonaitei\nxsla\nCall them Joe\nOpen-call artists\nAnka O\nNordrose\nSofia Ivanova\nSo fa(r)\n(Киров)\nMarie…",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5903",
-      "ticket_url": "https://band.link/alea",
-      "is_demo": false
-    },
-    {
       "id": "web-67a3cc371099",
       "title": "Диско-клуб",
       "date": "2026-12-31",
@@ -393,7 +450,7 @@
       "price": 2800,
       "price_text": "от 2 800 ₽",
       "bpm": "",
-      "description": "4 часа назад\nДиско-клуб\nБар\nг Москва\nот 2800 ₽\nсобытие\nСказочное Бали 2027\n31 декабря 2026\n21:00\n31.12 — забудьте всё, что вы знали о Новом годе! В этом году волшебство выходит на МАКСИМУМ (О-МАЙ, О-МАЙ).\nДО ПОЛУНОЧИ — театр, кабаре, икра, шампанское и роскошный праздничный ужин. Платья, пиджаки и вайб на миллион (ШИК-ШИК, ДЕНЬГИ-ДЕНЬГИ)...\nBiicla\n,\nErrortica\n,\nEostra\n,\nKovyazin D\n+2 artist\nbasshouse\nukbass\nelectro\nhouse\nacidhouse\n+\n0\n0\n0",
+      "description": "11 часов назад\nДиско-клуб\nБар\nг Москва\nот 2800 ₽\nсобытие\nСказочное Бали 2027\n31 декабря 2026\n21:00\n31.12 — забудьте всё, что вы знали о Новом годе! В этом году волшебство выходит на МАКСИМУМ (О-МАЙ, О-МАЙ).\nДО ПОЛУНОЧИ — театр, кабаре, икра, шампанское и роскошный праздничный ужин. Платья, пиджаки и вайб на миллион (ШИК-ШИК, ДЕНЬГИ-ДЕНЬГИ)...\nBiicla\n,\nErrortica\n,\nEostra\n,\nKovyazin D\n+2 artist\nbasshouse\nukbass\nelectro\nhouse\nacidhouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/5050",
       "ticket_url": "https://gotoparty.ru/place/view/5050",
