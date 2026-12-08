@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-08T11:40:03+03:00",
+    "updated_at": "2026-12-08T19:14:37+03:00",
     "sources_checked": 25,
-    "total_events": 31,
+    "total_events": 30,
     "status": "live"
   },
   "events": [
@@ -144,6 +144,27 @@
       "description": "Monasterio представляет: эксклюзивные выступления международной команды артистов в Москве 11 декабря.\nIDENTITY MADRID\nготовит хард-шоукейс на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n!\nВпервые за долгое время в России пройдет полнокровный шоукейс европейского промо\nIDENTITY MADRID\n, за пару лет ставших звонким голосом европейского хардтехно-андеграунда. В течение ночи на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nвыступит интернациональная рейв-сборная: уроженцы Италии, Турции, Уругвая, Колумбии и Нидерландов, объединившихся в столице…",
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7413",
+      "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-8357907b929f",
+      "title": "Уругвайский визионер",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
+      "genres": [
+        "Industrial",
+        "Rave",
+        "Hard Techno"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Уругвайский визионер\nRO DUARTE\nвезет в Москву индустриально-танцевальную ярость!\n11 декабря на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nвыступит\nRO DUARTE\n— диджей и продюсер из Монтевидео, ныне живущий в Мадриде и стоящий у руля\nIDENTITY MADRID\n. Его стиль стоит на темных атмосферах с энергичными ритмами, глубокими и индустриальными мелодиями,. Вдохновленный рейв-музыкой 90-х,\nRO DUARTE\nсоединяет классическую техно-ритмику с современными и футуристическими текстурами, стремясь создать идентичность, прочно связанную с латиноамериканскими…",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7431",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
@@ -354,7 +375,7 @@
       "price": 3300,
       "price_text": "от 3 300 ₽",
       "bpm": "",
-      "description": "13 часов назад\nSkazka Art Group\nПромокоманда\nг Москва\nот 3300 ₽\nсобытие\nЗимняя Сказка\n19 декабря 2026\n22:00\nСказочные, небольшое финансовое предупреждение! В понедельник билеты на Зимнюю Сказку дорожают. Если вы собирались присоединиться к нашему декабрьскому приключению, сейчас самый подходящий момент.\n19 декабря встречаемся в DEX, чтобы проводить...\nSolnce\n,\nTransdriver\n,\nDreamstalker\n,\nSamadhi\n+7 artist\npsytrance\npsybass\npsychill\nliquidfunk…",
+      "description": "21 час назад\nSkazka Art Group\nПромокоманда\nг Москва\nот 3300 ₽\nсобытие\nЗимняя Сказка\n19 декабря 2026\n22:00\nСказочные, небольшое финансовое предупреждение! В понедельник билеты на Зимнюю Сказку дорожают. Если вы собирались присоединиться к нашему декабрьскому приключению, сейчас самый подходящий момент.\n19 декабря встречаемся в DEX, чтобы проводить...\nSolnce\n,\nTransdriver\n,\nDreamstalker\n,\nSamadhi\n+7 artist\npsytrance\npsybass\npsychill\nliquidfunk\n+…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2642",
       "ticket_url": "https://gotoparty.ru/promo/view/2642",
@@ -497,25 +518,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-729deb91abd1",
-      "title": "HappyNewDEX 2027",
-      "date": "2026-12-31",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Acid"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "HappyNewDEX 2027\n— Kovyazin D в составе артистов!\n31 декабря\nОдин из самых узнаваемых и востребованных диджеев электронной сцены,\nKovyazin D\nпроведёт новогоднюю ночь вместе с нами.\nЗа плечами Дмитрия более двадцати лет увлечения электронной музыкой, выступления на знаковых площадках и фестивалях, а также релизы на зарубежных лейблах M>O>S, Craigie Knowes, Brokntoys и Chiwax. Особое место в его музыкальной коллекции занимают электро, эйсид-хаус и нью-бит.\nБилеты на HAPPYNEWDEX 2027 уже в продаже.",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1856",
-      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
-      "is_demo": false
-    },
-    {
       "id": "web-1c325c4480d7",
       "title": "Monasterio",
       "date": "2027-02-09",
@@ -573,26 +575,6 @@
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22491",
       "ticket_url": "http://drum.ru/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-50f55b1c3476",
-      "title": "Zardonic & Coppa — Lose Control",
-      "date": "2027-03-12",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "🇻🇪\n🏴󠁧󠁢󠁥󠁮󠁧󠁿\nZardonic & Coppa — Lose Control\nВсеми любимый Zardonic представил новый сингл Lose Control. На фит залетел MC Coppa, зачитав про актуальную проблему цифрового контроля и зависимости общества от технологий и AI.\nПолучился интересный микс из нейрофанка, агрессивных барабанов и социального комментария. Послушать его можно в\nVK\nи на\nдругих площадках\n.\n🔥\nА 12 марта 2027 года Zardonic выпустит новый альбом —\nDIGICIDE\n. Ждете? Предзаказ\nуже доступен\n. Можно даже винил забрать!",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22486",
-      "ticket_url": "https://vk.ru/wall-27923075_102334",
       "is_demo": false
     },
     {
