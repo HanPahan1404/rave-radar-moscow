@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T19:18:08+03:00",
+    "updated_at": "2026-12-08T11:40:03+03:00",
     "sources_checked": 25,
-    "total_events": 30,
+    "total_events": 31,
     "status": "live"
   },
   "events": [
@@ -19,7 +19,7 @@
       "price": 0,
       "price_text": "Бесплатно",
       "bpm": "",
-      "description": "события на этой неделе:\n07.12.26\nчтобы танцевать\n- вход свободный\n08.12.26\nкинопоказ «гордость и предубеждение и зомби»\n-  вход по регистрации\n09.12.26\nурбан джангл\n- вход свободный\n10.12.26\nдед отморозок, курочка и олень людоед-мутант\n- вход по регистрации\n11.12.26\nбромовское движение\n- вход свободный\n12.12.26\nmake abstract dead again\n12.12.26\nвесёлые диджеи - вход свободный\n13.12.26\nseattle sound fest\n…\nНАПОМИНАЕМ, что по будням теперь работаем с 18:00 до 02:00",
+      "description": "события на этой неделе:\n07.12.26\nчтобы танцевать\n- вход свободный\n08.12.26\nкинопоказ «гордость и предубеждение и зомби»\n-  вход по регистрации\n09.12.26\nурбан джангл\n- вход свободный\n10.12.26\nдед отморозок, курочка и олень людоед-мутант\n- вход по регистрации\n11.12.26\nбромовское движение\n- вход свободный\n12.12.26\nmake abstract dead again\n12.12.26\nвесёлые диджеи\n- вход свободный\n13.12.26\nseattle sound fest\n…\nНАПОМИНАЕМ, что по будням теперь работаем с 18:00 до 02:00",
       "source_channel": "@neuroticlub",
       "source_url": "https://t.me/neuroticlub/5913",
       "ticket_url": "",
@@ -341,6 +341,26 @@
       "is_demo": false
     },
     {
+      "id": "web-3f268f05dd28",
+      "title": "Skazka Art Group",
+      "date": "2026-12-19",
+      "time": "22:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 3300,
+      "price_text": "от 3 300 ₽",
+      "bpm": "",
+      "description": "13 часов назад\nSkazka Art Group\nПромокоманда\nг Москва\nот 3300 ₽\nсобытие\nЗимняя Сказка\n19 декабря 2026\n22:00\nСказочные, небольшое финансовое предупреждение! В понедельник билеты на Зимнюю Сказку дорожают. Если вы собирались присоединиться к нашему декабрьскому приключению, сейчас самый подходящий момент.\n19 декабря встречаемся в DEX, чтобы проводить...\nSolnce\n,\nTransdriver\n,\nDreamstalker\n,\nSamadhi\n+7 artist\npsytrance\npsybass\npsychill\nliquidfunk…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2642",
+      "ticket_url": "https://gotoparty.ru/promo/view/2642",
+      "is_demo": false
+    },
+    {
       "id": "tg-6919c1ed88f0",
       "title": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I",
       "date": "2026-12-19",
@@ -361,8 +381,8 @@
       "is_demo": false
     },
     {
-      "id": "tg-b811e8d0ce60",
-      "title": "SATURNALIA | 19 ДЕКАБРЯ",
+      "id": "tg-52ab643bf76a",
+      "title": "SATURNALIA",
       "date": "2026-12-19",
       "time": "23:00",
       "club": "RNDM",
@@ -373,7 +393,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "SATURNALIA | 19 ДЕКАБРЯ\nНочь 19 декабря в RNDM: acidcore, французское tekno, tribecore и нео-бочка.\nОрганизаторы о вечеринке:\n«Звучание сосредоточится на редких направлениях, быстрых и гипнотичных. Интенсивный прямой ритм, обилие 303-го баса и мистическая атмосфера.»\nAPOLLINARIS\nSQUIRT MACHINE\nXTON\nHALE J\nBELACQUA\nOSIXED\nLELAPINU\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/271361-saturnalia",
+      "description": "19 ДЕКАБРЯ\n|\nSATURNALIA\nНочь 19 декабря в RNDM: acidcore, французское tekno, tribecore и нео-бочка.\nОрганизаторы о вечеринке:\n«Звучание сосредоточится на редких направлениях, быстрых и гипнотичных. Интенсивный прямой ритм, обилие 303-го баса и мистическая атмосфера.»\nAPOLLINARIS\nSQUIRT MACHINE\nXTON\nHALE J\nBELACQUA\nOSIXED\nLELAPINU\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/271361-saturnalia",
       "source_channel": "@rndmciub",
       "source_url": "https://t.me/rndmcIub/515",
       "ticket_url": "https://moscow.qtickets.events/271361-saturnalia",
@@ -450,7 +470,7 @@
       "price": 2800,
       "price_text": "от 2 800 ₽",
       "bpm": "",
-      "description": "11 часов назад\nДиско-клуб\nБар\nг Москва\nот 2800 ₽\nсобытие\nСказочное Бали 2027\n31 декабря 2026\n21:00\n31.12 — забудьте всё, что вы знали о Новом годе! В этом году волшебство выходит на МАКСИМУМ (О-МАЙ, О-МАЙ).\nДО ПОЛУНОЧИ — театр, кабаре, икра, шампанское и роскошный праздничный ужин. Платья, пиджаки и вайб на миллион (ШИК-ШИК, ДЕНЬГИ-ДЕНЬГИ)...\nBiicla\n,\nErrortica\n,\nEostra\n,\nKovyazin D\n+2 artist\nbasshouse\nukbass\nelectro\nhouse\nacidhouse\n+\n0\n0\n0",
+      "description": "07.12.2026 в 07:40\nДиско-клуб\nБар\nг Москва\nот 2800 ₽\nсобытие\nСказочное Бали 2027\n31 декабря 2026\n21:00\n31.12 — забудьте всё, что вы знали о Новом годе! В этом году волшебство выходит на МАКСИМУМ (О-МАЙ, О-МАЙ).\nДО ПОЛУНОЧИ — театр, кабаре, икра, шампанское и роскошный праздничный ужин. Платья, пиджаки и вайб на миллион (ШИК-ШИК, ДЕНЬГИ-ДЕНЬГИ)...\nBiicla\n,\nErrortica\n,\nEostra\n,\nKovyazin D\n+2 artist\nbasshouse\nukbass\nelectro\nhouse\nacidhouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/5050",
       "ticket_url": "https://gotoparty.ru/place/view/5050",
