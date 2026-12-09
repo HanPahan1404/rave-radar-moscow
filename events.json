@@ -1,49 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-08T19:14:37+03:00",
+    "updated_at": "2026-12-09T12:20:38+03:00",
     "sources_checked": 25,
-    "total_events": 30,
+    "total_events": 29,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-85325ad7be96",
-      "title": "события на этой неделе",
-      "date": "2026-12-07",
-      "time": "18:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 0,
-      "price_text": "Бесплатно",
-      "bpm": "",
-      "description": "события на этой неделе:\n07.12.26\nчтобы танцевать\n- вход свободный\n08.12.26\nкинопоказ «гордость и предубеждение и зомби»\n-  вход по регистрации\n09.12.26\nурбан джангл\n- вход свободный\n10.12.26\nдед отморозок, курочка и олень людоед-мутант\n- вход по регистрации\n11.12.26\nбромовское движение\n- вход свободный\n12.12.26\nmake abstract dead again\n12.12.26\nвесёлые диджеи\n- вход свободный\n13.12.26\nseattle sound fest\n…\nНАПОМИНАЕМ, что по будням теперь работаем с 18:00 до 02:00",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5913",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "tg-40f17d0db8a5",
-      "title": "невротик",
-      "date": "2026-12-07",
-      "time": "23:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 0,
-      "price_text": "Бесплатно",
-      "bpm": "",
-      "description": "невротик\npinned «\nсобытия на этой неделе:  07.12.26 чтобы танцевать - вход свободный  08.12.26 кинопоказ «гордость и предубеждение и зомби» -  вход по регистрации  09.12.26 урбан джангл - вход свободный  10.12.26  дед отморозок, курочка и олень людоед-мутант  - вход по регистрации…\n»",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5915",
-      "ticket_url": "",
-      "is_demo": false
-    },
     {
       "id": "tg-40e0d89ae623",
       "title": "УРБАН ДЖАНГЛ!",
@@ -128,8 +90,8 @@
       "is_demo": false
     },
     {
-      "id": "tg-7d2307fd596f",
-      "title": "Monasterio представляет: эксклюзивные выступления международной команды артистов в…",
+      "id": "tg-0206f2ecabbd",
+      "title": "Хардтехно-меланхолик из Колумбии",
       "date": "2026-12-11",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
@@ -141,9 +103,9 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "Monasterio представляет: эксклюзивные выступления международной команды артистов в Москве 11 декабря.\nIDENTITY MADRID\nготовит хард-шоукейс на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n!\nВпервые за долгое время в России пройдет полнокровный шоукейс европейского промо\nIDENTITY MADRID\n, за пару лет ставших звонким голосом европейского хардтехно-андеграунда. В течение ночи на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nвыступит интернациональная рейв-сборная: уроженцы Италии, Турции, Уругвая, Колумбии и Нидерландов, объединившихся в столице…",
+      "description": "Хардтехно-меланхолик из Колумбии\nAKLOW\nстанет гвоздем танцевальной программы на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\n!\nПредставляем главных артистов грядущего интернационального шоукейса\nIDENTITY MADRID\nв Москве. Написание треков и продюсирование запустили AKLOW в мир техно-андеграунда в 2015 году. Узнаваемые, полные меланхоличной эйфории, треки колумбийца с тех пор можно услышать в сетах первых лиц индустриально-танцевального жанра. Диджеинг и управление собственным лейблом Hexane Records — лишь дополняют творческие грани исполнител…",
       "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7413",
+      "source_url": "https://t.me/monasteriomoscow/7417",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
@@ -304,6 +266,25 @@
       "is_demo": false
     },
     {
+      "id": "web-75a49ab5e619",
+      "title": "15 декабря - RAMICORE AWARDS 2026 - PRAVDA",
+      "date": "2026-12-15",
+      "time": "23:00",
+      "club": "PRAVDA",
+      "metro": "Нагатинская",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "15 декабря - RAMICORE AWARDS 2026 - PRAVDA",
+      "source_channel": "rupor.events",
+      "source_url": "https://rupor.events/event/2026-12-15-pravda-15-dekabria-ramicore-awards-202",
+      "ticket_url": "https://rupor.events/event/2026-12-15-pravda-15-dekabria-ramicore-awards-202",
+      "is_demo": false
+    },
+    {
       "id": "web-e47650a99988",
       "title": "KOS.MOS.MUSIC / Русский Космос",
       "date": "2026-12-18",
@@ -316,7 +297,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nAnna Sunnet\n,\nChillhomers\n+2 artist\ndnb\ntechstep…",
+      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nChillhomers\n,\nJazzman\ndnb\ntechstep\npostliquid\nli…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6560",
       "ticket_url": "https://gotoparty.ru/promo/view/6560",
@@ -365,7 +346,7 @@
       "id": "web-3f268f05dd28",
       "title": "Skazka Art Group",
       "date": "2026-12-19",
-      "time": "22:00",
+      "time": "21:55",
       "club": "DEX",
       "metro": "Волгоградский проспект",
       "genres": [
@@ -375,7 +356,7 @@
       "price": 3300,
       "price_text": "от 3 300 ₽",
       "bpm": "",
-      "description": "21 час назад\nSkazka Art Group\nПромокоманда\nг Москва\nот 3300 ₽\nсобытие\nЗимняя Сказка\n19 декабря 2026\n22:00\nСказочные, небольшое финансовое предупреждение! В понедельник билеты на Зимнюю Сказку дорожают. Если вы собирались присоединиться к нашему декабрьскому приключению, сейчас самый подходящий момент.\n19 декабря встречаемся в DEX, чтобы проводить...\nSolnce\n,\nTransdriver\n,\nDreamstalker\n,\nSamadhi\n+7 artist\npsytrance\npsybass\npsychill\nliquidfunk\n+…",
+      "description": "07.12.2026 в 21:55\nSkazka Art Group\nПромокоманда\nг Москва\nот 3300 ₽\nсобытие\nЗимняя Сказка\n19 декабря 2026\n22:00\nСказочные, небольшое финансовое предупреждение! В понедельник билеты на Зимнюю Сказку дорожают. Если вы собирались присоединиться к нашему декабрьскому приключению, сейчас самый подходящий момент.\n19 декабря встречаемся в DEX, чтобы проводить...\nSolnce\n,\nTransdriver\n,\nDreamstalker\n,\nSamadhi\n+7 artist\npsytrance\npsybass\npsychill\nliquid…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2642",
       "ticket_url": "https://gotoparty.ru/promo/view/2642",
@@ -472,7 +453,7 @@
       "price": 1130,
       "price_text": "от 1 130 ₽",
       "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+4 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/684",
       "ticket_url": "https://gotoparty.ru/place/view/684",
