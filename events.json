@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-09T12:20:38+03:00",
+    "updated_at": "2026-12-09T19:52:50+03:00",
     "sources_checked": 25,
-    "total_events": 29,
+    "total_events": 31,
     "status": "live"
   },
   "events": [
@@ -45,27 +45,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/868",
       "ticket_url": "https://gotoparty.ru/promo/view/868",
-      "is_demo": false
-    },
-    {
-      "id": "web-52702bb4bea4",
-      "title": "RNDM",
-      "date": "2026-12-11",
-      "time": "23:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Schranz",
-        "Industrial",
-        "Rave"
-      ],
-      "price": 700,
-      "price_text": "от 700 ₽",
-      "bpm": "",
-      "description": "04.12.2026 в 00:03\nRNDM\nБар\nг Москва\nот 700 ₽\nсобытие\nCore Undeground\n11 декабря 2026\n23:00\nПрезентация IIIYM - Roma Zuckerman\nИстория IIIYM началась в Красноярске. В период затишья на местной электронной сцене Рома запустил проект «ШУМ», который называл «станцией для экспериментов». Теперь эта история продолжается новым EP Roma Zuckerman...\nRoma Zuckerman\ntechno\nindustrialtechno\nhypnotic\nshranz\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
       "is_demo": false
     },
     {
@@ -297,7 +276,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nChillhomers\n,\nJazzman\ndnb\ntechstep\npostliquid\nli…",
+      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nAnna Sunnet\n,\nChillhomers\n+2 artist\ndnb\ntechstep…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6560",
       "ticket_url": "https://gotoparty.ru/promo/view/6560",
@@ -321,6 +300,46 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6690",
       "ticket_url": "https://gotoparty.ru/promo/view/6690",
+      "is_demo": false
+    },
+    {
+      "id": "web-c0e2b7708493",
+      "title": "RNDM",
+      "date": "2026-12-18",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 990,
+      "price_text": "от 990 ₽",
+      "bpm": "",
+      "description": "2 часа назад\nRNDM\nБар\nг Москва\nот 990 ₽\nсобытие\nPulse III: Blackout\n18 декабря 2026\n23:00\nТретья вечеринка агентства hå в RNDM. В программе винил, лайв и бэк-ту-бэк сеты.\nОрганизаторы о вечеринке:\n«Выключаем источники света и даем услышать тех, кому есть что рассказать.»...\nUtah\n,\nMark S\n,\nA/DV\n,\nАгнец\n,\nHipushit\nelectro\nbreakbeat\nidm\ntechno\nlive\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "tg-94bee3b4fbee",
+      "title": "«Скотобойня»",
+      "date": "2026-12-18",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Gabber",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "«Скотобойня»\nвозвращается: 18 декабря на трех танцполах DEX пройдет большая вечеринка команды совместно с\nGALAXYDROME\nи\ninternetghetto\n«Скотобойня» — культовый рейв 2010-х от команды «Вичаута», ставший символом андеграундной культуры: тогда тусоваться в спортивках под габбер и быструю электронику собиралась многотысячная толпа.\nТанцпол «Медиум» отойдет команде GALAXYDROME. Она привезет основательницу японского лейбла perfecteducation.hardcore и звезду хардкора Миюки Омура, которую поддержат Metaphys1Ca, The Pit, Deliverance и другие артисты.…",
+      "source_channel": "@napervom",
+      "source_url": "https://t.me/napervom/9238",
+      "ticket_url": "https://glx-zion.timepad.ru/event/4238864/",
       "is_demo": false
     },
     {
@@ -453,7 +472,7 @@
       "price": 1130,
       "price_text": "от 1 130 ₽",
       "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+4 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/684",
       "ticket_url": "https://gotoparty.ru/place/view/684",
@@ -555,6 +574,25 @@
       "description": "🔥\nNeuropunk — 27 февраля в VK Stadium!\nБессмертный Numb в бэк-ту-бэке от Nuwei и Puchman на прошедшем Neuropunk Festival в Москве!\nЖдем новую пачку ремиксов на хиты от хэдлайнеров грядущего фестиваля 27 февраля!\nБилеты:\ndrum.ru",
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22491",
+      "ticket_url": "http://drum.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-20871bdb712c",
+      "title": "Главная ночь этой зимы наступит 27 февраля в VK Stadium!",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Главная ночь этой зимы наступит 27 февраля в VK Stadium!\nБилеты:\ndrum.ru\n🐙",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22510",
       "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
