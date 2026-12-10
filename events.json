@@ -1,14 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T12:27:16+03:00",
+    "updated_at": "2026-12-10T19:45:16+03:00",
     "sources_checked": 25,
-    "total_events": 32,
+    "total_events": 33,
     "status": "live"
   },
   "events": [
     {
-      "id": "web-513c75eee7e8",
-      "title": "16 часов назад",
+      "id": "web-03b644b98808",
+      "title": "Окта",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "2 часа назад\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nКабаре мутант\n11 декабря 2026\n22:00\nСерия тусовок Cabaret Mutant переживает реинкарнацию в стенах нового клуба «ОКТА» — с гипнотичной электроникой и незаурядными музыкальными селекциями. Темный бард Дорогой Сережа выступит в эту ночь с новой программой, а за танцы ответят Valtron,...\nDead Moon\n,\nRoma Nemov\n,\nHipushit\nebm\nnewbeat\nelectro\nacidtechno\ntechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6843",
+      "ticket_url": "https://gotoparty.ru/place/view/6843",
+      "is_demo": false
+    },
+    {
+      "id": "web-0cb2330c7de3",
+      "title": "23 часа назад",
       "date": "2026-12-11",
       "time": "22:00",
       "club": "Москва (площадка уточняется)",
@@ -19,7 +39,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "16 часов назад\nКип\nБар\nг Москва\nFREE\nсобытие\nColorblock\n11 декабря 2026\n22:00\nв эту пятницу у нас в гостях цветные блоки и их специальная закрывающая программа этого года.\nзадаст тон вечера идеолог проекта Igor Zotov\nсразу после подхватит akasānada с лайвом и его загадочный проектом.\nровно в полночь стартует Флюхлинк и его...\nMasha Volum\nidm\ntechno\nbreakbeat\nukbass\nlive\n0\n0\n0",
+      "description": "23 часа назад\nКип\nБар\nг Москва\nFREE\nсобытие\nColorblock\n11 декабря 2026\n22:00\nв эту пятницу у нас в гостях цветные блоки и их специальная закрывающая программа этого года.\nзадаст тон вечера идеолог проекта Igor Zotov\nсразу после подхватит akasānada с лайвом и его загадочный проектом.\nровно в полночь стартует Флюхлинк и его...\nMasha Volum\nidm\ntechno\nbreakbeat\nukbass\nlive\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6804",
       "ticket_url": "https://gotoparty.ru/place/view/6804",
@@ -48,6 +68,26 @@
       "is_demo": false
     },
     {
+      "id": "tg-d794dca10431",
+      "title": "MONASTERIO SEASON 2026 CLOSING",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "MONASTERIO SEASON 2026 CLOSING\nПятница, 11 декабря\nЗавтра Monasterio закрывают свой сезон 2026 года с девятью иностранными привозами и лучшими хардтехно артистами страны!\nПоследние билеты по ссылке\n!",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1882",
+      "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
       "id": "tg-f5c1e76730c6",
       "title": "11 ДЕКАБРЯ | CORE UNDEGROUND",
       "date": "2026-12-11",
@@ -69,22 +109,24 @@
       "is_demo": false
     },
     {
-      "id": "tg-744949b59d88",
-      "title": "5 дней до Monasterio!",
+      "id": "tg-8c88b5bf513b",
+      "title": "Служительница индастриал-хардтехно",
       "date": "2026-12-11",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
       "metro": "Москва",
       "genres": [
-        "Hard Techno"
+        "Hard Techno",
+        "Industrial",
+        "Rave"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "5 дней до Monasterio!\nНаша Монастерианцы присылают видео о подготовке к Заключительному ивенту года.\nЛюбой желающий может записать свой креатив и прислать одному из админов нашего чата Константину\n@mmaproraver\nНаиболее понравившиеся видео могут быть опубликованы, а их авторы в таком случае смогут рассчитывать на бонус в виде проходок на ближайшее или следующее событие на выбор.\n11 декабря состоится долгожданный Monasterio Season 2026 Closing. Осталось менее 5% билетов одиннадцатого релиза. После полуночи будет финальное подорожание.\n🎟\n➞\nMona…",
+      "description": "Служительница индастриал-хардтехно\nTYRÄXX\nвыступит на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nв рамках шоукейса\nIDENTITY MADRID\n.\nВесной этого года француженка пополнила интернациональный состав\nIDENTITY MADRID\nв статусе видной артистки, преданной темному танцевальному жанру. Свой фирменный звук\nTYRÄXX\nначала формировать за пять лет до того, находясь в гуще рейв-культуры Дублина. После переезда в Амстердам ее звучание приобрело дистопичный оттенок: кинематографичные и инфернальные атмосферы сливаются с тяжелыми искаженными киками. После…",
       "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7424",
-      "ticket_url": "http://Monasterio.moscow/",
+      "source_url": "https://t.me/monasteriomoscow/7443",
+      "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
     {
@@ -314,7 +356,7 @@
       "price": 990,
       "price_text": "от 990 ₽",
       "bpm": "",
-      "description": "18 часов назад\nRNDM\nБар\nг Москва\nот 990 ₽\nсобытие\nPulse III: Blackout\n18 декабря 2026\n23:00\nТретья вечеринка агентства hå в RNDM. В программе винил, лайв и бэк-ту-бэк сеты.\nОрганизаторы о вечеринке:\n«Выключаем источники света и даем услышать тех, кому есть что рассказать.»...\nUtah\n,\nMark S\n,\nA/DV\n,\nАгнец\n,\nHipushit\nelectro\nbreakbeat\nidm\ntechno\nlive\n0\n0\n0",
+      "description": "09.12.2026 в 17:34\nRNDM\nБар\nг Москва\nот 990 ₽\nсобытие\nPulse III: Blackout\n18 декабря 2026\n23:00\nТретья вечеринка агентства hå в RNDM. В программе винил, лайв и бэк-ту-бэк сеты.\nОрганизаторы о вечеринке:\n«Выключаем источники света и даем услышать тех, кому есть что рассказать.»...\nUtah\n,\nMark S\n,\nA/DV\n,\nАгнец\n,\nHipushit\nelectro\nbreakbeat\nidm\ntechno\nlive\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
@@ -339,25 +381,6 @@
       "source_channel": "@napervom",
       "source_url": "https://t.me/napervom/9238",
       "ticket_url": "https://glx-zion.timepad.ru/event/4238864/",
-      "is_demo": false
-    },
-    {
-      "id": "web-7533304fb1fe",
-      "title": "Orange (Ex Goa TV)",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 2000,
-      "price_text": "от 2 000 ₽",
-      "bpm": "",
-      "description": "04.11.2026 в 13:57\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 2000 ₽\nсобытие\nГде мой Евро Транс?\n19 декабря 2026\n20:00\nПомнишь время, когда Tiësto ещё играл транс? \nКогда музыка строилась как настоящее путешествие, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, Andy Moor и другие артисты золотой эры.\n19 декабря мы...\nAnastasia Dinastia\neurodance\ntrance\nprogressivetrance\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/2764",
-      "ticket_url": "https://gotoparty.ru/promo/view/2764",
       "is_demo": false
     },
     {
@@ -517,6 +540,25 @@
       "is_demo": false
     },
     {
+      "id": "web-c4a304ccb9ce",
+      "title": "менее получаса назад",
+      "date": "2027-01-04",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 3200,
+      "price_text": "от 3 200 ₽",
+      "bpm": "",
+      "description": "менее получаса назад\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6333",
+      "ticket_url": "https://gotoparty.ru/place/view/6333",
+      "is_demo": false
+    },
+    {
       "id": "tg-179089b30f27",
       "title": "Lida",
       "date": "2027-01-05",
@@ -574,25 +616,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
-      "is_demo": false
-    },
-    {
-      "id": "tg-58ae9809854e",
-      "title": "Neuropunk — 27 февраля в VK Stadium!",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "VK Stadium",
-      "metro": "Сокол",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "🔥\nNeuropunk — 27 февраля в VK Stadium!\nБессмертный Numb в бэк-ту-бэке от Nuwei и Puchman на прошедшем Neuropunk Festival в Москве!\nЖдем новую пачку ремиксов на хиты от хэдлайнеров грядущего фестиваля 27 февраля!\nБилеты:\ndrum.ru",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22491",
-      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
