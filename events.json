@@ -1,11 +1,33 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T12:10:31+03:00",
+    "updated_at": "2026-12-11T19:39:54+03:00",
     "sources_checked": 25,
-    "total_events": 33,
+    "total_events": 36,
     "status": "live"
   },
   "events": [
+    {
+      "id": "tg-df748a9e22c9",
+      "title": "Яузская, 10/2с4",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "club": "Castle Concert Hall",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Gabber",
+        "Hardcore",
+        "Drum & Bass"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "2/2\n🚘\nDFF\n📍\nЯузская, 10/2с4\n🚨\nDFF BRAINROT CLUB, пятница, 11 декабря\n⏱️\n23:59\n😎\nАльберт Попный, Саша Хелла, Palswick, 6Memphis9, Osmanvrode и другие\n🕺\n💃\n1000₽\n🎼\n#popedits\n#electronic\n🖥\nhttps://t.me/dffradio\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nBillie\n📍\nНеглинная ул., 29с1\n🚨\nSkittlesтрянка, пятница, 11 декабря\n⏱️\n21:00\n😎\nValera Melman (Bounty Chillers), Egor Holkin (арт-директор SIMACH), Mvxood, Séxstasy, Sandra Golda b2b Nastya\n🕺\n💃\nнаряды в цветах Skittles, free по регистрации 21:00-22:30, далее билеты по ссылке ниже\n🎼\n#disco\n#house\n#acid\n#breakbeat\n🖥\nhttp…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4951",
+      "ticket_url": "https://qtickets.ru/event/249423",
+      "is_demo": false
+    },
     {
       "id": "web-03b644b98808",
       "title": "Окта",
@@ -20,7 +42,7 @@
       "price": 1500,
       "price_text": "от 1 500 ₽",
       "bpm": "",
-      "description": "19 часов назад\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nКабаре мутант\n11 декабря 2026\n22:00\nСерия тусовок Cabaret Mutant переживает реинкарнацию в стенах нового клуба «ОКТА» — с гипнотичной электроникой и незаурядными музыкальными селекциями. Темный бард Дорогой Сережа выступит в эту ночь с новой программой, а за танцы ответят Valtron,...\nDead Moon\n,\nRoma Nemov\n,\nHipushit\nebm\nnewbeat\nelectro\nacidtechno\ntechno\n0\n0\n0",
+      "description": "10.12.2026 в 17:07\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nКабаре мутант\n11 декабря 2026\n22:00\nСерия тусовок Cabaret Mutant переживает реинкарнацию в стенах нового клуба «ОКТА» — с гипнотичной электроникой и незаурядными музыкальными селекциями. Темный бард Дорогой Сережа выступит в эту ночь с новой программой, а за танцы ответят Valtron,...\nDead Moon\n,\nRoma Nemov\n,\nHipushit\nebm\nnewbeat\nelectro\nacidtechno\ntechno\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
@@ -68,6 +90,28 @@
       "is_demo": false
     },
     {
+      "id": "tg-8011c654f4ad",
+      "title": "Шарикоподшипниковская, 13с32",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Hardcore",
+        "Acid"
+      ],
+      "price": 800,
+      "price_text": "от 800 ₽",
+      "bpm": "",
+      "description": "1/2\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nMONAS✚ERIO SEASON 2026 CLOSING, пятница, 11 декабря\n⏱️\n23:00\n😎\nГлавная: Sas, Hush & Sleep, Mental Distortion, Alex Pankov, Alod, Mse, Prototype 03/4. Второй Танцпол: Optimuss, Kyk, Chain Damage, Gemüt, Julia, Mrac, Sub Imperium, Slime Coca, Grim Pillars, Pallah. Третья Сцена: Ro Duarte, Aklow, Tyräxx, Eter, Kodedeath, Masøn, Yaroslav Lebedinskiy, Destructive Elements. Четвёртый Танцпол: Unbalance, Aynad, Annie, Sway, Rhythme\n🕺\n💃\nот 4000₽,\nhttps://monasterio.moscow/\n🎼\n#hardtechno\n#techno\n#acid\n#schra…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4950",
+      "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
       "id": "tg-d794dca10431",
       "title": "MONASTERIO SEASON 2026 CLOSING",
       "date": "2026-12-11",
@@ -109,27 +153,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-8c88b5bf513b",
-      "title": "Служительница индастриал-хардтехно",
-      "date": "2026-12-11",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Hard Techno",
-        "Industrial",
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Служительница индастриал-хардтехно\nTYRÄXX\nвыступит на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nв рамках шоукейса\nIDENTITY MADRID\n.\nВесной этого года француженка пополнила интернациональный состав\nIDENTITY MADRID\nв статусе видной артистки, преданной темному танцевальному жанру. Свой фирменный звук\nTYRÄXX\nначала формировать за пять лет до того, находясь в гуще рейв-культуры Дублина. После переезда в Амстердам ее звучание приобрело дистопичный оттенок: кинематографичные и инфернальные атмосферы сливаются с тяжелыми искаженными киками. После…",
-      "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7443",
-      "ticket_url": "https://monasterio.moscow/",
-      "is_demo": false
-    },
-    {
       "id": "tg-8357907b929f",
       "title": "Уругвайский визионер",
       "date": "2026-12-11",
@@ -147,6 +170,27 @@
       "description": "Уругвайский визионер\nRO DUARTE\nвезет в Москву индустриально-танцевальную ярость!\n11 декабря на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nвыступит\nRO DUARTE\n— диджей и продюсер из Монтевидео, ныне живущий в Мадриде и стоящий у руля\nIDENTITY MADRID\n. Его стиль стоит на темных атмосферах с энергичными ритмами, глубокими и индустриальными мелодиями,. Вдохновленный рейв-музыкой 90-х,\nRO DUARTE\nсоединяет классическую техно-ритмику с современными и футуристическими текстурами, стремясь создать идентичность, прочно связанную с латиноамериканскими…",
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7431",
+      "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-8c88b5bf513b",
+      "title": "Служительница индастриал-хардтехно",
+      "date": "2026-12-11",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 2000,
+      "price_text": "от 2 000 ₽",
+      "bpm": "",
+      "description": "Служительница индастриал-хардтехно\nTYRÄXX\nвыступит на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nв рамках шоукейса\nIDENTITY MADRID\n.\nВесной этого года француженка пополнила интернациональный состав\nIDENTITY MADRID\nв статусе видной артистки, преданной темному танцевальному жанру. Свой фирменный звук\nTYRÄXX\nначала формировать за пять лет до того, находясь в гуще рейв-культуры Дублина. После переезда в Амстердам ее звучание приобрело дистопичный оттенок: кинематографичные и инфернальные атмосферы сливаются с тяжелыми искаженными киками. После…",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7443",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
@@ -225,6 +269,28 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4937",
       "ticket_url": "https://dashberlin.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-149ce8c1b814",
+      "title": "budka pt.12",
+      "date": "2026-12-12",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Gabber",
+        "Hardcore",
+        "Drum & Bass"
+      ],
+      "price": 600,
+      "price_text": "от 600 ₽",
+      "bpm": "",
+      "description": "budka pt.12\nhuman error\nbudka\n|\nraven cave\n| 12.12.26 | 23:00\nFC/DC 18+\nпо поводу покупки билетов писать -\n@budkaticket\nbudka\nX\nraven cave\n:\nstart: 23:00\nentry:\n600 rub(repost) 900 rub(doors and no repost)\nВ связи с новыми правилами, заблаговременно приготовьте наличку\nline-up for 12.12.26\npocherkate - indie dance\nprishepkin - hypnotic techno\nloonya - gabber\nflatlineestate - hardcore/gabber\nalex moraz - dark minimal techno\nkg:roo - minimal techno\nspirit vessel - dnb\ncentral side - breaktechno/bochka\nneo - hardtechno\nfullblast - fullblasttech…",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/2992",
+      "ticket_url": "",
       "is_demo": false
     },
     {
@@ -540,8 +606,8 @@
       "is_demo": false
     },
     {
-      "id": "web-559705a8b4b8",
-      "title": "16 часов назад",
+      "id": "web-460c3091510e",
+      "title": "событие",
       "date": "2027-01-04",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
@@ -552,7 +618,7 @@
       "price": 3200,
       "price_text": "от 3 200 ₽",
       "bpm": "",
-      "description": "16 часов назад\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
+      "description": "10.12.2026 в 19:39\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6333",
       "ticket_url": "https://gotoparty.ru/place/view/6333",
