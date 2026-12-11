@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T19:45:16+03:00",
+    "updated_at": "2026-12-11T12:10:31+03:00",
     "sources_checked": 25,
     "total_events": 33,
     "status": "live"
@@ -20,15 +20,15 @@
       "price": 1500,
       "price_text": "от 1 500 ₽",
       "bpm": "",
-      "description": "2 часа назад\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nКабаре мутант\n11 декабря 2026\n22:00\nСерия тусовок Cabaret Mutant переживает реинкарнацию в стенах нового клуба «ОКТА» — с гипнотичной электроникой и незаурядными музыкальными селекциями. Темный бард Дорогой Сережа выступит в эту ночь с новой программой, а за танцы ответят Valtron,...\nDead Moon\n,\nRoma Nemov\n,\nHipushit\nebm\nnewbeat\nelectro\nacidtechno\ntechno\n0\n0\n0",
+      "description": "19 часов назад\nОкта\nБар\nг Москва\nот 1500 ₽\nсобытие\nКабаре мутант\n11 декабря 2026\n22:00\nСерия тусовок Cabaret Mutant переживает реинкарнацию в стенах нового клуба «ОКТА» — с гипнотичной электроникой и незаурядными музыкальными селекциями. Темный бард Дорогой Сережа выступит в эту ночь с новой программой, а за танцы ответят Valtron,...\nDead Moon\n,\nRoma Nemov\n,\nHipushit\nebm\nnewbeat\nelectro\nacidtechno\ntechno\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     },
     {
-      "id": "web-0cb2330c7de3",
-      "title": "23 часа назад",
+      "id": "web-729d4b8d1131",
+      "title": "FREE",
       "date": "2026-12-11",
       "time": "22:00",
       "club": "Москва (площадка уточняется)",
@@ -39,7 +39,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "23 часа назад\nКип\nБар\nг Москва\nFREE\nсобытие\nColorblock\n11 декабря 2026\n22:00\nв эту пятницу у нас в гостях цветные блоки и их специальная закрывающая программа этого года.\nзадаст тон вечера идеолог проекта Igor Zotov\nсразу после подхватит akasānada с лайвом и его загадочный проектом.\nровно в полночь стартует Флюхлинк и его...\nMasha Volum\nidm\ntechno\nbreakbeat\nukbass\nlive\n0\n0\n0",
+      "description": "09.12.2026 в 20:20\nКип\nБар\nг Москва\nFREE\nсобытие\nColorblock\n11 декабря 2026\n22:00\nв эту пятницу у нас в гостях цветные блоки и их специальная закрывающая программа этого года.\nзадаст тон вечера идеолог проекта Igor Zotov\nсразу после подхватит akasānada с лайвом и его загадочный проектом.\nровно в полночь стартует Флюхлинк и его...\nMasha Volum\nidm\ntechno\nbreakbeat\nukbass\nlive\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6804",
       "ticket_url": "https://gotoparty.ru/place/view/6804",
@@ -202,7 +202,7 @@
       "price": 3000,
       "price_text": "от 3 000 ₽",
       "bpm": "",
-      "description": "11.11.2026 в 20:54\nHespermen\nDj / продюсер\nг Москва\nот 3000 ₽\nсобытие\nPrivate Persons X\n12 декабря 2026\n23:00\nДолгожданный юбилей — нашему лейблу исполняется 10 лет.\nЦелая декада, которую сложно уместить в несколько строк. За это время менялись города, пространства, поколения и контекст вокруг, но кое-что оставалось неизменным: собственный курс, стиль,...\nLocked Club\n,\nDiana Napirelly\n,\nPoima\n+4 artist\nelectropunk\nebm\nelectro\nelectroclash\n+\n0\n0\n0",
+      "description": "11.11.2026 в 20:54\nHespermen\nDj / продюсер\nг Москва\nот 3000 ₽\nсобытие\nPrivate Persons X\n12 декабря 2026\n23:00\nДолгожданный юбилей — нашему лейблу исполняется 10 лет.\nЦелая декада, которую сложно уместить в несколько строк. За это время менялись города, пространства, поколения и контекст вокруг, но кое-что оставалось неизменным: собственный курс, стиль,...\nLocked Club\n,\nDiana Napirelly\n,\nPoima\n+5 artist\nelectropunk\nebm\nelectro\nelectroclash\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/artist/view/3805",
       "ticket_url": "https://gotoparty.ru/artist/view/3805",
@@ -540,8 +540,8 @@
       "is_demo": false
     },
     {
-      "id": "web-c4a304ccb9ce",
-      "title": "менее получаса назад",
+      "id": "web-559705a8b4b8",
+      "title": "16 часов назад",
       "date": "2027-01-04",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
@@ -552,7 +552,7 @@
       "price": 3200,
       "price_text": "от 3 200 ₽",
       "bpm": "",
-      "description": "менее получаса назад\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
+      "description": "16 часов назад\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6333",
       "ticket_url": "https://gotoparty.ru/place/view/6333",
