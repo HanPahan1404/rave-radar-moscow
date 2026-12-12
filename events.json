@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T19:39:54+03:00",
+    "updated_at": "2026-12-12T11:55:20+03:00",
     "sources_checked": 25,
-    "total_events": 36,
+    "total_events": 34,
     "status": "live"
   },
   "events": [
@@ -150,27 +150,6 @@
       "source_channel": "@rndmciub",
       "source_url": "https://t.me/rndmcIub/512",
       "ticket_url": "http://w.rupor.events/tickets/39661",
-      "is_demo": false
-    },
-    {
-      "id": "tg-8357907b929f",
-      "title": "Уругвайский визионер",
-      "date": "2026-12-11",
-      "time": "23:00",
-      "club": "Атмосфера",
-      "metro": "Шелепиха",
-      "genres": [
-        "Industrial",
-        "Rave",
-        "Hard Techno"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Уругвайский визионер\nRO DUARTE\nвезет в Москву индустриально-танцевальную ярость!\n11 декабря на третьей сцене\nMONAS✚ERIO SEASON 2026 CLOSING\nвыступит\nRO DUARTE\n— диджей и продюсер из Монтевидео, ныне живущий в Мадриде и стоящий у руля\nIDENTITY MADRID\n. Его стиль стоит на темных атмосферах с энергичными ритмами, глубокими и индустриальными мелодиями,. Вдохновленный рейв-музыкой 90-х,\nRO DUARTE\nсоединяет классическую техно-ритмику с современными и футуристическими текстурами, стремясь создать идентичность, прочно связанную с латиноамериканскими…",
-      "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7431",
-      "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
     {
@@ -509,25 +488,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-da8338efe285",
-      "title": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и…",
-      "date": "2026-12-23",
-      "time": "20:30",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "23 декабря в «Невротике» встретятся два музыкальных коллектива — HETERONIMO TRIO и 85 SOUND SYSTEM.\nДва музыкальных мира, два совершенно разных подхода к звуку.\nHETERONIMO TRIO — авторский инструментальный джаз на пересечении академической музыки, рока и фанка. Музыкальные странствия, свободная импровизация и эксперименты с формой.\n85 SOUND SYSTEM — качающий хип-хоп с отсылками к классическому бристольскому звучанию, где речитатив и живые барабаны переплетаются с винтажными, ламповыми сэмплами и сочными синтезаторами.\nТанцевать можно. Сидеть…",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5922",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
       "id": "web-964a86970217",
       "title": "Applique",
       "date": "2026-12-25",
@@ -678,7 +638,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
+      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
