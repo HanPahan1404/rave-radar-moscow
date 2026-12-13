@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-13T12:08:14+03:00",
+    "updated_at": "2026-12-13T19:15:02+03:00",
     "sources_checked": 25,
-    "total_events": 27,
+    "total_events": 28,
     "status": "live"
   },
   "events": [
@@ -202,6 +202,25 @@
       "source_channel": "rupor.events",
       "source_url": "https://rupor.events/event/2026-12-15-pravda-15-dekabria-ramicore-awards-202",
       "ticket_url": "https://rupor.events/event/2026-12-15-pravda-15-dekabria-ramicore-awards-202",
+      "is_demo": false
+    },
+    {
+      "id": "tg-2893986e785b",
+      "title": "Можно, конечно, провести вечер 17 декабря за очередным сериалом или выбить еще пар…",
+      "date": "2026-12-17",
+      "time": "23:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": 700,
+      "price_text": "от 700 ₽",
+      "bpm": "",
+      "description": "Можно, конечно, провести вечер 17 декабря за очередным сериалом или выбить еще пару ачивок в новой ГТА, а можно прийти в клуб Невротик за чем-то абсолютно иным…\nMetachrome fest - это погружение в разные стили и настроения, плавно перетекающие друг в друга: от меланхоличного эмбиента к эмоциональной индитронике, от атмосферного трип-хопа к альтернативному року и шугейзу, от взрывного дэнс-пака к смелым экспериментам ню-рейва и IDM.\nДвери: 19.00\nНачало: 19.30\nВыступят:\nANTON ANISIMOV\nROSELINÉ\nLESN6\nMÖD\nTHOU ART\nБилеты -700 рублей\nКупить билет\n18+",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5955",
+      "ticket_url": "https://6afad752aaea31c22474032d.ticketscloud.org/e/6afc224a93f58f19eb237d62?partner_id=6afad752aaea31c22474032d",
       "is_demo": false
     },
     {
