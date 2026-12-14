@@ -1,188 +1,28 @@
 {
   "meta": {
-    "updated_at": "2026-12-13T19:15:02+03:00",
+    "updated_at": "2026-12-14T12:48:09+03:00",
     "sources_checked": 25,
-    "total_events": 28,
+    "total_events": 22,
     "status": "live"
   },
   "events": [
     {
-      "id": "tg-a96bf74034d5",
-      "title": "Тайник",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "club": "Суперметалл",
-      "metro": "Бауманская",
-      "genres": [
-        "Industrial",
-        "Acid",
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "2/2\n🚘\nТайник\n📍\nСыромятнический проезд, 8к1\n🚨\nDROPSOUND: LOFT SESSION 2 (атмосферный лофт возле метро «Курская»), суббота, 12 декабря\n⏱️\n21:00-03:00\n😎\n21:00 Zlodeev, 22:00 Mistress Polevaya, 23:00 Karina Grishina, 00:00 DJ Norell, 01:00 John Biene, 02:00 Mixonmax\n🕺\n💃\nfree по регистрации\n🎼\n#afrohouse\n#techhouse\n#popdance\n#indiedance\n🖥\nhttps://t.me/rupor_msk/14269\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nБаунс\n📍\n3-я Ямского Поля, 2к6\n🚨\nSPISKI GREEN, суббота, 12 декабря\n⏱️\n22:00-05:30\n😎\nKrekki, Dioss, H4mzey, Leon, Mark Emtsoff, Astro, Sasha Melior, Betya\n🕺\n💃\nот 2…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4953",
-      "ticket_url": "https://spiskigreen.ru/",
-      "is_demo": false
-    },
-    {
-      "id": "web-a31fdcf8dbb6",
-      "title": "data",
-      "date": "2026-12-12",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "04.12.2026 в 00:40\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data 8 лет\n12 декабря 2026\n22:00\nПроекту :data исполняется 8 лет!\nЭту дату команда отмечает в компании нашего давнего друга Tobax, который специально прилетит к нам из Германии с единственным выступлением.\nTobax прошёл впечатляющий путь: от провинциальной России 2000-х до...\nTobax\n,\nSubwave\n,\nCutworx\n,\nUntrue\n,\nCnof\n+3 artist\ndrumandbass\ndnb\ndrumnbass\njungle\njumpup\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/2807",
-      "ticket_url": "https://gotoparty.ru/promo/view/2807",
-      "is_demo": false
-    },
-    {
-      "id": "tg-11130e7d5997",
-      "title": "12 ДЕКАБРЯ | :data",
-      "date": "2026-12-12",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 1500,
-      "price_text": "от 1 500 ₽",
-      "bpm": "",
-      "description": "12 ДЕКАБРЯ | :data\nП\nроекту :data исполняется 8 лет!\nЭту дату команда отмечает в компании нашего давнего друга Tobax, который специально прилетит к нам из Германии с единственным выступлением.\nTobax прошёл впечатляющий путь: от провинциальной России 2000-х до крупнейших drum and bass фестивалей мира - Let It Roll и Rampage, оставив заметный след на мировой сцене. Его история, начавшаяся более 15 лет назад, постепенно подходит к своему завершению.\nРезидентский состав :data тоже заряжен на полную. Здесь мы услышим как сольные, так и мощнейшие…",
-      "source_channel": "@rndmciub",
-      "source_url": "https://t.me/rndmcIub/513",
-      "ticket_url": "https://moscow.qtickets.events/278086-data-8-years-in-motion",
-      "is_demo": false
-    },
-    {
-      "id": "web-7ce04685c81e",
-      "title": "Hespermen",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Industrial",
-        "Rave"
-      ],
-      "price": 3000,
-      "price_text": "от 3 000 ₽",
-      "bpm": "",
-      "description": "11.11.2026 в 20:54\nHespermen\nDj / продюсер\nг Москва\nот 3000 ₽\nсобытие\nPrivate Persons X\n12 декабря 2026\n23:00\nДолгожданный юбилей — нашему лейблу исполняется 10 лет.\nЦелая декада, которую сложно уместить в несколько строк. За это время менялись города, пространства, поколения и контекст вокруг, но кое-что оставалось неизменным: собственный курс, стиль,...\nLocked Club\n,\nDiana Napirelly\n,\nPoima\n+5 artist\nelectropunk\nebm\nelectro\nelectroclash\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/artist/view/3805",
-      "ticket_url": "https://gotoparty.ru/artist/view/3805",
-      "is_demo": false
-    },
-    {
-      "id": "tg-63e444cff918",
-      "title": "Dash Berlin выступит в Москве 12 декабря",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "club": "Атмосфера",
-      "metro": "Шелепиха",
+      "id": "tg-1c7835697297",
+      "title": "события на этой неделе",
+      "date": "2026-12-14",
+      "time": "18:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
       "genres": [
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 0,
+      "price_text": "Бесплатно",
       "bpm": "",
-      "description": "Dash Berlin выступит в Москве 12 декабря\n12 декабря в Atmosphere Moscow выступит Dash Berlin — один из главных артистов золотой эпохи вокального транса. Автор хитов Waiting, Till the Sky Falls Down и Man On The Run, три года подряд входивший в мировой Top 10 DJ Mag, представит сет из музыки, определившей звучание глобальной транс-сцены. Выступление Dash Berlin в Москве состоится при участии международного музыкального лейбла Effective Records и агентства Sagrado.\nЗа именем Dash Berlin стоит Джеффри Суториус — диджей и продюсер из Гааги, прев…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4937",
-      "ticket_url": "https://dashberlin.ru/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-93f5082f670f",
-      "title": "Шарикоподшипниковская, 13с32",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "club": "ARMA",
-      "metro": "Дубровка",
-      "genres": [
-        "Drum & Bass",
-        "Industrial",
-        "Rave"
-      ],
-      "price": 900,
-      "price_text": "от 900 ₽",
-      "bpm": "",
-      "description": "1/2\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nPRIVATE PERSONS X (10 лет лейблу, презентация дебютного альбома Locked Club), суббота, 12 декабря\n⏱️\n23:00\n😎\nLocked Club, Hespermen, RLGN, Any Act, Love Object, Poima, Easy Fresh, ADY, Apo, Kiryah, Elcore, NIMB, Tim Aminov, Napirelly, OMRA MANAVA, Sergey Timoshov, guinta\n🕺\n💃\nот 3000₽,\nhttps://privatepersons.net\n🎼\n#techno\n#house\n#ambient\n#industrial\n#electropunk\n🖥\nhttps://t.me/privatepersons/2410\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nRNDM\n📍\nНаставнический пер., 13-15с3\n🚨\n:data 8 YEARS IN MOTION, суббота, 12 декабря…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4952",
-      "ticket_url": "https://moscow.qtickets.events/278086-data-8-years-in-motion",
-      "is_demo": false
-    },
-    {
-      "id": "tg-149ce8c1b814",
-      "title": "budka pt.12",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Hard Techno",
-        "Gabber",
-        "Hardcore",
-        "Drum & Bass"
-      ],
-      "price": 600,
-      "price_text": "от 600 ₽",
-      "bpm": "",
-      "description": "budka pt.12\nhuman error\nbudka\n|\nraven cave\n| 12.12.26 | 23:00\nFC/DC 18+\nпо поводу покупки билетов писать -\n@budkaticket\nbudka\nX\nraven cave\n:\nstart: 23:00\nentry:\n600 rub(repost) 900 rub(doors and no repost)\nВ связи с новыми правилами, заблаговременно приготовьте наличку\nline-up for 12.12.26\npocherkate - indie dance\nprishepkin - hypnotic techno\nloonya - gabber\nflatlineestate - hardcore/gabber\nalex moraz - dark minimal techno\nkg:roo - minimal techno\nspirit vessel - dnb\ncentral side - breaktechno/bochka\nneo - hardtechno\nfullblast - fullblasttech…",
-      "source_channel": "@udelalsya",
-      "source_url": "https://t.me/raveadvisor/2992",
+      "description": "события на этой неделе:\n14.12.26\nчтобы танцевать\n- вход свободный\n15.12.26\nкинопоказ: мультипликация чехословакии\n-  вход по регистрации\n16.12.26\nпетяев - петяев. презентация поп альбома\n17.12.26\nmetachrome fest\n18.12.26\nголубой огонек\n- вход по донатам\n18.12.26\nвесёлые диджеи - вход свободный\n19.12.26\ntalisman fest\n19.12.26\nmonentum: selective techno noght - carnival\n- вход свободный\n20.12.26\nдень рождения феди фокина\n- вход свободный\n…\nНАПОМИНАЕМ, что по будням теперь работаем с 18:00 до 02:00",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/5961",
       "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "tg-13d20d3e52d2",
-      "title": "PRIVATE PERSONS X — ТРЕТЬЯ ВОЛНА АРТИСТОВ",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Industrial"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "PRIVATE PERSONS X — ТРЕТЬЯ ВОЛНА АРТИСТОВ\n12 декабря,\nDEX\nДо юбилея PRIVATE PERSONS остаётся несколько дней — представляем третью волну артистов.\nК юбилейному лайнапу присоединяются Easy Fresh и Kiryah, хорошо знакомые аудитории PRIVATE PERSONS, а также Tim Aminov, музыкант и продюсер с узнаваемым авторским звучанием и вниманием к экспериментальным формам электронной музыки. Вместе с ними выступят Omra Manava и Sergey Timoshov, за плечами которого многолетняя история выступлений на московской электронной сцене.\nТретья волна артистов:\nEasy Fr…",
-      "source_channel": "@privatepersons",
-      "source_url": "https://t.me/privatepersons/2405",
-      "ticket_url": "https://privatepersons.net/?utm_source=chatgpt.com",
-      "is_demo": false
-    },
-    {
-      "id": "tg-5d51bb819a9c",
-      "title": "PRIVATE PERSONS X — ФИНАЛЬНЫЙ СОСТАВ АРТИСТОВ",
-      "date": "2026-12-12",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Industrial"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "PRIVATE PERSONS X — ФИНАЛЬНЫЙ СОСТАВ АРТИСТОВ\n12 декабря, DEX\nПредставляем финальную афишу и полный состав артистов юбилейного события в честь десятилетия нашего лейбла.\nЗа десять лет лейбл объединил вокруг себя множество артистов, друзей и единомышленников, сохранив собственный курс и независимость. В эту субботу отмечаем юбилей в компании резидентов лейбла и наших давних друзей, разделяющих наши взгляды на музыку и клубную культуру. Также в эту ночь состоится презентация дебютного альбома Locked Club.\nСостав артистов:\nLocked Club\nHespermen…",
-      "source_channel": "@privatepersons",
-      "source_url": "https://t.me/privatepersons/2410",
-      "ticket_url": "http://privatepersons.net/",
       "is_demo": false
     },
     {
@@ -362,6 +202,44 @@
       "is_demo": false
     },
     {
+      "id": "web-27a34ddf9d34",
+      "title": "20 декабря - DROWN IN SULPHUR - Москва \"PRAVDA\"",
+      "date": "2026-12-20",
+      "time": "23:00",
+      "club": "PRAVDA",
+      "metro": "Нагатинская",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "20 декабря - DROWN IN SULPHUR - Москва \"PRAVDA\"",
+      "source_channel": "rupor.events",
+      "source_url": "https://rupor.events/event/2026-12-20-pravda-20-dekabria-drown-in-sulphur",
+      "ticket_url": "https://rupor.events/event/2026-12-20-pravda-20-dekabria-drown-in-sulphur",
+      "is_demo": false
+    },
+    {
+      "id": "web-62180234f876",
+      "title": "Анемойя / 20 декабря / fābula HQ",
+      "date": "2026-12-20",
+      "time": "23:00",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Анемойя / 20 декабря / fābula HQ",
+      "source_channel": "rupor.events",
+      "source_url": "https://rupor.events/event/2026-12-20-fabula-hq-anemoiia-20-dekabria-fabula",
+      "ticket_url": "https://rupor.events/event/2026-12-20-fabula-hq-anemoiia-20-dekabria-fabula",
+      "is_demo": false
+    },
+    {
       "id": "web-964a86970217",
       "title": "Applique",
       "date": "2026-12-25",
@@ -468,8 +346,8 @@
       "genres": [
         "Rave"
       ],
-      "price": 3050,
-      "price_text": "от 3 050 ₽",
+      "price": 2650,
+      "price_text": "от 2 650 ₽",
       "bpm": "",
       "description": "😎\nLida\n😎\nLida — яркий хедлайнер современной сцены, сочетающий эстетику панка, рейва и мощную поп-энергетику. «Евробит», «ЧСВ», «Фото со звездой» и другие популярные треки совсем скоро прозвучат вживую на выступлении в Москве.\n🗓\n5 января 2027, вторник, 18:00\n📍\nAtmosphere, Шмитовский пр-д, 32а, стр. 1\n👉\nПодписаться на\nКонцерты Москвы",
       "source_channel": "@mskevents_ru",
