@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-14T19:46:59+03:00",
+    "updated_at": "2026-12-15T12:19:43+03:00",
     "sources_checked": 25,
-    "total_events": 22,
+    "total_events": 24,
     "status": "live"
   },
   "events": [
@@ -143,26 +143,6 @@
       "is_demo": false
     },
     {
-      "id": "web-3f268f05dd28",
-      "title": "Skazka Art Group",
-      "date": "2026-12-19",
-      "time": "21:55",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 3300,
-      "price_text": "от 3 300 ₽",
-      "bpm": "",
-      "description": "07.12.2026 в 21:55\nSkazka Art Group\nПромокоманда\nг Москва\nот 3300 ₽\nсобытие\nЗимняя Сказка\n19 декабря 2026\n22:00\nСказочные, небольшое финансовое предупреждение! В понедельник билеты на Зимнюю Сказку дорожают. Если вы собирались присоединиться к нашему декабрьскому приключению, сейчас самый подходящий момент.\n19 декабря встречаемся в DEX, чтобы проводить...\nSolnce\n,\nTransdriver\n,\nDreamstalker\n,\nSamadhi\n+7 artist\npsytrance\npsybass\npsychill\nliquid…",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/2642",
-      "ticket_url": "https://gotoparty.ru/promo/view/2642",
-      "is_demo": false
-    },
-    {
       "id": "tg-6919c1ed88f0",
       "title": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I",
       "date": "2026-12-19",
@@ -279,6 +259,25 @@
       "is_demo": false
     },
     {
+      "id": "web-3f148e6a594b",
+      "title": "ЛАУД Коллектив",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "club": "Yauza",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": 3800,
+      "price_text": "от 3 800 ₽",
+      "bpm": "",
+      "description": "10 часов назад\nЛАУД\nКоллектив\nот 3800 ₽\nсобытие\nLoud Boyz 2027 New Year\n31 декабря 2026\n20:00\nНа новогодней вечеринке Loud Boyz пространство особняка Yauza превратится в казино. Козыри вечера — ЛАУД и секретные гости...\nЛАУД\n,\nThomas Mraz\nhiphop\nbreakbeat\nrnb\nacidhouse\nlive\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/1075",
+      "ticket_url": "https://gotoparty.ru/artist/view/1075",
+      "is_demo": false
+    },
+    {
       "id": "web-67a3cc371099",
       "title": "Диско-клуб",
       "date": "2026-12-31",
@@ -315,6 +314,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6485",
       "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "is_demo": false
+    },
+    {
+      "id": "web-0c2ed89dcc26",
+      "title": "Community",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 5000,
+      "price_text": "от 5 000 ₽",
+      "bpm": "",
+      "description": "14 часов назад\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/1794",
+      "ticket_url": "https://gotoparty.ru/place/view/1794",
       "is_demo": false
     },
     {
@@ -356,6 +374,25 @@
       "is_demo": false
     },
     {
+      "id": "web-a5b3195521c1",
+      "title": "Treff8 club",
+      "date": "2027-01-05",
+      "time": "21:00",
+      "club": "Treff8",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "14 часов назад\nTreff8 club\nБар\nг Москва\nот 1500 ₽\nсобытие\nГалерея\n05 января 2027\n21:00\nНаслаждаемся новогодними каникулами и делимся искристым новогодним вайбом на «Галерее» в Treff8 5 января! \nСпециальные плейлисты от январских именинников SKIF и NILS, музыкальное путешествие от AGRABA, при поддержке BU.DI, HIGHLITE, PETER LANKTON,...\nAgraba\n,\nPeter Lankton\n,\nNils\n,\nSKiF\n,\nHighlite\n+2 artist\nhouse\nprogressivehouse\ndeephouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/5436",
+      "ticket_url": "https://gotoparty.ru/place/view/5436",
+      "is_demo": false
+    },
+    {
       "id": "web-1c325c4480d7",
       "title": "Monasterio",
       "date": "2027-02-09",
@@ -390,7 +427,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
+      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
