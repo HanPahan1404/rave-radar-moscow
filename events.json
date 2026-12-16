@@ -1,49 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-15T19:45:46+03:00",
+    "updated_at": "2026-12-16T11:13:24+03:00",
     "sources_checked": 25,
-    "total_events": 26,
+    "total_events": 25,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-1c7835697297",
-      "title": "события на этой неделе",
-      "date": "2026-12-14",
-      "time": "18:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
-      "genres": [
-        "Rave"
-      ],
-      "price": 0,
-      "price_text": "Бесплатно",
-      "bpm": "",
-      "description": "события на этой неделе:\n14.12.26\nчтобы танцевать\n- вход свободный\n15.12.26\nкинопоказ: мультипликация чехословакии\n-  вход по регистрации\n16.12.26\nпетяев - петяев. презентация поп альбома\n17.12.26\nmetachrome fest\n18.12.26\nголубой огонек\n- вход по донатам\n18.12.26\nвесёлые диджеи\n- вход свободный\n19.12.26\ntalisman fest\n19.12.26\nmonentum: selective techno noght - carnival\n- вход свободный\n20.12.26\nдень рождения феди фокина\n- вход свободный\n…\nНАПОМИНАЕМ, что по будням теперь работаем с 18:00 до 02:00",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5961",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "web-75a49ab5e619",
-      "title": "15 декабря - RAMICORE AWARDS 2026 - PRAVDA",
-      "date": "2026-12-15",
-      "time": "23:00",
-      "club": "PRAVDA",
-      "metro": "Нагатинская",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "15 декабря - RAMICORE AWARDS 2026 - PRAVDA",
-      "source_channel": "rupor.events",
-      "source_url": "https://rupor.events/event/2026-12-15-pravda-15-dekabria-ramicore-awards-202",
-      "ticket_url": "https://rupor.events/event/2026-12-15-pravda-15-dekabria-ramicore-awards-202",
-      "is_demo": false
-    },
     {
       "id": "tg-2893986e785b",
       "title": "Можно, конечно, провести вечер 17 декабря за очередным сериалом или выбить еще пар…",
@@ -293,7 +255,7 @@
       "price": 3800,
       "price_text": "от 3 800 ₽",
       "bpm": "",
-      "description": "17 часов назад\nЛАУД\nКоллектив\nот 3800 ₽\nсобытие\nLoud Boyz 2027 New Year\n31 декабря 2026\n20:00\nНа новогодней вечеринке Loud Boyz пространство особняка Yauza превратится в казино. Козыри вечера — ЛАУД и секретные гости...\nЛАУД\n,\nThomas Mraz\nhiphop\nbreakbeat\nrnb\nacidhouse\nlive\n0\n0\n0",
+      "description": "15.12.2026 в 02:16\nЛАУД\nКоллектив\nот 3800 ₽\nсобытие\nLoud Boyz 2027 New Year\n31 декабря 2026\n20:00\nНа новогодней вечеринке Loud Boyz пространство особняка Yauza превратится в казино. Козыри вечера — ЛАУД и секретные гости...\nЛАУД\n,\nThomas Mraz\nhiphop\nbreakbeat\nrnb\nacidhouse\nlive\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/artist/view/1075",
       "ticket_url": "https://gotoparty.ru/artist/view/1075",
@@ -351,10 +313,29 @@
       "price": 5000,
       "price_text": "от 5 000 ₽",
       "bpm": "",
-      "description": "21 час назад\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
+      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/1794",
       "ticket_url": "https://gotoparty.ru/place/view/1794",
+      "is_demo": false
+    },
+    {
+      "id": "web-23381b101bf0",
+      "title": "FUNK & BEATS",
+      "date": "2026-12-31",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 25900,
+      "price_text": "от 25 900 ₽",
+      "bpm": "",
+      "description": "11 часов назад\nFUNK & BEATS\nФестиваль\nг Москва\nот 25900 ₽\nсобытие\nНовогодние каникулы 2027\n31 декабря 2026\n08:00\nМы придумали альтернативу Новому Году в городе!\nЕдем на Эльбрус 31 декабря — 3 января кататься на борде, веселиться на наших вечеринках и любоваться природой Эльбруса!\nМного музыки, много снега и еще больше гор ждет нас на нашем Новогоднем...\nb0n\n,\nZuula\n,\nHQ\nukbass\nbreakbeat\nelectro\ntechhouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/5497",
+      "ticket_url": "https://gotoparty.ru/promo/view/5497",
       "is_demo": false
     },
     {
@@ -408,7 +389,7 @@
       "price": 1500,
       "price_text": "от 1 500 ₽",
       "bpm": "",
-      "description": "21 час назад\nTreff8 club\nБар\nг Москва\nот 1500 ₽\nсобытие\nГалерея\n05 января 2027\n21:00\nНаслаждаемся новогодними каникулами и делимся искристым новогодним вайбом на «Галерее» в Treff8 5 января! \nСпециальные плейлисты от январских именинников SKIF и NILS, музыкальное путешествие от AGRABA, при поддержке BU.DI, HIGHLITE, PETER LANKTON,...\nAgraba\n,\nPeter Lankton\n,\nNils\n,\nSKiF\n,\nHighlite\n+2 artist\nhouse\nprogressivehouse\ndeephouse\n+\n0\n0\n0",
+      "description": "14.12.2026 в 22:01\nTreff8 club\nБар\nг Москва\nот 1500 ₽\nсобытие\nГалерея\n05 января 2027\n21:00\nНаслаждаемся новогодними каникулами и делимся искристым новогодним вайбом на «Галерее» в Treff8 5 января! \nСпециальные плейлисты от январских именинников SKIF и NILS, музыкальное путешествие от AGRABA, при поддержке BU.DI, HIGHLITE, PETER LANKTON,...\nAgraba\n,\nPeter Lankton\n,\nNils\n,\nSKiF\n,\nHighlite\n+2 artist\nhouse\nprogressivehouse\ndeephouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/5436",
       "ticket_url": "https://gotoparty.ru/place/view/5436",
