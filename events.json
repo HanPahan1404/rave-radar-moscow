@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-16T11:13:24+03:00",
+    "updated_at": "2026-12-16T18:48:14+03:00",
     "sources_checked": 25,
-    "total_events": 25,
+    "total_events": 30,
     "status": "live"
   },
   "events": [
@@ -102,6 +102,25 @@
       "source_channel": "@napervom",
       "source_url": "https://t.me/napervom/9238",
       "ticket_url": "https://glx-zion.timepad.ru/event/4238864/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-32188a21c537",
+      "title": "МОСКВА! В эту пятницу",
+      "date": "2026-12-18",
+      "time": "23:30",
+      "club": "16 Тонн",
+      "metro": "Улица 1905 года",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "МОСКВА! В эту пятницу  —\nNIGHT DROP\n🪩\n18 декабря приглашаем на предновогоднюю вечеринку андеграундной электронной сцены в клубе 16 Тонн.\n16 Артистов! Б2Б сеты всю ночь!\nВ программе — UK Garage, 140, Drum & Bass и другие направления бейс-музыки.\n🎟\nБилеты\n:\nhttps://qtickets.ru/event/270135\n📍\n16 Тонн, Пресненский Вал, 6с1\n📅\n18 декабря | 23:30",
+      "source_channel": "@tusovkimoskvaturbina",
+      "source_url": "https://t.me/tusovkimoskvaturbina/2300",
+      "ticket_url": "https://qtickets.ru/event/270135",
       "is_demo": false
     },
     {
@@ -224,6 +243,28 @@
       "is_demo": false
     },
     {
+      "id": "tg-2dced864d7db",
+      "title": "25 ДЕКАБРЯ | NONAME",
+      "date": "2026-12-25",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Industrial",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/516",
+      "ticket_url": "https://unnamed.ticketscloud.org/",
+      "is_demo": false
+    },
+    {
       "id": "web-dd59fa0af614",
       "title": "Pravda",
       "date": "2026-12-26",
@@ -240,6 +281,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/684",
       "ticket_url": "https://gotoparty.ru/place/view/684",
+      "is_demo": false
+    },
+    {
+      "id": "tg-341436ea3a4c",
+      "title": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM",
+      "date": "2026-12-26",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1100,
+      "price_text": "от 1 100 ₽",
+      "bpm": "",
+      "description": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс.\nDOC\nANATOMIIC (B-DAY)\nWINICK\nLAUNCH\nБИПКА (Санкт-Петербург)\nSCHELKUNOV\nКАТУШКА\nMOZDJ · GREY\nНачало: 22:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/275077-cwh-x",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/517",
+      "ticket_url": "https://moscow.qtickets.events/275077-cwh-x",
       "is_demo": false
     },
     {
@@ -262,6 +322,25 @@
       "is_demo": false
     },
     {
+      "id": "web-4173c81512b2",
+      "title": "Radi Mira i Lubvi",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 7000,
+      "price_text": "от 7 000 ₽",
+      "bpm": "",
+      "description": "4 часа назад\nRadi Mira i Lubvi\nФестиваль\nг Москва\nот 7000 ₽\nсобытие\nChillrave, Alter Ego\n31 декабря 2026\n21:00\nНовогоднее путешествие по отелю Marco Polo.\nНа одну ночь весь отель станет площадкой музыкального лейбла Leveldva и местом встречи близких по духу людей.\nМы хотим собраться в новогоднюю ночь и наполнить одно из любимых мест на карте Москвы...\nGeju\n,\nAgraba\n,\nIzhevski\n,\nDenis Kurchenko\ndomtempo\nhouse\ndeephouse\norganichouse\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/5279",
+      "ticket_url": "https://gotoparty.ru/promo/view/5279",
+      "is_demo": false
+    },
+    {
       "id": "web-67a3cc371099",
       "title": "Диско-клуб",
       "date": "2026-12-31",
@@ -278,6 +357,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/5050",
       "ticket_url": "https://gotoparty.ru/place/view/5050",
+      "is_demo": false
+    },
+    {
+      "id": "web-0c2ed89dcc26",
+      "title": "Community",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 5000,
+      "price_text": "от 5 000 ₽",
+      "bpm": "",
+      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/1794",
+      "ticket_url": "https://gotoparty.ru/place/view/1794",
       "is_demo": false
     },
     {
@@ -301,25 +399,6 @@
       "is_demo": false
     },
     {
-      "id": "web-0c2ed89dcc26",
-      "title": "Community",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 5000,
-      "price_text": "от 5 000 ₽",
-      "bpm": "",
-      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/1794",
-      "ticket_url": "https://gotoparty.ru/place/view/1794",
-      "is_demo": false
-    },
-    {
       "id": "web-23381b101bf0",
       "title": "FUNK & BEATS",
       "date": "2026-12-31",
@@ -332,7 +411,7 @@
       "price": 25900,
       "price_text": "от 25 900 ₽",
       "bpm": "",
-      "description": "11 часов назад\nFUNK & BEATS\nФестиваль\nг Москва\nот 25900 ₽\nсобытие\nНовогодние каникулы 2027\n31 декабря 2026\n08:00\nМы придумали альтернативу Новому Году в городе!\nЕдем на Эльбрус 31 декабря — 3 января кататься на борде, веселиться на наших вечеринках и любоваться природой Эльбруса!\nМного музыки, много снега и еще больше гор ждет нас на нашем Новогоднем...\nb0n\n,\nZuula\n,\nHQ\nukbass\nbreakbeat\nelectro\ntechhouse\n+\n0\n0\n0",
+      "description": "19 часов назад\nFUNK & BEATS\nФестиваль\nг Москва\nот 25900 ₽\nсобытие\nНовогодние каникулы 2027\n31 декабря 2026\n08:00\nМы придумали альтернативу Новому Году в городе!\nЕдем на Эльбрус 31 декабря — 3 января кататься на борде, веселиться на наших вечеринках и любоваться природой Эльбруса!\nМного музыки, много снега и еще больше гор ждет нас на нашем Новогоднем...\nb0n\n,\nZuula\n,\nHQ\nukbass\nbreakbeat\nelectro\ntechhouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5497",
       "ticket_url": "https://gotoparty.ru/promo/view/5497",
@@ -393,6 +472,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/5436",
       "ticket_url": "https://gotoparty.ru/place/view/5436",
+      "is_demo": false
+    },
+    {
+      "id": "tg-417605a2e1d8",
+      "title": "MIND VORTEX",
+      "date": "2027-01-05",
+      "time": "23:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "⚡️\n5 января\n▪️\nMIND VORTEX\nRETRIGG LABEL NIGHT\n16 ТОНН\nRETRIGG Records возвращается с новой главой андеграундной истории. На этот раз в Club 16 Тонн. Перенося дух своей последней вечеринки в Mutabor, лейбл собирает артистов и единомышленников для ночи техно музыки без компромиссов.\nLINE-UP\nSpecial Guest: LENA POPOVA\nТехнический Перерыв / Радио Рекорд / Санкт-Петербург\nDENNY KAY\nGERA FROST\nMIA RIDDLES\nDENIS KUDLA\nJENEVSKY\nОдна ночь. Несколько музыкальных измерений. Единый андеграундный импульс.\nMIND VORTEX: LENA POPOVA\nЕсть люди, которые были…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4956",
+      "ticket_url": "https://m.16tons.ru/concert/2027-mind-vortex-05jan/",
       "is_demo": false
     },
     {
