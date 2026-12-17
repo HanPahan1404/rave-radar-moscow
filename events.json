@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T11:12:59+03:00",
+    "updated_at": "2026-12-17T18:47:38+03:00",
     "sources_checked": 25,
-    "total_events": 30,
+    "total_events": 32,
     "status": "live"
   },
   "events": [
@@ -84,6 +84,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-a5df8742f8b3",
+      "title": "18.12 | ЁЛКА ДЛЯ ТЕХ, КТО ПЛОХО СЕБЯ ВЁЛ",
+      "date": "2026-12-18",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 0,
+      "price_text": "Бесплатно",
+      "bpm": "",
+      "description": "🥴\n18.12 | ЁЛКА ДЛЯ ТЕХ, КТО ПЛОХО СЕБЯ ВЁЛ\nСбор главных грешников «Культуры»\n⭐️\nSpecial guest: DJ BABTOMA\n– та самая бабушка из рекомендаций с миллионными мэшапами\n🔴\n19.12 | ПЕРВЫЙ НОЧНОЙ COMIC-CON\nМасштабный костюмированный рейв: парад персонажей, иммерсивные декорации и премьера шоу по мотивам DUNE и MARVEL\n🏆\nКосплей-баттл с призовым фондом 200 000 ₽\n– победителя выберем прямо на вечеринке\n🇷🇺\n20.12 | РУССКОГО ХОЧЕТСЯ\nВсю ночь только русская музыка: от Билана и «Руки Вверх!» до новой школы\n🍹\n10 коктейлей на баре в подарок\nза самый русский к…",
+      "source_channel": "@tusovkimoskvaturbina",
+      "source_url": "https://t.me/tusovkimoskvaturbina/2301",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
       "id": "tg-94bee3b4fbee",
       "title": "«Скотобойня»",
       "date": "2026-12-18",
@@ -121,6 +140,26 @@
       "source_channel": "@tusovkimoskvaturbina",
       "source_url": "https://t.me/tusovkimoskvaturbina/2300",
       "ticket_url": "https://qtickets.ru/event/270135",
+      "is_demo": false
+    },
+    {
+      "id": "tg-245d24dca589",
+      "title": "Lineup",
+      "date": "2026-12-19",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Lineup /\nЗимняя Сказка\n/ DEX 19.12\n🦄\nMAIN\n: trance\nEGON’S EMBRACE & GOREIJU / Samadhi / Dreamstalker / Sonic Elysium / Alex Grilanse / Kosmoopera / Edell / Solnce / Transdriver\n🚀\nMEDIUM\n: drum & bass\nAUM RAA / Dj Dan / Afro / Addams / Inyourmind / Saint Rider / Softskilla & Bass Buddy / Lira / Kittyx / Mistwist\n🛸\nUNDER\n: chill & organic\nAlexander Siva / Auratech / Bizzy Bong / Boho Nativo / Calibra / Chronos / Gamayun & Darkik / M.u.z.a. / Spiral Fractal\n🐴\n⟶\nАдрес & FAQ\n🎫\n⟶\nсо скидкой\n🎫\n⟶\nбез скидки",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4957",
+      "ticket_url": "https://ticketscloud.com/v1/widgets/common?token=eyJhbGciOiJIUzI1NiIsImlzcyI6InRpY2tldHNjbG91ZC5ydSIsInR5cCI6IkpXVCJ9.eyJwIjoiNjFiYTNiMDE0YTM4ZTcxNzQ1Yzk5MDhmIn0.jy_zCHgQZh054fIc_PbiOEEIweahKUFqCeO_whNc7k0&amp;lang=ru&amp;event=6ae9a84322e875bc8efc98fa&amp;s=1",
       "is_demo": false
     },
     {
@@ -255,8 +294,8 @@
         "Industrial",
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 1221,
+      "price_text": "от 1 221 ₽",
       "bpm": "",
       "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -334,7 +373,7 @@
       "price": 7000,
       "price_text": "от 7 000 ₽",
       "bpm": "",
-      "description": "20 часов назад\nRadi Mira i Lubvi\nФестиваль\nг Москва\nот 7000 ₽\nсобытие\nChillrave, Alter Ego\n31 декабря 2026\n21:00\nНовогоднее путешествие по отелю Marco Polo.\nНа одну ночь весь отель станет площадкой музыкального лейбла Leveldva и местом встречи близких по духу людей.\nМы хотим собраться в новогоднюю ночь и наполнить одно из любимых мест на карте Москвы...\nGeju\n,\nAgraba\n,\nIzhevski\n,\nDenis Kurchenko\ndomtempo\nhouse\ndeephouse\norganichouse\n0\n0\n0",
+      "description": "16.12.2026 в 14:38\nRadi Mira i Lubvi\nФестиваль\nг Москва\nот 7000 ₽\nсобытие\nChillrave, Alter Ego\n31 декабря 2026\n21:00\nНовогоднее путешествие по отелю Marco Polo.\nНа одну ночь весь отель станет площадкой музыкального лейбла Leveldva и местом встречи близких по духу людей.\nМы хотим собраться в новогоднюю ночь и наполнить одно из любимых мест на карте Москвы...\nGeju\n,\nAgraba\n,\nIzhevski\n,\nDenis Kurchenko\ndomtempo\nhouse\ndeephouse\norganichouse\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5279",
       "ticket_url": "https://gotoparty.ru/promo/view/5279",
@@ -399,6 +438,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-25cb47393bfe",
+      "title": "HAPPYNEWDEX 2027 — ТРЕТЬЯ ВОЛНА АРТИСТОВ",
+      "date": "2026-12-31",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "HAPPYNEWDEX 2027 — ТРЕТЬЯ ВОЛНА АРТИСТОВ\n31 декабря — 2 января\nЗавершаем насыщенный для нас год двухдневной вечеринкой в DEX и продолжаем знакомить вас с участниками новогоднего лайнапа.\nВ третьей волне — ADY и Guinta, электронный коллектив Any Act, объединяющий в своём звучании эстетику панка, электро и техно, основатель промокоманды Warehouse Moscow Sergey Timoshov, а также Omra Manava, Rimma Kim и Easy Fresh.\nТретья волна артистов:\nADY\nGuinta\nAny Act\nSergey Timoshov\nOmra Manava\nRimma Kim\nEasy Fresh\n➕\nПромокод-скидка:\nNYDEX27\nБилеты на HAP…",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1910",
+      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
+      "is_demo": false
+    },
+    {
       "id": "web-23381b101bf0",
       "title": "FUNK & BEATS",
       "date": "2026-12-31",
@@ -434,25 +492,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6333",
       "ticket_url": "https://gotoparty.ru/place/view/6333",
-      "is_demo": false
-    },
-    {
-      "id": "tg-179089b30f27",
-      "title": "Lida",
-      "date": "2027-01-05",
-      "time": "18:00",
-      "club": "Атмосфера",
-      "metro": "Шелепиха",
-      "genres": [
-        "Rave"
-      ],
-      "price": 2650,
-      "price_text": "от 2 650 ₽",
-      "bpm": "",
-      "description": "😎\nLida\n😎\nLida — яркий хедлайнер современной сцены, сочетающий эстетику панка, рейва и мощную поп-энергетику. «Евробит», «ЧСВ», «Фото со звездой» и другие популярные треки совсем скоро прозвучат вживую на выступлении в Москве.\n🗓\n5 января 2027, вторник, 18:00\n📍\nAtmosphere, Шмитовский пр-д, 32а, стр. 1\n👉\nПодписаться на\nКонцерты Москвы",
-      "source_channel": "@mskevents_ru",
-      "source_url": "https://t.me/mskevents_ru/9029",
-      "ticket_url": "https://fas.st/n-upr3?erid=25H8d7vbP8SRTvHZrUcdLB",
       "is_demo": false
     },
     {
