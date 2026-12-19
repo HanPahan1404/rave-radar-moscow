@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-18T18:43:58+03:00",
+    "updated_at": "2026-12-19T10:56:36+03:00",
     "sources_checked": 25,
     "total_events": 34,
     "status": "live"
@@ -159,7 +159,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "16 часов назад\nОкта\nБар\nг Москва\nот 1000 ₽\nсобытие\nСуббота\n19 декабря 2026\n23:00\nСубботняя домашняя вечеринка нового клуба «ОКТА». В программе — живое выступление Naked Drums из тусовки клуба нпо «мелодия», а также диджей-сеты El из петербургской команды Roots United и близких друзей локации Les и Дениса Костицина...\nEl\n,\nDenis Kostitsyn\nhouse\nebm\ntechno\nelectro\nexperimental\n0\n0\n0",
+      "description": "18.12.2026 в 02:35\nОкта\nБар\nг Москва\nот 1000 ₽\nсобытие\nСуббота\n19 декабря 2026\n23:00\nСубботняя домашняя вечеринка нового клуба «ОКТА». В программе — живое выступление Naked Drums из тусовки клуба нпо «мелодия», а также диджей-сеты El из петербургской команды Roots United и близких друзей локации Les и Дениса Костицина...\nEl\n,\nDenis Kostitsyn\nhouse\nebm\ntechno\nelectro\nexperimental\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
@@ -365,21 +365,21 @@
       "is_demo": false
     },
     {
-      "id": "tg-e519e4d770d2",
-      "title": "Начинаем знакомить с музыкантками, которые сыграют на третьих Sisters!",
+      "id": "tg-a6890a379136",
+      "title": "STAY TRUE, STAY PRIVATE",
       "date": "2026-12-26",
       "time": "23:00",
-      "club": "Невротик",
-      "metro": "Китай-город",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
       "genres": [
-        "Rave"
+        "Industrial"
       ],
-      "price": 700,
-      "price_text": "от 700 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
-      "description": "Начинаем знакомить с музыкантками, которые сыграют на третьих Sisters!\n⚔️\nCHORNAYA IZBA\nМузыкальный проект на стыке noise и power electronics. В основе звучания — модульный синтез, DIY-электроника, металлические дроны, фидбэк, сирены и шумовые текстуры.\nSo fa(r)\nКиров\nМузыкальный проект Софьи Курушиной, участницы локального комьюнити «Сессия Звука» в городе Киров. Представит лайв-выступление на стыке нойза и эмбиента с элементами деконструктед-электроники, используя вокал, лайв-лупинг и синтезаторы.\nНиаури Лиля\n«Меня интересует странствие ка…",
-      "source_channel": "@neuroticlub",
-      "source_url": "https://t.me/neuroticlub/5970",
+      "description": "STAY TRUE, STAY PRIVATE\nМоменты с празднования нашего десятилетия в стенах\nDEX\n. Спасибо всем, кто разделил с нами эту ночь!\nДо встречи 26 декабря в «\nГрибоедове\n», а дальше — уже в новом году!\nФото:\nTomrus",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2425",
       "ticket_url": "",
       "is_demo": false
     },
@@ -415,7 +415,7 @@
       "price": 7000,
       "price_text": "от 7 000 ₽",
       "bpm": "",
-      "description": "16.12.2026 в 14:38\nRadi Mira i Lubvi\nФестиваль\nг Москва\nот 7000 ₽\nсобытие\nChillrave, Alter Ego\n31 декабря 2026\n21:00\nНовогоднее путешествие по отелю Marco Polo.\nНа одну ночь весь отель станет площадкой музыкального лейбла Leveldva и местом встречи близких по духу людей.\nМы хотим собраться в новогоднюю ночь и наполнить одно из любимых мест на карте Москвы...\nGeju\n,\nAgraba\n,\nIzhevski\n,\nDenis Kurchenko\ndomtempo\nhouse\ndeephouse\norganichouse\n0\n0\n0",
+      "description": "16.12.2026 в 14:38\nRadi Mira i Lubvi\nФестиваль\nг Москва\nот 7000 ₽\nсобытие\nChillrave, Alter Ego\n31 декабря 2026\n21:00\nНовогоднее путешествие по отелю Marco Polo.\nНа одну ночь весь отель станет площадкой музыкального лейбла Leveldva и местом встречи близких по духу людей.\nМы хотим собраться в новогоднюю ночь и наполнить одно из любимых мест на карте Москвы...\nIzhevski\n,\nAgraba\n,\nGeju\n,\nDenis Kurchenko\n,\nI.See.Blue\ndomtempo\nhouse\ndeephouse\norgani…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5279",
       "ticket_url": "https://gotoparty.ru/promo/view/5279",
@@ -441,25 +441,6 @@
       "is_demo": false
     },
     {
-      "id": "web-803b807b41cc",
-      "title": "RNDM",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "18 часов назад\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nВстречаем 2027 год в RNDM: ночь с 31 декабря на 1 января, электронная музыка до утра.\nЛайнап объявим позже...\ntechno\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
-      "is_demo": false
-    },
-    {
       "id": "web-089442f28b90",
       "title": "событие",
       "date": "2026-12-31",
@@ -477,6 +458,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6485",
       "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "is_demo": false
+    },
+    {
+      "id": "web-803b807b41cc",
+      "title": "RNDM",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nВстречаем 2027 год в RNDM: ночь с 31 декабря на 1 января, электронная музыка до утра.\nЛайнап объявим позже...\ntechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
       "is_demo": false
     },
     {
@@ -502,7 +502,7 @@
       "id": "web-2b37d9c9f2c4",
       "title": "Q for Quintessence",
       "date": "2027-01-03",
-      "time": "23:00",
+      "time": "00:00",
       "club": "Москва (площадка уточняется)",
       "metro": "Москва",
       "genres": [
@@ -511,7 +511,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "18 часов назад\nQ for Quintessence\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\nНовогодняя Quintessence\n03 января 2027\n23:00\nНовый год принято отмечать дома. За все эти годы Рандом стал для Квинты таким родным, что мы с уверенностью можем сказать — будем праздновать в домашней обстановке, с шикарным звуком и практически неограниченным числом гостей. \nПлан на ночь...\nAbelle\n,\nSergey Sanchez\n,\nDmitry Gasparov\n,\nWelleW\ntechno\nhypnotic\nacidtechno\nelectr…",
+      "description": "18.12.2026 в 00:00\nQ for Quintessence\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\nНовогодняя Quintessence\n03 января 2027\n23:00\nНовый год принято отмечать дома. За все эти годы Рандом стал для Квинты таким родным, что мы с уверенностью можем сказать — будем праздновать в домашней обстановке, с шикарным звуком и практически неограниченным числом гостей. \nПлан на ночь...\nAbelle\n,\nSergey Sanchez\n,\nDmitry Gasparov\n,\nWelleW\ntechno\nhypnotic\nacidtechno\nel…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/1426",
       "ticket_url": "https://gotoparty.ru/promo/view/1426",
