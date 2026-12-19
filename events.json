@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T10:56:36+03:00",
+    "updated_at": "2026-12-19T18:40:05+03:00",
     "sources_checked": 25,
-    "total_events": 34,
+    "total_events": 39,
     "status": "live"
   },
   "events": [
@@ -146,6 +146,66 @@
       "is_demo": false
     },
     {
+      "id": "tg-4ef329ca2307",
+      "title": "ZORKA APRES-SKI × TECHNO ROOMS | 19.12",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "ZORKA APRES-SKI × TECHNO ROOMS | 19.12\nУже сегодня, 19 декабря Горнолыжный комплекс Воробьевы горы станет площадкой для первой вечеринки сезона APRES-SKI! Катание, панорамный вид на Москву, открытые кострища, лаунж-зоны и электронная музыка от артистов команд ZORKA и TECHNO ROOMS.\nВ лайнапе\nPEREDEL\n- DJ и продюсер, основатель PEREDEL ELEVEN и UFO Events. За его плечами выступления на ведущих клубных площадках Европы и сотрудничество с международной электронной сценой, работы на Diynamic и собственном лейбле UFO Sound.\nBOREY\n, чьи релизы выхо…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4967",
+      "ticket_url": "https://clck.ru/3TM7Ub",
+      "is_demo": false
+    },
+    {
+      "id": "tg-47fd716cfbc6",
+      "title": "ДК Альфа Кристалл",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Hard Techno",
+        "Uptempo",
+        "Drum & Bass",
+        "Acid"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "3/1\n🚘\nДК Альфа Кристалл\n📍\nСамокатная, 4с11\n🚨\nФЕСТИК ЗИМА 2026 (день 2), суббота, 19 декабря\n⏱️\n21:00\n😎\nDJ Hvost при уч. Хаски, ВИА «Мужчины», Петар Мартич (DJ-set), Biicla, Errortica, Lipelis, Лауд, The Pak, Респект агентство, Apollon, Telefax, Секретные движения, Антон Савенко, Юля Высоцкая (HB DJ-set), Bulatissimo, Соня Хейфиц, Миша Политковский, Лиза Громова (DJ-set), Kuma, Santa Barbara, Sandra, Beznosuk, Reeto\n🕺\n💃\nот 4500₽,\nhttps://discoklub.com/e181226\n🎼\n#электроника\n#поп\n#хипхоп\n🖥\nhttps://t.me/superdiscoclub/35602\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4964",
+      "ticket_url": "https://ticketscloud.com/v1/widgets/common?token=eyJhbGciOiJIUzI1NiIsImlzcyI6InRpY2tldHNjbG91ZC5ydSIsInR5cCI6IkpXVCJ9.eyJwIjoiNjFiYTNiMDE0YTM4ZTcxNzQ1Yzk5MDhmIn0.jy_zCHgQZh054fIc_PbiOEEIweahKUFqCeO_whNc7k0&lang=ru&event=6ae9a84322e875bc8efc98fa&s=1",
+      "is_demo": false
+    },
+    {
+      "id": "tg-af469bf03c61",
+      "title": "Берёзка",
+      "date": "2026-12-19",
+      "time": "22:00",
+      "club": "ДК Кристалл",
+      "metro": "Площадь Ильича",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "2/3\n🚘\nБерёзка\n📍\nСамокатная, 4с1\n🚨\nKORPORASH 2026 (UPPERCUTS), суббота, 19 декабря\n⏱️\n22:00\n😎\nDJ Mos, Deathoria, Endi, Nick Vsn, Curry, Ptichka3000, Vlados, Onegètte, Lizzey, Kloki, Poch\n🕺\n💃\nот 1250₽,\nhttps://korporash.ticketscloud.org\n🎼\n#electronica\n#hiphop\n🖥\nhttps://t.me/beryozkaclub/1031\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nСад «Эрмитаж»\n📍\nКаретный Ряд, 3с1 (вход слева от ресторана «32.05»)\n🚨\nсуббота, 19 декабря\n⏱️\n20:00\n😎\nСпайдер, Володя Трапезников, Компасс Врубель, Фонарев, Майк Спирит, Сергей Санчес, Нильс\n🕺\n💃\nот 7000 (в стоимость входят бесплатный б…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4965",
+      "ticket_url": "https://korporash.ticketscloud.org/",
+      "is_demo": false
+    },
+    {
       "id": "web-a59471220667",
       "title": "Окта",
       "date": "2026-12-19",
@@ -222,6 +282,25 @@
       "source_channel": "@rndmciub",
       "source_url": "https://t.me/rndmcIub/515",
       "ticket_url": "https://moscow.qtickets.events/271361-saturnalia",
+      "is_demo": false
+    },
+    {
+      "id": "tg-c13537cd61d5",
+      "title": "ВОСКРЕСЕНЬЕ, 20 ДЕКАБРЯ",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "club": "Yauza",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": 800,
+      "price_text": "от 800 ₽",
+      "bpm": "",
+      "description": "3/3\nВОСКРЕСЕНЬЕ, 20 ДЕКАБРЯ\n🚘\nБар Край\n📍\nНиколоямская, 62\n🚨\nSYNTHWAVE HORIZON 4 (Neon Retro), воскресенье, 20 декабря\n⏱️\n18:00-22:00 (двери 17:30)\n😎\nSynthwave и French Touch: Brutal Pony Riders, Nocturne Paradise, DJ Synthfever, Kotovsky86\nDarksynth и Midtempo: Cerebra, Dxvlat, Acryl Madness, Covenout\n🕺\n💃\nfree, желательна регистрация\nhttps://moscow.qtickets.events/282324-synthwave-horizon-4-sintveyv-vecherinka\n, 18+\n🎼\n#synthwave\n#frenchtouch\n#darksynth\n#midtempo\n🖥\nhttps://t.me/neonretro1/850\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nYauza\n📍\nПодколокольный пер.,…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4966",
+      "ticket_url": "https://moscow.qtickets.events/282324-synthwave-horizon-4-sintveyv-vecherinka",
       "is_demo": false
     },
     {
@@ -317,8 +396,8 @@
         "Industrial",
         "Rave"
       ],
-      "price": 1221,
-      "price_text": "от 1 221 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
       "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -651,6 +730,25 @@
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22515",
       "ticket_url": "https://drum.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-c826eccdaff7",
+      "title": "Он снова с нами!",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Он снова с нами!\nEnei\nвозвращается на\nNeuropunk 27 февраля в Москве\n🔥\nУспей купить билеты на\ndrum.ru",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22520",
+      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
