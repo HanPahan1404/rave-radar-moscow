@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-20T10:58:43+03:00",
+    "updated_at": "2026-12-20T18:43:43+03:00",
     "sources_checked": 25,
     "total_events": 32,
     "status": "live"
@@ -362,25 +362,6 @@
       "is_demo": false
     },
     {
-      "id": "web-0c2ed89dcc26",
-      "title": "Community",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 5000,
-      "price_text": "от 5 000 ₽",
-      "bpm": "",
-      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/1794",
-      "ticket_url": "https://gotoparty.ru/place/view/1794",
-      "is_demo": false
-    },
-    {
       "id": "web-089442f28b90",
       "title": "событие",
       "date": "2026-12-31",
@@ -394,7 +375,7 @@
       "price": 3500,
       "price_text": "от 3 500 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+11 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
+      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nNikita Zabelin\n,\nMichael Dop\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk…",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6485",
       "ticket_url": "https://gotoparty.ru/place/view/6485",
@@ -417,6 +398,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "web-0c2ed89dcc26",
+      "title": "Community",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 5000,
+      "price_text": "от 5 000 ₽",
+      "bpm": "",
+      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/1794",
+      "ticket_url": "https://gotoparty.ru/place/view/1794",
       "is_demo": false
     },
     {
