@@ -1,150 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-20T18:43:43+03:00",
+    "updated_at": "2026-12-21T11:32:07+03:00",
     "sources_checked": 25,
-    "total_events": 32,
+    "total_events": 24,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-4ef329ca2307",
-      "title": "ZORKA APRES-SKI × TECHNO ROOMS | 19.12",
-      "date": "2026-12-19",
-      "time": "16:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "ZORKA APRES-SKI × TECHNO ROOMS | 19.12\nУже сегодня, 19 декабря Горнолыжный комплекс Воробьевы горы станет площадкой для первой вечеринки сезона APRES-SKI! Катание, панорамный вид на Москву, открытые кострища, лаунж-зоны и электронная музыка от артистов команд ZORKA и TECHNO ROOMS.\nВ лайнапе\nPEREDEL\n- DJ и продюсер, основатель PEREDEL ELEVEN и UFO Events. За его плечами выступления на ведущих клубных площадках Европы и сотрудничество с международной электронной сценой, работы на Diynamic и собственном лейбле UFO Sound.\nBOREY\n, чьи релизы выхо…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4967",
-      "ticket_url": "https://clck.ru/3TM7Ub",
-      "is_demo": false
-    },
-    {
-      "id": "tg-47fd716cfbc6",
-      "title": "ДК Альфа Кристалл",
-      "date": "2026-12-19",
-      "time": "21:00",
-      "club": "ARMA",
-      "metro": "Дубровка",
-      "genres": [
-        "Hard Techno",
-        "Uptempo",
-        "Drum & Bass",
-        "Acid"
-      ],
-      "price": 500,
-      "price_text": "от 500 ₽",
-      "bpm": "",
-      "description": "3/1\n🚘\nДК Альфа Кристалл\n📍\nСамокатная, 4с11\n🚨\nФЕСТИК ЗИМА 2026 (день 2), суббота, 19 декабря\n⏱️\n21:00\n😎\nDJ Hvost при уч. Хаски, ВИА «Мужчины», Петар Мартич (DJ-set), Biicla, Errortica, Lipelis, Лауд, The Pak, Респект агентство, Apollon, Telefax, Секретные движения, Антон Савенко, Юля Высоцкая (HB DJ-set), Bulatissimo, Соня Хейфиц, Миша Политковский, Лиза Громова (DJ-set), Kuma, Santa Barbara, Sandra, Beznosuk, Reeto\n🕺\n💃\nот 4500₽,\nhttps://discoklub.com/e181226\n🎼\n#электроника\n#поп\n#хипхоп\n🖥\nhttps://t.me/superdiscoclub/35602\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4964",
-      "ticket_url": "https://ticketscloud.com/v1/widgets/common?token=eyJhbGciOiJIUzI1NiIsImlzcyI6InRpY2tldHNjbG91ZC5ydSIsInR5cCI6IkpXVCJ9.eyJwIjoiNjFiYTNiMDE0YTM4ZTcxNzQ1Yzk5MDhmIn0.jy_zCHgQZh054fIc_PbiOEEIweahKUFqCeO_whNc7k0&lang=ru&event=6ae9a84322e875bc8efc98fa&s=1",
-      "is_demo": false
-    },
-    {
-      "id": "tg-af469bf03c61",
-      "title": "Берёзка",
-      "date": "2026-12-19",
-      "time": "22:00",
-      "club": "ДК Кристалл",
-      "metro": "Площадь Ильича",
-      "genres": [
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "2/3\n🚘\nБерёзка\n📍\nСамокатная, 4с1\n🚨\nKORPORASH 2026 (UPPERCUTS), суббота, 19 декабря\n⏱️\n22:00\n😎\nDJ Mos, Deathoria, Endi, Nick Vsn, Curry, Ptichka3000, Vlados, Onegètte, Lizzey, Kloki, Poch\n🕺\n💃\nот 1250₽,\nhttps://korporash.ticketscloud.org\n🎼\n#electronica\n#hiphop\n🖥\nhttps://t.me/beryozkaclub/1031\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nСад «Эрмитаж»\n📍\nКаретный Ряд, 3с1 (вход слева от ресторана «32.05»)\n🚨\nсуббота, 19 декабря\n⏱️\n20:00\n😎\nСпайдер, Володя Трапезников, Компасс Врубель, Фонарев, Майк Спирит, Сергей Санчес, Нильс\n🕺\n💃\nот 7000 (в стоимость входят бесплатный б…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4965",
-      "ticket_url": "https://korporash.ticketscloud.org/",
-      "is_demo": false
-    },
-    {
-      "id": "web-a59471220667",
-      "title": "Окта",
-      "date": "2026-12-19",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Industrial",
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "18.12.2026 в 02:35\nОкта\nБар\nг Москва\nот 1000 ₽\nсобытие\nСуббота\n19 декабря 2026\n23:00\nСубботняя домашняя вечеринка нового клуба «ОКТА». В программе — живое выступление Naked Drums из тусовки клуба нпо «мелодия», а также диджей-сеты El из петербургской команды Roots United и близких друзей локации Les и Дениса Костицина...\nEl\n,\nDenis Kostitsyn\nhouse\nebm\ntechno\nelectro\nexperimental\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6843",
-      "ticket_url": "https://gotoparty.ru/place/view/6843",
-      "is_demo": false
-    },
-    {
-      "id": "tg-245d24dca589",
-      "title": "Lineup",
-      "date": "2026-12-19",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Lineup /\nЗимняя Сказка\n/ DEX 19.12\n🦄\nMAIN\n: trance\nEGON’S EMBRACE & GOREIJU / Samadhi / Dreamstalker / Sonic Elysium / Alex Grilanse / Kosmoopera / Edell / Solnce / Transdriver\n🚀\nMEDIUM\n: drum & bass\nAUM RAA / Dj Dan / Afro / Addams / Inyourmind / Saint Rider / Softskilla & Bass Buddy / Lira / Kittyx / Mistwist\n🛸\nUNDER\n: chill & organic\nAlexander Siva / Auratech / Bizzy Bong / Boho Nativo / Calibra / Chronos / Gamayun & Darkik / M.u.z.a. / Spiral Fractal\n🐴\n⟶\nАдрес & FAQ\n🎫\n⟶\nсо скидкой\n🎫\n⟶\nбез скидки",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4957",
-      "ticket_url": "https://ticketscloud.com/v1/widgets/common?token=eyJhbGciOiJIUzI1NiIsImlzcyI6InRpY2tldHNjbG91ZC5ydSIsInR5cCI6IkpXVCJ9.eyJwIjoiNjFiYTNiMDE0YTM4ZTcxNzQ1Yzk5MDhmIn0.jy_zCHgQZh054fIc_PbiOEEIweahKUFqCeO_whNc7k0&amp;lang=ru&amp;event=6ae9a84322e875bc8efc98fa&amp;s=1",
-      "is_demo": false
-    },
-    {
-      "id": "tg-6919c1ed88f0",
-      "title": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I",
-      "date": "2026-12-19",
-      "time": "23:00",
-      "club": "Атмосфера",
-      "metro": "Шелепиха",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 400,
-      "price_text": "от 400 ₽",
-      "bpm": "",
-      "description": "ØMNIA TRIBE PRESENTS: FRIENDS KICKBACK VOL. I\nЭто больше, чем вечеринка — это встреча ветеранов сибирского рейва!\nØmnia Promo Group - организаторы с богатым фестивальным опытом, безупречным музыкальным вкусом и глубоким пониманием настоящей андеграунд-культуры.\nЧто будет:\nTRANCE от twilight до hi-tech\nDRUM & BASS на виниле\nФлюрный дизайн\nДемократичный бар\nPoi-performance\nВстречаемся в новом уютном заведении в самом центре города — месте, где качественный звук, правильный дизайн и особая атмосфера создадут идеальные условия для музыкального п…",
-      "source_channel": "@udelalsya",
-      "source_url": "https://t.me/raveadvisor/2979",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "tg-52ab643bf76a",
-      "title": "SATURNALIA",
-      "date": "2026-12-19",
-      "time": "23:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Acid"
-      ],
-      "price": 1200,
-      "price_text": "от 1 200 ₽",
-      "bpm": "",
-      "description": "19 ДЕКАБРЯ\n|\nSATURNALIA\nНочь 19 декабря в RNDM: acidcore, французское tekno, tribecore и нео-бочка.\nОрганизаторы о вечеринке:\n«Звучание сосредоточится на редких направлениях, быстрых и гипнотичных. Интенсивный прямой ритм, обилие 303-го баса и мистическая атмосфера.»\nAPOLLINARIS\nSQUIRT MACHINE\nXTON\nHALE J\nBELACQUA\nOSIXED\nLELAPINU\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/271361-saturnalia",
-      "source_channel": "@rndmciub",
-      "source_url": "https://t.me/rndmcIub/515",
-      "ticket_url": "https://moscow.qtickets.events/271361-saturnalia",
-      "is_demo": false
-    },
     {
       "id": "tg-c13537cd61d5",
       "title": "ВОСКРЕСЕНЬЕ, 20 ДЕКАБРЯ",
@@ -165,41 +26,23 @@
       "is_demo": false
     },
     {
-      "id": "web-27a34ddf9d34",
-      "title": "20 декабря - DROWN IN SULPHUR - Москва \"PRAVDA\"",
-      "date": "2026-12-20",
+      "id": "tg-93aaa6688d6e",
+      "title": "Уже завтра анонс Monasterio!",
+      "date": "2026-12-21",
       "time": "23:00",
-      "club": "PRAVDA",
-      "metro": "Нагатинская",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
-        "Rave"
+        "Rave",
+        "Hard Techno"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "20 декабря - DROWN IN SULPHUR - Москва \"PRAVDA\"",
-      "source_channel": "rupor.events",
-      "source_url": "https://rupor.events/event/2026-12-20-pravda-20-dekabria-drown-in-sulphur",
-      "ticket_url": "https://rupor.events/event/2026-12-20-pravda-20-dekabria-drown-in-sulphur",
-      "is_demo": false
-    },
-    {
-      "id": "web-62180234f876",
-      "title": "Анемойя / 20 декабря / fābula HQ",
-      "date": "2026-12-20",
-      "time": "23:00",
-      "club": "fābula HQ",
-      "metro": "Курская / Бауманская",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Анемойя / 20 декабря / fābula HQ",
-      "source_channel": "rupor.events",
-      "source_url": "https://rupor.events/event/2026-12-20-fabula-hq-anemoiia-20-dekabria-fabula",
-      "ticket_url": "https://rupor.events/event/2026-12-20-fabula-hq-anemoiia-20-dekabria-fabula",
+      "description": "Уже завтра анонс Monasterio!\nСмотрим новое видео с выступления ALEX PANKOV presents Techno Vikings на главной сцене Monasterio Season 2026 Closing и участвуем в розыгрыше двух билетов на Monasterio Season 2027 Opening по\nссылке\n*\nРезультаты в ближайший понедельник!\nПодписаться на приоритетную рассылку для возможности покупки по более низкой цене раньше остальных можно по\nссылке\n* Компания Meta Platforms Inc., которой принадлежит Instagram, признана экстремистской организацией, ее деятельность запрещена на территории РФ",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7458",
+      "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
     {
@@ -257,8 +100,8 @@
         "Industrial",
         "Rave"
       ],
-      "price": 1221,
-      "price_text": "от 1 221 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
       "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -295,8 +138,8 @@
       "genres": [
         "Drum & Bass"
       ],
-      "price": 1100,
-      "price_text": "от 1 100 ₽",
+      "price": 700,
+      "price_text": "от 700 ₽",
       "bpm": "",
       "description": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс.\nDOC\nANATOMIIC (B-DAY)\nWINICK\nLAUNCH\nБИПКА (Санкт-Петербург)\nSCHELKUNOV\nКАТУШКА\nMOZDJ · GREY\nНачало: 22:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/275077-cwh-x",
       "source_channel": "@rndmciub",
@@ -362,23 +205,22 @@
       "is_demo": false
     },
     {
-      "id": "web-089442f28b90",
-      "title": "событие",
+      "id": "web-0c2ed89dcc26",
+      "title": "Community",
       "date": "2026-12-31",
       "time": "22:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
-        "Industrial",
         "Rave"
       ],
-      "price": 3500,
-      "price_text": "от 3 500 ₽",
+      "price": 5000,
+      "price_text": "от 5 000 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nNikita Zabelin\n,\nMichael Dop\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk…",
+      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6485",
-      "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "source_url": "https://gotoparty.ru/place/view/1794",
+      "ticket_url": "https://gotoparty.ru/place/view/1794",
       "is_demo": false
     },
     {
@@ -401,22 +243,23 @@
       "is_demo": false
     },
     {
-      "id": "web-0c2ed89dcc26",
-      "title": "Community",
+      "id": "web-089442f28b90",
+      "title": "событие",
       "date": "2026-12-31",
       "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
       "genres": [
+        "Industrial",
         "Rave"
       ],
-      "price": 5000,
-      "price_text": "от 5 000 ₽",
+      "price": 3500,
+      "price_text": "от 3 500 ₽",
       "bpm": "",
-      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
+      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
       "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/1794",
-      "ticket_url": "https://gotoparty.ru/place/view/1794",
+      "source_url": "https://gotoparty.ru/place/view/6485",
+      "ticket_url": "https://gotoparty.ru/place/view/6485",
       "is_demo": false
     },
     {
