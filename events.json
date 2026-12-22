@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-22T11:21:01+03:00",
+    "updated_at": "2026-12-22T18:54:44+03:00",
     "sources_checked": 25,
-    "total_events": 26,
+    "total_events": 29,
     "status": "live"
   },
   "events": [
@@ -101,10 +101,29 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "19.11.2026 в 20:24\nApplique\nЛейбл\nг Москва\nот 1000 ₽\nсобытие\nApplique\n25 декабря 2026\n22:00\n25 декабря приглашаем вас на предновогодний бал для всех знаков зодиака — в преддверии наступающего 2027.\n \nApplique подготовил большой новогодний сюрприз и приглашает на встречу Красной Огненной Лошади с Красной Огненной Козой в индустриальном...\nShapovalov\n,\nRaumtester\n,\nSÉXXXSTASY\n+5 artist\ntechno\nidm\nelectro\nebm\nbass\ntrance\n0\n0\n0",
+      "description": "19.11.2026 в 20:24\nApplique\nЛейбл\nг Москва\nот 1000 ₽\nсобытие\nПредновогодний Бал\n25 декабря 2026\n22:00\n25 декабря приглашаем вас на предновогодний бал для всех знаков зодиака — в преддверии наступающего 2027.\n \nApplique подготовил большой новогодний сюрприз и приглашает на встречу Красной Огненной Лошади с Красной Огненной Козой в индустриальном...\nShapovalov\n,\nRaumtester\n,\nSÉXXXSTASY\n+5 artist\ntechno\nidm\nelectro\nebm\nbass\ntrance\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2429",
       "ticket_url": "https://gotoparty.ru/promo/view/2429",
+      "is_demo": false
+    },
+    {
+      "id": "tg-d77179a715c6",
+      "title": "Всем привет",
+      "date": "2026-12-25",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Всем привет\n👋\n\\\n90|90\n/ и\nGF Groove\nзапускают\nрозыгрыш\nтрёх проходок на предновогодний рейв\n🤘\nВсе подробности в боте или на сайте:\nБОТ\nСАЙТ\nРейв уже в эту пятницу, успевай забрать свой билет в розыгрыше или купить по нынешней цене!\n✌️",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3002",
+      "ticket_url": "https://gfgroove.ru/giveaway/14",
       "is_demo": false
     },
     {
@@ -168,6 +187,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-fa7e9edec522",
+      "title": "NOVOSIBIRSK | FOREVERWAVE 26.12",
+      "date": "2026-12-26",
+      "time": "21:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 555,
+      "price_text": "от 555 ₽",
+      "bpm": "",
+      "description": "NOVOSIBIRSK | FOREVERWAVE 26.12\n♻️\nпоследний месяц вдохновил сделать\nвапорвейв тайп тусовку\nи послушать м у з ы к у. поэтому собираю вас, чтобы проводить этот год воспоминаниями о временах, которых никогда не было, в специальном тематическом выпуске FB1/EVENT\nчто будет?\nvaporwave, synthwave, cloud rap, jungle, vaportrap, barber beats, plunderphonics, etc...\nЗАБРАТЬ ПЕРВЫЕ БИЛЕТЫ\n⚫️\n26 декабря\n// 21:00 - 03:00 //\n18+\n@\nRebels, ул. Ленина 12\nartwork by\na.nickel",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3001",
+      "ticket_url": "https://novosibirsk.qtickets.events/283513-foreverwave",
+      "is_demo": false
+    },
+    {
       "id": "web-4575daafc621",
       "title": "Clockwork Heads",
       "date": "2026-12-26",
@@ -180,7 +218,7 @@
       "price": 700,
       "price_text": "от 700 ₽",
       "bpm": "",
-      "description": "12 часов назад\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nLAUNCH\n,\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
+      "description": "19 часов назад\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nLAUNCH\n,\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5049",
       "ticket_url": "https://gotoparty.ru/promo/view/5049",
@@ -222,6 +260,26 @@
       "source_channel": "@privatepersons",
       "source_url": "https://t.me/privatepersons/2425",
       "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-d4466e6f8e13",
+      "title": "30.12.26 ДАБ LIVE: HOLIDAYS",
+      "date": "2026-12-30",
+      "time": "21:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 0,
+      "price_text": "Бесплатно",
+      "bpm": "",
+      "description": "30.12.26 ДАБ LIVE: HOLIDAYS\nСаундсистемный корпоратив!\nВ предвкушении новогодних каникул устраиваем последнюю сессию в этом году\nОткрывают музыкальный вечер наши друзья — пионеры томской электронной сцены Виталя и Саша с живым инструментальным хип-хопом, рутсом и дабом\nДалее сканкаем под диджитал и степпер, не забывая чтить свои корни\n💃\n🕺\nПогружаемся в первобытный джангл, качаемся под правильные дабстепы и постепенно замедляемся в эхе и реверберациях даб-техно\nМесто\nLive Bar\nДвери\nс 21:00\nНачало\nв 22:00\nВход\nсвободный\nАдрес\nг. Томск, Пирогов…",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3000",
+      "ticket_url": "https://2gis.ru/tomsk/geo/70000001103306825/84.955921,56.461335",
       "is_demo": false
     },
     {
@@ -275,7 +333,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "12 часов назад\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nBetelgeize\n,\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
+      "description": "19 часов назад\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nBetelgeize\n,\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/3085",
       "ticket_url": "https://gotoparty.ru/place/view/3085",
