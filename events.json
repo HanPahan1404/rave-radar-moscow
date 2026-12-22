@@ -1,30 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T18:55:11+03:00",
+    "updated_at": "2026-12-22T11:21:01+03:00",
     "sources_checked": 25,
     "total_events": 26,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-c13537cd61d5",
-      "title": "ВОСКРЕСЕНЬЕ, 20 ДЕКАБРЯ",
-      "date": "2026-12-20",
-      "time": "17:30",
-      "club": "Yauza",
-      "metro": "Китай-город",
-      "genres": [
-        "Rave"
-      ],
-      "price": 800,
-      "price_text": "от 800 ₽",
-      "bpm": "",
-      "description": "3/3\nВОСКРЕСЕНЬЕ, 20 ДЕКАБРЯ\n🚘\nБар Край\n📍\nНиколоямская, 62\n🚨\nSYNTHWAVE HORIZON 4 (Neon Retro), воскресенье, 20 декабря\n⏱️\n18:00-22:00 (двери 17:30)\n😎\nSynthwave и French Touch: Brutal Pony Riders, Nocturne Paradise, DJ Synthfever, Kotovsky86\nDarksynth и Midtempo: Cerebra, Dxvlat, Acryl Madness, Covenout\n🕺\n💃\nfree, желательна регистрация\nhttps://moscow.qtickets.events/282324-synthwave-horizon-4-sintveyv-vecherinka\n, 18+\n🎼\n#synthwave\n#frenchtouch\n#darksynth\n#midtempo\n🖥\nhttps://t.me/neonretro1/850\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nYauza\n📍\nПодколокольный пер.,…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4966",
-      "ticket_url": "https://moscow.qtickets.events/282324-synthwave-horizon-4-sintveyv-vecherinka",
-      "is_demo": false
-    },
     {
       "id": "tg-93aaa6688d6e",
       "title": "Уже завтра анонс Monasterio!",
@@ -63,6 +44,25 @@
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7460",
       "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-c4333d97e002",
+      "title": "Представляем лайн-ап Monasterio Season 2027 Opening и по традиции разыгрываем четы…",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Представляем лайн-ап Monasterio Season 2027 Opening и по традиции разыгрываем четыре билета.\nПодробности по\nссылке\n, старт продаж в среду 23 декабря в 18:00, для тех кто подписан на нашу рассылку закрытая продажа начнётся в 12:00 дня.\nПодписаться можно на\nhttps://monasterio.moscow/\nДо встречи 12 февраля на Открытии Сезона 2027!",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7462",
+      "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
     {
@@ -168,6 +168,25 @@
       "is_demo": false
     },
     {
+      "id": "web-4575daafc621",
+      "title": "Clockwork Heads",
+      "date": "2026-12-26",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 700,
+      "price_text": "от 700 ₽",
+      "bpm": "",
+      "description": "12 часов назад\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nLAUNCH\n,\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/5049",
+      "ticket_url": "https://gotoparty.ru/promo/view/5049",
+      "is_demo": false
+    },
+    {
       "id": "tg-341436ea3a4c",
       "title": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM",
       "date": "2026-12-26",
@@ -177,8 +196,8 @@
       "genres": [
         "Drum & Bass"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 1200,
+      "price_text": "от 1 200 ₽",
       "bpm": "",
       "description": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс.\nDOC\nANATOMIIC (B-DAY)\nWINICK\nLAUNCH\nБИПКА (Санкт-Петербург)\nSCHELKUNOV\nКАТУШКА\nMOZDJ · GREY\nНачало: 22:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/275077-cwh-x",
       "source_channel": "@rndmciub",
@@ -225,44 +244,6 @@
       "is_demo": false
     },
     {
-      "id": "web-4173c81512b2",
-      "title": "Radi Mira i Lubvi",
-      "date": "2026-12-31",
-      "time": "21:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 7000,
-      "price_text": "от 7 000 ₽",
-      "bpm": "",
-      "description": "16.12.2026 в 14:38\nRadi Mira i Lubvi\nФестиваль\nг Москва\nот 7000 ₽\nсобытие\nChillrave, Alter Ego\n31 декабря 2026\n21:00\nНовогоднее путешествие по отелю Marco Polo.\nНа одну ночь весь отель станет площадкой музыкального лейбла Leveldva и местом встречи близких по духу людей.\nМы хотим собраться в новогоднюю ночь и наполнить одно из любимых мест на карте Москвы...\nIzhevski\n,\nAgraba\n,\nGeju\n,\nDenis Kurchenko\n,\nI.See.Blue\ndomtempo\nhouse\ndeephouse\norgani…",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/5279",
-      "ticket_url": "https://gotoparty.ru/promo/view/5279",
-      "is_demo": false
-    },
-    {
-      "id": "web-0c2ed89dcc26",
-      "title": "Community",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 5000,
-      "price_text": "от 5 000 ₽",
-      "bpm": "",
-      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/1794",
-      "ticket_url": "https://gotoparty.ru/place/view/1794",
-      "is_demo": false
-    },
-    {
       "id": "web-803b807b41cc",
       "title": "RNDM",
       "date": "2026-12-31",
@@ -279,6 +260,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "web-427faa634da7",
+      "title": "Leveldva Izakaya",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "12 часов назад\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nBetelgeize\n,\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/3085",
+      "ticket_url": "https://gotoparty.ru/place/view/3085",
       "is_demo": false
     },
     {
@@ -302,22 +302,22 @@
       "is_demo": false
     },
     {
-      "id": "tg-25cb47393bfe",
-      "title": "HAPPYNEWDEX 2027 — ТРЕТЬЯ ВОЛНА АРТИСТОВ",
+      "id": "web-0c2ed89dcc26",
+      "title": "Community",
       "date": "2026-12-31",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 5000,
+      "price_text": "от 5 000 ₽",
       "bpm": "",
-      "description": "HAPPYNEWDEX 2027 — ТРЕТЬЯ ВОЛНА АРТИСТОВ\n31 декабря — 2 января\nЗавершаем насыщенный для нас год двухдневной вечеринкой в DEX и продолжаем знакомить вас с участниками новогоднего лайнапа.\nВ третьей волне — ADY и Guinta, электронный коллектив Any Act, объединяющий в своём звучании эстетику панка, электро и техно, основатель промокоманды Warehouse Moscow Sergey Timoshov, а также Omra Manava, Rimma Kim и Easy Fresh.\nТретья волна артистов:\nADY\nGuinta\nAny Act\nSergey Timoshov\nOmra Manava\nRimma Kim\nEasy Fresh\n➕\nПромокод-скидка:\nNYDEX27\nБилеты на HAP…",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1910",
-      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
+      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/1794",
+      "ticket_url": "https://gotoparty.ru/place/view/1794",
       "is_demo": false
     },
     {
@@ -431,7 +431,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
+      "description": "01.12.2026 в 12:25\nInterplay Records\nЛейбл\nг Москва\nот 2500 ₽\nсобытие\nInterplay 10 лет\n21 февраля 2027\n23:00\n21 февраля INTERPLAY отметит десятилетие масштабным фестивалем в TAU!\nГлавные хэдлайнеры — Aly & Fila, легендарный египетский дуэт, основатели Future Sound of Egypt и одни из ведущих представителей мировой trance-сцены.\nК ним присоединятся...\nAly & Fila\n,\nAlexander Popov\n,\nFeel\nprogressive\ntrance\nprogressivetrance\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
