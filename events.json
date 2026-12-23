@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T11:21:53+03:00",
+    "updated_at": "2026-12-23T18:54:58+03:00",
     "sources_checked": 25,
-    "total_events": 28,
+    "total_events": 34,
     "status": "live"
   },
   "events": [
@@ -43,6 +43,25 @@
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7462",
       "ticket_url": "https://monasterio.moscow/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-e551a84444b0",
+      "title": "Уже завтра стартует продажа билетов на Monasterio Season 2027 Opening. По заведенн…",
+      "date": "2026-12-24",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Уже завтра стартует продажа билетов на Monasterio Season 2027 Opening.  По заведенной традиции разыгрываем две проходки + фирменную футболку Monasterio.  Подробности по ссылке, результаты завтра в 17:00 перед открытым стартом продаж билетов.",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7468",
+      "ticket_url": "",
       "is_demo": false
     },
     {
@@ -138,8 +157,8 @@
         "Industrial",
         "Rave"
       ],
-      "price": 1221,
-      "price_text": "от 1 221 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
       "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -263,41 +282,42 @@
       "is_demo": false
     },
     {
-      "id": "web-803b807b41cc",
-      "title": "RNDM",
+      "id": "web-4216b9bb0f83",
+      "title": "Окта",
       "date": "2026-12-31",
       "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
       "genres": [
         "Rave"
       ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
+      "price": 2500,
+      "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nВстречаем 2027 год в RNDM: ночь с 31 декабря на 1 января, электронная музыка до утра.\nЛайнап объявим позже...\ntechno\n0\n0\n0",
+      "description": "6 часов назад\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "source_url": "https://gotoparty.ru/place/view/6843",
+      "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     },
     {
-      "id": "web-427faa634da7",
-      "title": "Leveldva Izakaya",
+      "id": "web-089442f28b90",
+      "title": "событие",
       "date": "2026-12-31",
       "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
       "genres": [
+        "Industrial",
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 3500,
+      "price_text": "от 3 500 ₽",
       "bpm": "",
-      "description": "21.12.2026 в 23:01\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nBetelgeize\n,\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
+      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
       "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/3085",
-      "ticket_url": "https://gotoparty.ru/place/view/3085",
+      "source_url": "https://gotoparty.ru/place/view/6485",
+      "ticket_url": "https://gotoparty.ru/place/view/6485",
       "is_demo": false
     },
     {
@@ -320,23 +340,63 @@
       "is_demo": false
     },
     {
-      "id": "web-089442f28b90",
-      "title": "событие",
+      "id": "web-803b807b41cc",
+      "title": "RNDM",
       "date": "2026-12-31",
       "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nВстречаем 2027 год в RNDM: ночь с 31 декабря на 1 января, электронная музыка до утра.\nЛайнап объявим позже...\ntechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "tg-eeeceb35b796",
+      "title": "HappyNewDEX 2027 — ФИНАЛЬНАЯ ВОЛНА АРТИСТОВ",
+      "date": "2026-12-31",
+      "time": "23:00",
       "club": "DEX",
       "metro": "Волгоградский проспект",
       "genres": [
-        "Industrial",
+        "Hardcore"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "HappyNewDEX 2027 — ФИНАЛЬНАЯ ВОЛНА АРТИСТОВ\n31 декабря — 2 января\n➕\nВ продаже появились групповые билеты, а в\nприложении\nтеперь можно приобрести билеты за мили!\nДо Нового года остаётся неделя — представляем заключительную волну артистов, которые присоединятся к нам в праздничные ночи.\nВ финальной волне — один из ключевых представителей отечественной клубной сцены Hipushit, мультижанровый диджей и селектор Masha Volum, APO, представители хардкор-сцены Elcore & NИMB, продюсерский тандем it alone x Lubim, а также Lera Foer и Indi Gandhi.\nФиналь…",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1945",
+      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
+      "is_demo": false
+    },
+    {
+      "id": "tg-36bb32278cc9",
+      "title": "NEW YEAR RAVE",
+      "date": "2026-12-31",
+      "time": "23:55",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Hardcore",
+        "Drum & Bass",
         "Rave"
       ],
-      "price": 3500,
-      "price_text": "от 3 500 ₽",
+      "price": 800,
+      "price_text": "от 800 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6485",
-      "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "description": "31.12\nNEW YEAR RAVE\n🐐\n23:55\nЗверята, хватит спать! Пора собирать стаю!\n31 декабря в 23:55\nмы врываемся в\nновый год\nчерез сабы, стробоскопы и бешеный танцпол.\nПусть куранты бьют в такт кику, а стены пещеры дрожат от баса. Никаких чинных застолий — только\nМы, наша банда и грязный саунд до утра.\nline-up:\nXHIEDX\nFULLBLAST\nTOUCHMYSCEPTER\nFLATLINEESTATE\nINDRAX\nASMODEUS\nZЁMA\nLeXyCOM\nMARKA\nLOONYA\nTIEGUY\nCYBERIAN\nSEKTA DANCE\nPASHGUN\nзвуковой ландшафт\n:\nacidtechno\n,\nhardtechno\n,\njungle\n,\ndnb\n,\ncrossbreed\n,\nhardcore\nRAVEN CAVE\n31.12 | 23:55\nЗовите свои…",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3005",
+      "ticket_url": "http://ravencave.ru/",
       "is_demo": false
     },
     {
@@ -378,6 +438,25 @@
       "is_demo": false
     },
     {
+      "id": "web-f8299452f799",
+      "title": "RROOM",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1200,
+      "price_text": "от 1 200 ₽",
+      "bpm": "",
+      "description": "6 часов назад\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nДевятое мероприятие. \nЕжегодная традиционная ёлка.\nНовая локация Берёзка и идеально настроенная акустическая система...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/3320",
+      "ticket_url": "https://gotoparty.ru/promo/view/3320",
+      "is_demo": false
+    },
+    {
       "id": "web-a5b3195521c1",
       "title": "Treff8 club",
       "date": "2027-01-05",
@@ -416,6 +495,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-4c9217b687f9",
+      "title": "07.01.27 Jungle Bells x :data ft. Enei (UK / RU), Traffic (Мск)",
+      "date": "2027-01-07",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1350,
+      "price_text": "от 1 350 ₽",
+      "bpm": "",
+      "description": "07.01.27 Jungle Bells x :data ft. Enei (UK / RU), Traffic (Мск)\nСобираться на Рождество всей новосибирской drum & bass тусовкой — большая традиция Jungle Bells.\n7 января встречаемся в «Подземке». В этот раз на одной сцене соберутся артисты Саботажа, Frozen Bass, Ginger, BTB и DDA, а вместе с ними — два больших гостя:\n🔔\nEnei (UK / RU)\nОдин из самых востребованных российских продюсеров на мировой d&b-сцене и точно самый ожидаемый в Сибири, резидент британского лейбла Critical Music. Живёт в Бристоле, разрывал танцполы Boomtown, Let It Roll, Li…",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3006",
+      "ticket_url": "https://qtickets.ru/event/281445",
+      "is_demo": false
+    },
+    {
       "id": "web-693013346c00",
       "title": "Radio Record",
       "date": "2027-02-06",
@@ -428,7 +526,7 @@
       "price": 3600,
       "price_text": "от 3 600 ₽",
       "bpm": "",
-      "description": "11 часов назад\nRadio Record\nПромокоманда\nг Москва\nот 3600 ₽\nсобытие\nПиратская Станция Диво\n06 февраля 2027\n22:00\ndrum&bass-фестиваль Пиратская Станция возвращается в Ледовый дворец с премьерой нового шоу «ДИВО» 6 февраля с 22:00 до 06:00.\n3 танцпола, 20+ артистов и масштабная постановка, которая перенесет гостей в Темное Лукоморье — загадочный мир сказочных...\nDJ Gvozd\n,\nSmoky Dogg\n,\nLowriderz\ndrumandbass\ndnb\ndrumnbass\nneurofunk\n+\n0\n0\n0",
+      "description": "19 часов назад\nRadio Record\nПромокоманда\nг Москва\nот 3600 ₽\nсобытие\nПиратская Станция Диво\n06 февраля 2027\n22:00\ndrum&bass-фестиваль Пиратская Станция возвращается в Ледовый дворец с премьерой нового шоу «ДИВО» 6 февраля с 22:00 до 06:00.\n3 танцпола, 20+ артистов и масштабная постановка, которая перенесет гостей в Темное Лукоморье — загадочный мир сказочных...\nDJ Gvozd\n,\nSmoky Dogg\n,\nLowriderz\ndrumandbass\ndnb\ndrumnbass\nneurofunk\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5",
       "ticket_url": "https://gotoparty.ru/promo/view/5",
@@ -454,6 +552,27 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/868",
       "ticket_url": "https://gotoparty.ru/promo/view/868",
+      "is_demo": false
+    },
+    {
+      "id": "tg-9b71a4d6977a",
+      "title": "Monasterio готовит масштабный слет легионеров технорейва в Москве 12 февраля. Встр…",
+      "date": "2027-02-12",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Schranz",
+        "Rave",
+        "Hard Techno"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Monasterio готовит масштабный слет легионеров технорейва в Москве 12 февраля. Встречаем 2027 год, а с ним и новый танцевальный сезон вместе — на\nMONAS✚ERIO SEASON 2027 OPENING\n.\nПрограмма главной сцены откроется фирменным грувом тандема\nUNBALANCE\nи\nRHYTHME\n. Здесь же\nCHAIN DAMAGE\nвпервые отыграет гибридный лайв. Сюда же с камбэками ворвутся японский бриллиант\nMONK000\nи техно-фантом\nBABNAY\nиз Турции. Немецкий проект\nSPEEDLIMITER\nпокажет ураганный дебют на Monasterio, а закроют мейн угрозы танцполов конца 2026 года —\nGEMÜT\nи\nJULIA\n.\nВторая сце…",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7470",
+      "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
     {
