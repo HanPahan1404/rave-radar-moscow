@@ -1,31 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T18:54:58+03:00",
+    "updated_at": "2026-12-24T11:24:02+03:00",
     "sources_checked": 25,
-    "total_events": 34,
+    "total_events": 32,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-584843804b05",
-      "title": "Уже завтра анонс Monasterio! Смотрим новое видео с выступления ALEX PANKOV present…",
-      "date": "2026-12-22",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave",
-        "Hard Techno"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Уже завтра анонс Monasterio!  Смотрим новое видео с выступления ALEX PANKOV presents Techno Vikings на главной сцене Monasterio Season 2026 Closing и участвуем в розыгрыше двух билетов на Monasterio Season 2027 Opening по ссылке *  Результаты в ближайший понедельник!…",
-      "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7460",
-      "ticket_url": "",
-      "is_demo": false
-    },
     {
       "id": "tg-c4333d97e002",
       "title": "Представляем лайн-ап Monasterio Season 2027 Opening и по традиции разыгрываем четы…",
@@ -126,25 +106,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-4b9deb1a17fb",
-      "title": "На первых выступлениях TESLA молнии могли воспроизводить всего два тона. Сегодня в…",
-      "date": "2026-12-25",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "На первых выступлениях TESLA молнии могли воспроизводить всего два тона. Сегодня вокруг них выросла целая вселенная, где нейросеть пытается победить хаос, а борьба за добро превращается в борьбу за власть.\nКак эксперимент с электричеством превратился в историю о природе человека?\nПоговорили с\nНикитой Забелиным\nо первых испытаниях катушек Теслы, взрослении проекта, возможностях ИИ и о том, почему больше техно и молний — не всегда лучше.\nКонцерт —\n25 декабря\n, а полное интервью — в\nнашем журнале",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1934",
-      "ticket_url": "https://platformaapp.ru/journal/zachem-elektronnoy-muzyke-nastoyaschie-molnii-rasskazyvaet-nikita-zabelin",
-      "is_demo": false
-    },
-    {
       "id": "tg-2dced864d7db",
       "title": "25 ДЕКАБРЯ | NONAME",
       "date": "2026-12-25",
@@ -157,8 +118,8 @@
         "Industrial",
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 1324,
+      "price_text": "от 1 324 ₽",
       "bpm": "",
       "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -179,7 +140,7 @@
       "price": 1130,
       "price_text": "от 1 130 ₽",
       "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/684",
       "ticket_url": "https://gotoparty.ru/place/view/684",
@@ -294,7 +255,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "6 часов назад\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
+      "description": "22 часа назад\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
@@ -431,7 +392,7 @@
       "price": 3200,
       "price_text": "от 3 200 ₽",
       "bpm": "",
-      "description": "10.12.2026 в 19:39\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
+      "description": "10.12.2026 в 19:39\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+2 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6333",
       "ticket_url": "https://gotoparty.ru/place/view/6333",
@@ -450,7 +411,7 @@
       "price": 1200,
       "price_text": "от 1 200 ₽",
       "bpm": "",
-      "description": "6 часов назад\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nДевятое мероприятие. \nЕжегодная традиционная ёлка.\nНовая локация Берёзка и идеально настроенная акустическая система...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
+      "description": "23 часа назад\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nДевятое мероприятие. \nЕжегодная традиционная ёлка.\nНовая локация Берёзка и идеально настроенная акустическая система...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/3320",
       "ticket_url": "https://gotoparty.ru/promo/view/3320",
@@ -526,7 +487,7 @@
       "price": 3600,
       "price_text": "от 3 600 ₽",
       "bpm": "",
-      "description": "19 часов назад\nRadio Record\nПромокоманда\nг Москва\nот 3600 ₽\nсобытие\nПиратская Станция Диво\n06 февраля 2027\n22:00\ndrum&bass-фестиваль Пиратская Станция возвращается в Ледовый дворец с премьерой нового шоу «ДИВО» 6 февраля с 22:00 до 06:00.\n3 танцпола, 20+ артистов и масштабная постановка, которая перенесет гостей в Темное Лукоморье — загадочный мир сказочных...\nDJ Gvozd\n,\nSmoky Dogg\n,\nLowriderz\ndrumandbass\ndnb\ndrumnbass\nneurofunk\n+\n0\n0\n0",
+      "description": "22.12.2026 в 23:43\nRadio Record\nПромокоманда\nг Москва\nот 3600 ₽\nсобытие\nПиратская Станция Диво\n06 февраля 2027\n22:00\ndrum&bass-фестиваль Пиратская Станция возвращается в Ледовый дворец с премьерой нового шоу «ДИВО» 6 февраля с 22:00 до 06:00.\n3 танцпола, 20+ артистов и масштабная постановка, которая перенесет гостей в Темное Лукоморье — загадочный мир сказочных...\nDJ Gvozd\n,\nSmoky Dogg\n,\nLowriderz\ndrumandbass\ndnb\ndrumnbass\nneurofunk\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5",
       "ticket_url": "https://gotoparty.ru/promo/view/5",
