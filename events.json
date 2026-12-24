@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T11:24:02+03:00",
+    "updated_at": "2026-12-24T18:54:44+03:00",
     "sources_checked": 25,
-    "total_events": 32,
+    "total_events": 33,
     "status": "live"
   },
   "events": [
@@ -87,6 +87,28 @@
       "is_demo": false
     },
     {
+      "id": "tg-7836ac10074e",
+      "title": "предновогодний",
+      "date": "2026-12-25",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Uptempo",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "предновогодний\nHAPPY NEW RAVE\n25.12\nВ эту ночь ёлочка будет гореть, сабы — трястись, а ноги — жить своей жизнью.\n🔊\nЗвуковой ландшафт:\nTechno • Hardtechno • Hardcore • Uptempo • Raw Hardstyle • Hi-Tech\nLINEUP:\nKG:ROO • CHROMA • HYPNOCAT\nSOVA • SNEG600 • AgoNiYA • MORTENBOLEN\n📅\n25.12 | 22:00\n📍\nRAVEN CAVE\n18+\nПриходи заряженным, приводи своих и готовься отрываться по полной.\nПРОВОДИМ ГОД ГРОМКО. УВИДИМСЯ НА РЕЙВЕ!\n🐐\nБилеты от 500рур, на сайте\nravencave.ru",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3007",
+      "ticket_url": "http://ravencave.ru/",
+      "is_demo": false
+    },
+    {
       "id": "tg-d77179a715c6",
       "title": "Всем привет",
       "date": "2026-12-25",
@@ -140,7 +162,7 @@
       "price": 1130,
       "price_text": "от 1 130 ₽",
       "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/684",
       "ticket_url": "https://gotoparty.ru/place/view/684",
@@ -243,25 +265,6 @@
       "is_demo": false
     },
     {
-      "id": "web-4216b9bb0f83",
-      "title": "Окта",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Атмосфера",
-      "metro": "Шелепиха",
-      "genres": [
-        "Rave"
-      ],
-      "price": 2500,
-      "price_text": "от 2 500 ₽",
-      "bpm": "",
-      "description": "22 часа назад\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6843",
-      "ticket_url": "https://gotoparty.ru/place/view/6843",
-      "is_demo": false
-    },
-    {
       "id": "web-089442f28b90",
       "title": "событие",
       "date": "2026-12-31",
@@ -282,25 +285,6 @@
       "is_demo": false
     },
     {
-      "id": "web-0c2ed89dcc26",
-      "title": "Community",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 5000,
-      "price_text": "от 5 000 ₽",
-      "bpm": "",
-      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/1794",
-      "ticket_url": "https://gotoparty.ru/place/view/1794",
-      "is_demo": false
-    },
-    {
       "id": "web-803b807b41cc",
       "title": "RNDM",
       "date": "2026-12-31",
@@ -317,6 +301,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "web-4216b9bb0f83",
+      "title": "Окта",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
+      "genres": [
+        "Rave"
+      ],
+      "price": 2500,
+      "price_text": "от 2 500 ₽",
+      "bpm": "",
+      "description": "23.12.2026 в 12:40\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6843",
+      "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     },
     {
@@ -392,7 +395,7 @@
       "price": 3200,
       "price_text": "от 3 200 ₽",
       "bpm": "",
-      "description": "10.12.2026 в 19:39\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+2 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
+      "description": "10.12.2026 в 19:39\nTau\nНочной клуб\nг Москва\nот 3200 ₽\nсобытие\nСелекта: Легенды\n04 января 2027\n23:00\n4 января в TAU пройдёт СЕЛЕКТА: ЛЕГЕНДЫ — событие, объединяющее артистов, сформировавших историю drum’n’bass.\nДве сцены, разные поколения и единая история drum’n’bass...\nAphrodite\n,\nFabio & Grooverider\n,\nSubwave\n+3 artist\ndrumandbass\ndrumnbass\ndnb\n2step\ntechstep\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6333",
       "ticket_url": "https://gotoparty.ru/place/view/6333",
@@ -411,7 +414,7 @@
       "price": 1200,
       "price_text": "от 1 200 ₽",
       "bpm": "",
-      "description": "23 часа назад\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nДевятое мероприятие. \nЕжегодная традиционная ёлка.\nНовая локация Берёзка и идеально настроенная акустическая система...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
+      "description": "23.12.2026 в 12:22\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nДевятое мероприятие. \nЕжегодная традиционная ёлка.\nНовая локация Берёзка и идеально настроенная акустическая система...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/3320",
       "ticket_url": "https://gotoparty.ru/promo/view/3320",
@@ -453,6 +456,26 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4956",
       "ticket_url": "https://m.16tons.ru/concert/2027-mind-vortex-05jan/",
+      "is_demo": false
+    },
+    {
+      "id": "web-a8a00e6e8b8c",
+      "title": "Березка",
+      "date": "2027-01-06",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 900,
+      "price_text": "от 900 ₽",
+      "bpm": "",
+      "description": "2 часа назад\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nmaksimovna\n,\nIldar Iksanov\n,\nSly\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6813",
+      "ticket_url": "https://gotoparty.ru/place/view/6813",
       "is_demo": false
     },
     {
