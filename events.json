@@ -1,30 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T18:54:44+03:00",
+    "updated_at": "2026-12-25T11:20:39+03:00",
     "sources_checked": 25,
     "total_events": 33,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-c4333d97e002",
-      "title": "Представляем лайн-ап Monasterio Season 2027 Opening и по традиции разыгрываем четы…",
-      "date": "2026-12-23",
-      "time": "18:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Hard Techno"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Представляем лайн-ап Monasterio Season 2027 Opening и по традиции разыгрываем четыре билета.\nПодробности по\nссылке\n, старт продаж в среду 23 декабря в 18:00, для тех кто подписан на нашу рассылку закрытая продажа начнётся в 12:00 дня.\nПодписаться можно на\nhttps://monasterio.moscow/\nДо встречи 12 февраля на Открытии Сезона 2027!",
-      "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7462",
-      "ticket_url": "https://monasterio.moscow/",
-      "is_demo": false
-    },
     {
       "id": "tg-e551a84444b0",
       "title": "Уже завтра стартует продажа билетов на Monasterio Season 2027 Opening. По заведенн…",
@@ -265,23 +246,41 @@
       "is_demo": false
     },
     {
-      "id": "web-089442f28b90",
-      "title": "событие",
+      "id": "web-0c2ed89dcc26",
+      "title": "Community",
       "date": "2026-12-31",
       "time": "22:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
       "genres": [
-        "Industrial",
         "Rave"
       ],
-      "price": 3500,
-      "price_text": "от 3 500 ₽",
+      "price": 5000,
+      "price_text": "от 5 000 ₽",
       "bpm": "",
-      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
+      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6485",
-      "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "source_url": "https://gotoparty.ru/place/view/1794",
+      "ticket_url": "https://gotoparty.ru/place/view/1794",
+      "is_demo": false
+    },
+    {
+      "id": "web-427faa634da7",
+      "title": "Leveldva Izakaya",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "21.12.2026 в 23:01\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nBetelgeize\n,\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/3085",
+      "ticket_url": "https://gotoparty.ru/place/view/3085",
       "is_demo": false
     },
     {
@@ -292,12 +291,13 @@
       "club": "RNDM",
       "metro": "Курская",
       "genres": [
+        "Industrial",
         "Rave"
       ],
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nВстречаем 2027 год в RNDM: ночь с 31 декабря на 1 января, электронная музыка до утра.\nЛайнап объявим позже...\ntechno\n0\n0\n0",
+      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nПо доброй традиции провожаем уходящий год и встречаем новый в стенах родного клуба, в компании резидентов, близких друзей и всех, с кем на протяжении года делили наш танцпол.\nВ ночь с 31 декабря на 1 января доверяем музыкальное сопровождение...\nDmitry Gasparov\n,\nEtrigan\n,\nRayme\n,\nShuliko\n+3 artist\ntechno\nelectro\nacidhouse\ndarktechno\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
@@ -472,7 +472,7 @@
       "price": 900,
       "price_text": "от 900 ₽",
       "bpm": "",
-      "description": "2 часа назад\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nmaksimovna\n,\nIldar Iksanov\n,\nSly\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
+      "description": "18 часов назад\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nmaksimovna\n,\nIldar Iksanov\n,\nSly\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6813",
       "ticket_url": "https://gotoparty.ru/place/view/6813",
