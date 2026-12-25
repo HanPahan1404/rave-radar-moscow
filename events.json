@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T11:20:39+03:00",
+    "updated_at": "2026-12-25T18:49:41+03:00",
     "sources_checked": 25,
-    "total_events": 33,
+    "total_events": 37,
     "status": "live"
   },
   "events": [
@@ -23,6 +23,47 @@
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7468",
       "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-bf35cdc3047f",
+      "title": "СМЕНА 2.0",
+      "date": "2026-12-25",
+      "time": "18:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 750,
+      "price_text": "от 750 ₽",
+      "bpm": "",
+      "description": "1/3\n🚘\nСМЕНА 2.0\n📍\nТоварищеский пер., 4с5\n🚨\nОТМОРОЗКИ ФЕСТ, пятница, 25 декабря\n⏱️\n18:00\n😎\nНадрыв, Цу Е Фа, Моя мама меня бьёт\n🕺\n💃\nот 750₽,\nhttps://qtickets.ru/event/260520-otmorozki-fest-2026\n, 18+\n🎼\n#indie\n#rock\n#electronic\n🖥\nhttps://rupor.events/event/2026-12-25-smena-otmorozki-fest\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nSixi\n📍\nБолотная наб., 7с3\n🚨\nOPEN DECKS, пятница, 25 декабря\n⏱️\n19:00\n😎\nIzzgplaq, Bagrov, Tance, Re Member, Voda, Gypsy, Tuwin, DJ Shok\n🕺\n💃\nfree, 18+\n🎼\n#techno\n#clubhouse\n🖥\nhttps://rupor.events/event/2026-12-25-sixi-open-decks\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4971",
+      "ticket_url": "https://qtickets.ru/event/260520-otmorozki-fest-2026",
+      "is_demo": false
+    },
+    {
+      "id": "tg-7e9f38bdbed3",
+      "title": "Community Moscow",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Drum & Bass",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 799,
+      "price_text": "от 799 ₽",
+      "bpm": "",
+      "description": "2/3\n🚘\nCommunity Moscow\n📍\nКосмодамианская наб., 2\n🚨\nTHE LAST CHAPTER, пятница, 25 декабря\n⏱️\n21:00\n😎\nVladis (live), Futurist, Nils, Hitech, Lizaveta\n🕺\n💃\nот 1700₽,\nhttps://moscow.qtickets.events/282215-the-last-chapter\n🎼\n#melodichouse\n#melodictechno\n#deephouse\n#darkdisco\n🖥\nhttps://t.me/communitymoscow/9949\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nKeep\n📍\nМясницкая, 42с2\n🚨\nkeep x-mas special, пятница, 25 декабря\n⏱️\n22:00\n😎\nGhostnoir\n🕺\n💃\nfree, 18+\n🎼\n#techno\n#industrial\n🖥\nhttps://rupor.events/event/2026-12-25-kip-keep-x-mas-special\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nНюанс\n📍\nСтол…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4972",
+      "ticket_url": "https://moscow.qtickets.events/282215-the-last-chapter",
       "is_demo": false
     },
     {
@@ -87,6 +128,28 @@
       "source_channel": "@udelalsya",
       "source_url": "https://t.me/raveadvisor/3007",
       "ticket_url": "http://ravencave.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-7056bac120c9",
+      "title": "RNDM",
+      "date": "2026-12-25",
+      "time": "23:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Drum & Bass",
+        "Industrial"
+      ],
+      "price": 700,
+      "price_text": "от 700 ₽",
+      "bpm": "",
+      "description": "3/3\n🚘\nRNDM\n📍\nНаставнический пер., 13-15с3\n🚨\nNONAME («промо без имени»), пятница, 25 декабря\n⏱️\n23:00\n😎\nAhirzaman, B4, Horny, Khnn, Yaroslav Lebedinskiy (Monasterio)\n🕺\n💃\nот 1200₽,\nhttps://unnamed.ticketscloud.org\n🎼\n#industrial\n#powernoise\n#techno\n#hardgroove\n#bochka\n#schranz\n#darktrance\n🖥\nhttps://t.me/rndmcIub/516\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nDEX\n📍\nШарикоподшипниковская, 13с32\n🚨\nJUDDER (презентация винилов), пятница, 25 декабря\n⏱️\n23:00\n😎\nMeriem, Atom Dubs, Nattah, Koolrodik, Vyaliyy, Oddkut, Thematic, Dawn Razor, Naprimer, All In\n🕺\n💃\nот 1500₽,\nhttp…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4973",
+      "ticket_url": "https://unnamed.ticketscloud.org/",
       "is_demo": false
     },
     {
@@ -159,8 +222,8 @@
       "genres": [
         "Drum & Bass"
       ],
-      "price": 555,
-      "price_text": "от 555 ₽",
+      "price": 656,
+      "price_text": "от 656 ₽",
       "bpm": "",
       "description": "NOVOSIBIRSK | FOREVERWAVE 26.12\n♻️\nпоследний месяц вдохновил сделать\nвапорвейв тайп тусовку\nи послушать м у з ы к у. поэтому собираю вас, чтобы проводить этот год воспоминаниями о временах, которых никогда не было, в специальном тематическом выпуске FB1/EVENT\nчто будет?\nvaporwave, synthwave, cloud rap, jungle, vaportrap, barber beats, plunderphonics, etc...\nЗАБРАТЬ ПЕРВЫЕ БИЛЕТЫ\n⚫️\n26 декабря\n// 21:00 - 03:00 //\n18+\n@\nRebels, ул. Ленина 12\nartwork by\na.nickel",
       "source_channel": "@udelalsya",
@@ -364,6 +427,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-9611ed9b1190",
+      "title": "2 ЯНВАРЯ | :data [VINYL EDITION]",
+      "date": "2027-01-02",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 800,
+      "price_text": "от 800 ₽",
+      "bpm": "",
+      "description": "2 ЯНВАРЯ | :data [VINYL EDITION]\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп.\nDJ DAN\nTRAFFIC\nCUTWORX\nRAGE\nTONY LOBSTER\nESPUMA\nRUNOUT\nНачало: 22:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/283394-data-vinyl-edition",
+      "source_channel": "@rndmciub",
+      "source_url": "https://t.me/rndmcIub/519",
+      "ticket_url": "https://moscow.qtickets.events/283394-data-vinyl-edition",
+      "is_demo": false
+    },
+    {
       "id": "web-2b37d9c9f2c4",
       "title": "Q for Quintessence",
       "date": "2027-01-03",
@@ -472,7 +554,7 @@
       "price": 900,
       "price_text": "от 900 ₽",
       "bpm": "",
-      "description": "18 часов назад\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nmaksimovna\n,\nIldar Iksanov\n,\nSly\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
+      "description": "24.12.2026 в 16:53\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nmaksimovna\n,\nIldar Iksanov\n,\nSly\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6813",
       "ticket_url": "https://gotoparty.ru/place/view/6813",
