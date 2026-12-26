@@ -1,30 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T18:49:41+03:00",
+    "updated_at": "2026-12-26T11:04:17+03:00",
     "sources_checked": 25,
-    "total_events": 37,
+    "total_events": 38,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-e551a84444b0",
-      "title": "Уже завтра стартует продажа билетов на Monasterio Season 2027 Opening. По заведенн…",
-      "date": "2026-12-24",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Hard Techno"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Уже завтра стартует продажа билетов на Monasterio Season 2027 Opening.  По заведенной традиции разыгрываем две проходки + фирменную футболку Monasterio.  Подробности по ссылке, результаты завтра в 17:00 перед открытым стартом продаж билетов.",
-      "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7468",
-      "ticket_url": "",
-      "is_demo": false
-    },
     {
       "id": "tg-bf35cdc3047f",
       "title": "СМЕНА 2.0",
@@ -184,8 +165,8 @@
         "Industrial",
         "Rave"
       ],
-      "price": 1324,
-      "price_text": "от 1 324 ₽",
+      "price": null,
+      "price_text": "Уточнять",
       "bpm": "",
       "description": "25 ДЕКАБРЯ | NONAME\nВечеринка «промо без имени»: от нойза к харду. Industrial, power noise, techno, hard groove, bochka, schranz, dark trance. Отдельное стробоскоп-шоу.\nAHIRZAMAN\nB4\nHORNY\nKHNN\nYAROSLAV LEBEDINSKIY (MONASTERIO)\nНачало: 23:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://unnamed.ticketscloud.org",
       "source_channel": "@rndmciub",
@@ -286,6 +267,25 @@
       "source_channel": "@privatepersons",
       "source_url": "https://t.me/privatepersons/2425",
       "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "tg-3e278ef188e4",
+      "title": "SURPRISE.FM",
+      "date": "2026-12-26",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Industrial"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "SURPRISE.FM\n: PRIVATE PERSONS × GRIBOEDOV –\nHESPERMEN\nНачинаем публиковать записи эфиров\nPRIVATE PERSONS\n×\nГрибоедов\nс сентябрьского ПРОЛОГА.\nОткрываем серию сетом HESPERMEN – диджея, селектора, продюсера, основателя Private Persons, клуба DEX и\nSURPRISE.FM\n, а также сооснователя\nSTVOL.TV\n. В его сетах сочетаются плотная селекция, напряжённый грув и выверенная драматургия, за которыми стоят международный музыкальный вектор и безупречный вкус.\n📹\nСмотреть запись\nУже завтра,\n26 декабря\n, PRIVATE PERSONS вновь\nсоберут друзей и единомышленников в…",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2437",
+      "ticket_url": "https://surprise.fm/episodes/574812",
       "is_demo": false
     },
     {
@@ -577,6 +577,25 @@
       "source_channel": "@udelalsya",
       "source_url": "https://t.me/raveadvisor/3006",
       "ticket_url": "https://qtickets.ru/event/281445",
+      "is_demo": false
+    },
+    {
+      "id": "tg-ea4e1a2b556c",
+      "title": "ЗВЕРСТВО: \"НА СЛИЯНИИ ТЬМЫ И БЕТОНА\"",
+      "date": "2027-01-15",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "ЗВЕРСТВО: \"НА СЛИЯНИИ ТЬМЫ И БЕТОНА\"\nНИ КТО НЕ ЗНАЕТ ЧТО ЭТО!\nПока что!\nНовая команда! Новый город! Новая жизнь!\nМы не из тех кто обещает \"легендарный рейв\". Мы просто включаем, и смотрим, кто выдержит!\nЗа эксперимент будут отвечать:\nYFM\nTØXIC TØY\nLERROS\nAXONØFF\nDIANA DARK\nSSS\nREX RAWHEAD\nSPECIAL GUEST\n🗓\n15/01/27\n🕚\n23:00\nEnter: FREE + DONATION\nМосква\nБолотная набережная 7 с3\nТы либо с нами, либо узнаешь о нас позже.\nИз чужих сторис.\n😉",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4974",
+      "ticket_url": "",
       "is_demo": false
     },
     {
