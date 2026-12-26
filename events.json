@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T11:04:17+03:00",
+    "updated_at": "2026-12-26T18:39:59+03:00",
     "sources_checked": 25,
-    "total_events": 38,
+    "total_events": 40,
     "status": "live"
   },
   "events": [
@@ -203,8 +203,8 @@
       "genres": [
         "Drum & Bass"
       ],
-      "price": 656,
-      "price_text": "от 656 ₽",
+      "price": 777,
+      "price_text": "от 777 ₽",
       "bpm": "",
       "description": "NOVOSIBIRSK | FOREVERWAVE 26.12\n♻️\nпоследний месяц вдохновил сделать\nвапорвейв тайп тусовку\nи послушать м у з ы к у. поэтому собираю вас, чтобы проводить этот год воспоминаниями о временах, которых никогда не было, в специальном тематическом выпуске FB1/EVENT\nчто будет?\nvaporwave, synthwave, cloud rap, jungle, vaportrap, barber beats, plunderphonics, etc...\nЗАБРАТЬ ПЕРВЫЕ БИЛЕТЫ\n⚫️\n26 декабря\n// 21:00 - 03:00 //\n18+\n@\nRebels, ул. Ленина 12\nartwork by\na.nickel",
       "source_channel": "@udelalsya",
@@ -306,6 +306,25 @@
       "source_channel": "@udelalsya",
       "source_url": "https://t.me/raveadvisor/3000",
       "ticket_url": "https://2gis.ru/tomsk/geo/70000001103306825/84.955921,56.461335",
+      "is_demo": false
+    },
+    {
+      "id": "tg-03738643108f",
+      "title": "ЗИМА ХОЛОДНАЯ, А МЫ ГОРЯЧИЕ!!! (У-У-У, ХOT-ХOT, БРРР, А-А-А!)",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "club": "ДК Кристалл",
+      "metro": "Площадь Ильича",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "🥶\nЗИМА ХОЛОДНАЯ, А МЫ ГОРЯЧИЕ!!! (У-У-У, ХOT-ХOT, БРРР, А-А-А!)\n🌴\n🎄\n31.12\nСКАЗОЧНОЕ БАЛИ 2027 — БАЛИ-БАЛИ, НОВОГОДНИЙ МЕГА-ФЕСТИВАЛИ!!!\n31 ДЕКАБРЯ ДК «АЛЬФА КРИСТАЛЛ» ПРЕВРАТИТСЯ В САМУЮ СКАЗОЧНУЮ СКАЗКУ ВСЕХ СКАЗОК!!! ЗАБЫВАЕМ ПРО СНЕГ, СОСУЛЬКИ И ХОЛОДНЫЕ НОСЫ — НАС ЖДЁТ ПРАЗДНИК, КОТОРЫЙ БУДЕТ ПРОСТО ВАУ!!! (О-МАЙ-ГАД, ЭТО ЧТО, БАЛИ?!)\n✨\nДРЕСС-КОД — БАЛ ИГРУШЕК\n!\nДЖОН ГАЛЬЯНО + СОВЕТСКИЕ ЁЛОЧНЫЕ ИГРУШКИ = ФЭШН, ШИК, БЛЕСК И НОВОГОДНИЙ КОСМОС!!!\n🎭\nДО ПОЛУНОЧИ\n— ТЕАТР, КАБАРЕ, ИКРА, ШАМПАНСКОЕ И РОСКОШНЫЙ ПРАЗДНИЧНЫЙ УЖИН!!! КУШАЕМ, ПЬЁМ (Б…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4975",
+      "ticket_url": "https://discoklub.com/e311226",
       "is_demo": false
     },
     {
@@ -733,6 +752,25 @@
       "description": "Он снова с нами!\nEnei\nвозвращается на\nNeuropunk 27 февраля в Москве\n🔥\nУспей купить билеты на\ndrum.ru",
       "source_channel": "@dnb_nation",
       "source_url": "https://t.me/dnbnation/22520",
+      "ticket_url": "http://drum.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-67e32a70ad76",
+      "title": "Gydra снова выдает порцию жирных дабл-дропов. Ждём их 27 февраля в Москве!",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Gydra снова выдает порцию жирных дабл-дропов. Ждём их 27 февраля в Москве!\nБилеты:\ndrum.ru\n🐙",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22527",
       "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
