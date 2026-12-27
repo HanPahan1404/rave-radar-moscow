@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-27T11:04:06+03:00",
+    "updated_at": "2026-12-27T18:40:11+03:00",
     "sources_checked": 25,
     "total_events": 35,
     "status": "live"
@@ -41,7 +41,7 @@
       "price": 1130,
       "price_text": "от 1 130 ₽",
       "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+4 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/684",
       "ticket_url": "https://gotoparty.ru/place/view/684",
@@ -79,7 +79,7 @@
       "price": 700,
       "price_text": "от 700 ₽",
       "bpm": "",
-      "description": "21.12.2026 в 22:56\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
+      "description": "21.12.2026 в 22:56\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nLAUNCH\n,\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5049",
       "ticket_url": "https://gotoparty.ru/promo/view/5049",
@@ -255,7 +255,7 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "21.12.2026 в 23:01\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nBetelgeize\n,\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
+      "description": "21.12.2026 в 23:01\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/3085",
       "ticket_url": "https://gotoparty.ru/place/view/3085",
@@ -298,25 +298,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
-      "is_demo": false
-    },
-    {
-      "id": "tg-eeeceb35b796",
-      "title": "HappyNewDEX 2027 — ФИНАЛЬНАЯ ВОЛНА АРТИСТОВ",
-      "date": "2026-12-31",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Hardcore"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "HappyNewDEX 2027 — ФИНАЛЬНАЯ ВОЛНА АРТИСТОВ\n31 декабря — 2 января\n➕\nВ продаже появились групповые билеты, а в\nприложении\nтеперь можно приобрести билеты за мили!\nДо Нового года остаётся неделя — представляем заключительную волну артистов, которые присоединятся к нам в праздничные ночи.\nВ финальной волне — один из ключевых представителей отечественной клубной сцены Hipushit, мультижанровый диджей и селектор Masha Volum, APO, представители хардкор-сцены Elcore & NИMB, продюсерский тандем it alone x Lubim, а также Lera Foer и Indi Gandhi.\nФиналь…",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1945",
-      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
       "is_demo": false
     },
     {
@@ -671,6 +652,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-c5e03079e8d1",
+      "title": "Ровно два месяца до Neuropunk Festival в Москве!",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Ровно два месяца до Neuropunk Festival в Москве!\n27 февраля встречаемся в VK Stadium. Советуем не тянуть с билетами - ближе к дате они точно станут дороже.\nБилеты:\ndrum.ru\n🐙",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22528",
+      "ticket_url": "http://drum.ru/",
+      "is_demo": false
+    },
+    {
       "id": "web-b3b05470ceaf",
       "title": "RNDM",
       "date": "2027-03-15",
@@ -686,7 +686,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "06.03.2024 в 12:33\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\n△EKA▽ANCE\n15 марта 2024\n22:00\nКоманда Декаденс открывает весенний сезон в Рандоме: новый балетный техно-перформанс, музыкальная оттепель и разгон пульса в такт ускоренной бочки в свежей хард-техно программе...\nGemüt\ntechno\nhardcoretechno\nhardtechno\nspeedcore\n0\n0\n0",
+      "description": "06.03.2024 в 12:33\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\n△EKA▽ANCE\n15 марта 2024\n22:00\nКоманда Декаденс открывает весенний сезон в Рандоме: новый балетный техно-перформанс, музыкальная оттепель и разгон пульса в такт ускоренной бочки в свежей хард-техно программе...\nNastya Zimens\n,\nGemüt\ntechno\nhardcoretechno\nhardtechno\nspeedcore\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
