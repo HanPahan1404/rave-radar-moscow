@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-28T11:34:51+03:00",
+    "updated_at": "2026-12-28T18:55:07+03:00",
     "sources_checked": 25,
-    "total_events": 27,
+    "total_events": 31,
     "status": "live"
   },
   "events": [
@@ -49,6 +49,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-ae5451c04a0c",
+      "title": "ДАРИМ БИЛЕТЫ НА HAPPY NEW DEX 2027",
+      "date": "2026-12-30",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "ДАРИМ БИЛЕТЫ НА HAPPY NEW DEX 2027\n> подписаться на\nТУСАНАТУСЕ\n> подписаться на\nDEX\nитоги 30 декабря\nразыгрываем\n5 вип-билетов на приватный этаж\nв DEX Новый год будут отмечать две ночи подряд — более 40 артистов и широкий спектр электронной музыки от хауса до техно и экспериментальных направлений\nинтересно, как пройдет год, если провести его под техно?\n🤔",
+      "source_channel": "@club_dex",
+      "source_url": "https://t.me/club_dex/1975",
+      "ticket_url": "",
+      "is_demo": false
+    },
+    {
       "id": "tg-03738643108f",
       "title": "ЗИМА ХОЛОДНАЯ, А МЫ ГОРЯЧИЕ!!! (У-У-У, ХOT-ХOT, БРРР, А-А-А!)",
       "date": "2026-12-31",
@@ -65,45 +84,6 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4975",
       "ticket_url": "https://discoklub.com/e311226",
-      "is_demo": false
-    },
-    {
-      "id": "web-089442f28b90",
-      "title": "событие",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Industrial",
-        "Rave"
-      ],
-      "price": 3500,
-      "price_text": "от 3 500 ₽",
-      "bpm": "",
-      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6485",
-      "ticket_url": "https://gotoparty.ru/place/view/6485",
-      "is_demo": false
-    },
-    {
-      "id": "web-0c2ed89dcc26",
-      "title": "Community",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": 5000,
-      "price_text": "от 5 000 ₽",
-      "bpm": "",
-      "description": "14.12.2026 в 21:53\nCommunity\nБар\nг Москва\nот 5000 ₽\nсобытие\nNew Year Ceremony 2027\n31 декабря 2026\n22:00\nOSCAR GOES TO COMMUNITY.\nПозволь себе стать звездой главной ночи года, когда мечты становятся ближе, желания обретают силу, а самые смелые планы превращаются в новые возможности.\nПройди по красной ковровой дорожке, окажись в лучах софитов, среди...\nAiwaska\n,\nIzhevski\n,\nPola DJ\n,\nAgata\n+2 artist\nhouse\ndeephouse\norganichouse\nmelodichouse\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/1794",
-      "ticket_url": "https://gotoparty.ru/place/view/1794",
       "is_demo": false
     },
     {
@@ -177,8 +157,8 @@
       "genres": [
         "Drum & Bass"
       ],
-      "price": 800,
-      "price_text": "от 800 ₽",
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
       "bpm": "",
       "description": "2 ЯНВАРЯ | :data [VINYL EDITION]\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп.\nDJ DAN\nTRAFFIC\nCUTWORX\nRAGE\nTONY LOBSTER\nESPUMA\nRUNOUT\nНачало: 22:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/283394-data-vinyl-edition",
       "source_channel": "@rndmciub",
@@ -206,6 +186,26 @@
       "is_demo": false
     },
     {
+      "id": "tg-742256aeedd4",
+      "title": "3 января встречаемся на масштабном фестивале",
+      "date": "2027-01-03",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "3 января встречаемся на масштабном фестивале\nGO DNB\nот\nTimeofnight DNB\nв\nклубе\nSound\n🔘\nНачинаем год правильно с мощным аудио-визуальным шоу и любимой музыкой от истоков британского андеграунда до современного звучания мировой сцены сразу на двух танцполах:\nХедлайнеры фестиваля:\nAPHRODITE\n(UK) - легенда мирового dnb-звучания\nENEI\n(UK)\nOzma\n/\nLowriderz\n/\nMC Smoky D\n/\nHoly Polly\n/\nPasha Nuts\n/\nTrash Talk\n2nd floor\nThematic\n/\nVein\n/\nMistwist\n/\nWellVally\n/\nSparks\n/\nNRJA\n/\nDj Quant\nБилеты:\ngodnb.ru\nСпециальная цена по промокоду\nTECHNOKALENDAR\n📍\nSO…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4979",
+      "ticket_url": "https://t.me/timeofnight",
+      "is_demo": false
+    },
+    {
       "id": "web-460c3091510e",
       "title": "событие",
       "date": "2027-01-04",
@@ -225,6 +225,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-016db57c169b",
+      "title": "Lida",
+      "date": "2027-01-05",
+      "time": "18:00",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "😎\nLida\n😎\nLida — яркий хедлайнер современной сцены, сочетающий эстетику панка, рейва и мощную поп-энергетику. «Евробит», «ЧСВ», «Фото со звездой» и другие популярные треки совсем скоро прозвучат вживую на выступлении в Москве.\n🗓\n5 января 2027, вторник, 18:00\n📍\nAtmosphere, Шмитовский пр-д, 32а, стр. 1\n👉\nПодписаться на\nКонцерты Москвы",
+      "source_channel": "@mskevents_ru",
+      "source_url": "https://t.me/mskevents_ru/9081",
+      "ticket_url": "https://fas.st/n-upr3?erid=25H8d7vbP8SRTvHZrUcdLB",
+      "is_demo": false
+    },
+    {
       "id": "web-f8299452f799",
       "title": "RROOM",
       "date": "2027-01-05",
@@ -237,7 +256,7 @@
       "price": 1200,
       "price_text": "от 1 200 ₽",
       "bpm": "",
-      "description": "23.12.2026 в 12:22\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nДевятое мероприятие. \nЕжегодная традиционная ёлка.\nНовая локация Берёзка и идеально настроенная акустическая система...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
+      "description": "23.12.2026 в 12:22\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nКаждое 5 января мы делаем Новогоднюю тусу. Продолжаем традицию уже в девятый раз!\nПриглашаем вас отметить важную для нас веху. Состав артистов подобрался праздничный \nВ хайлайтах 11-часовой вечеринки — представительница независимого лейбла Hot...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/3320",
       "ticket_url": "https://gotoparty.ru/promo/view/3320",
@@ -260,6 +279,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/5436",
       "ticket_url": "https://gotoparty.ru/place/view/5436",
+      "is_demo": false
+    },
+    {
+      "id": "web-1e14311a7c7d",
+      "title": "SAY Agency",
+      "date": "2027-01-05",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Rave"
+      ],
+      "price": 6500,
+      "price_text": "от 6 500 ₽",
+      "bpm": "",
+      "description": "3 часа назад\nSAY Agency\nПромокоманда\nг Москва\nот 6500 ₽\nсобытие\nPaul van Dyk\n05 января 2027\n23:00\nВозвращение легенды. Paul van Dyk — с большим концертом в Москве. Уже 5 января Пол сыграет большой лайв-сет в VK Stadium. На саппорте - Alexander Popov и FEEL.\nИногда достаточно одного трека, чтобы заново влюбиться в транс. А у нас с вами впереди...\nPaul van Dyk\n,\nFeel\n,\nAlexander Popov\nprogressivetrance\ntrance\nuplifting\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6865",
+      "ticket_url": "https://gotoparty.ru/promo/view/6865",
       "is_demo": false
     },
     {
@@ -321,6 +359,25 @@
       "is_demo": false
     },
     {
+      "id": "web-7338fbd42644",
+      "title": "Orange (Ex Goa TV)",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1800,
+      "price_text": "от 1 800 ₽",
+      "bpm": "",
+      "description": "4 часа назад\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 1800 ₽\nсобытие\nГде Мой Евро Транс?\n09 января 2027\n19:00\nПомнишь время, когда Tiësto ещё играл транс?\nКогда музыка была настоящим путешествием, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, OceanLab и другие артисты золотой эры.\n8 января мы собираемся...\nAnastasia Dinastia\ntrance\nprogressivetrance\nvocaltrance\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2764",
+      "ticket_url": "https://gotoparty.ru/promo/view/2764",
+      "is_demo": false
+    },
+    {
       "id": "tg-ea4e1a2b556c",
       "title": "ЗВЕРСТВО: \"НА СЛИЯНИИ ТЬМЫ И БЕТОНА\"",
       "date": "2027-01-15",
@@ -337,6 +394,25 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4974",
       "ticket_url": "",
+      "is_demo": false
+    },
+    {
+      "id": "web-b11621e6de58",
+      "title": "Digital Emotions",
+      "date": "2027-01-16",
+      "time": "18:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": 2500,
+      "price_text": "от 2 500 ₽",
+      "bpm": "",
+      "description": "3 часа назад\nDigital Emotions\nПромокоманда\nг Москва\nот 2500 ₽\nсобытие\nСумерки: Fonarev - 60 лет\n16 января 2027\n18:00\nFONAREV и \"Digital Emotions\" представляют мультимедийный проект : \"Сумерки\". \"Open To Close\"\nЛегенде 60! Вас ждет 5 - часовое музыкальное путешествие, на стыке дня и ночи, наполненное атмосферным звучанием от легендарного создателя Digital...\nFonarev\nprogressive\nprogressivehouse\nprogressivetrance\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/374",
+      "ticket_url": "https://gotoparty.ru/promo/view/374",
       "is_demo": false
     },
     {
@@ -381,23 +457,21 @@
       "is_demo": false
     },
     {
-      "id": "tg-9b71a4d6977a",
-      "title": "Monasterio готовит масштабный слет легионеров технорейва в Москве 12 февраля. Встр…",
+      "id": "tg-7e9ff134c75a",
+      "title": "Смотрим новое видео с выступления OPTIMUSS на второй сцене Monasterio Season 2026 …",
       "date": "2027-02-12",
       "time": "23:00",
       "club": "Москва (площадка уточняется)",
       "metro": "Москва",
       "genres": [
-        "Schranz",
-        "Rave",
         "Hard Techno"
       ],
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "Monasterio готовит масштабный слет легионеров технорейва в Москве 12 февраля. Встречаем 2027 год, а с ним и новый танцевальный сезон вместе — на\nMONAS✚ERIO SEASON 2027 OPENING\n.\nПрограмма главной сцены откроется фирменным грувом тандема\nUNBALANCE\nи\nRHYTHME\n. Здесь же\nCHAIN DAMAGE\nвпервые отыграет гибридный лайв. Сюда же с камбэками ворвутся японский бриллиант\nMONK000\nи техно-фантом\nBABNAY\nиз Турции. Немецкий проект\nSPEEDLIMITER\nпокажет ураганный дебют на Monasterio, а закроют мейн угрозы танцполов конца 2026 года —\nGEMÜT\nи\nJULIA\n.\nВторая сце…",
+      "description": "Смотрим новое видео с выступления OPTIMUSS на второй сцене Monasterio Season 2026 Closing и участвуем в розыгрыше двух билетов на Monasterio Season 2027 Opening по\nссылке\n*\nРезультаты в ближайший понедельник!\n12 февраля состоится Monasterio Season 2027 Opening. Осталось менее 40% билетов шестого релиза, скоро подорожание.\n🎟\n➞\nhttps://monasterio.moscow/\n* Компания Meta Platforms Inc., которой принадлежит Instagram, признана экстремистской организацией, ее деятельность запрещена на территории РФ",
       "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7470",
+      "source_url": "https://t.me/monasteriomoscow/7472",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
