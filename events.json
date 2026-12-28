@@ -1,167 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-27T18:40:11+03:00",
+    "updated_at": "2026-12-28T11:34:51+03:00",
     "sources_checked": 25,
-    "total_events": 35,
+    "total_events": 27,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-df952f246e08",
-      "title": "Клуб «Правда»",
-      "date": "2026-12-26",
-      "time": "18:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Hardcore",
-        "Drum & Bass",
-        "Industrial",
-        "Rave"
-      ],
-      "price": 500,
-      "price_text": "от 500 ₽",
-      "bpm": "",
-      "description": "3/1\n🚘\nКлуб «Правда»\n📍\nВаршавское шоссе, 26с12\n🚨\nJUNGLE PLANET FESTIVAL 9, суббота, 26 декабря\n⏱️\n23:20-06:30\n😎\nКоля Маню, Intelligent Manners, Profit, Stepski, Rollz Royz, Green Vibes, Dima Pulsar, Cutworx, Cnof, Softskilla, Bass Buddy, Andrey Hot, MC Wuju, Lira, Korshoon, Dima Svist, Noiz, Det, P-Mate, Deadok\n🕺\n💃\nот 1130₽, билеты\n❓\n🎼\n#jungle\n#raggajungle\n#dubwise\n#jumpup\n#futurebass\n#raggacore\n#drumandbass\n🖥\nhttps://rupor.events/event/2026-12-26-klub-pravda-jungle-planet-festival\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nНевротик\n📍\nЯузская, 5\n🚨\nSisters with tr…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4976",
-      "ticket_url": "https://rupor.events/event/2026-12-26-klub-pravda-jungle-planet-festival",
-      "is_demo": false
-    },
-    {
-      "id": "web-dd59fa0af614",
-      "title": "Pravda",
-      "date": "2026-12-26",
-      "time": "20:45",
-      "club": "PRAVDA",
-      "metro": "Нагатинская",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 1130,
-      "price_text": "от 1 130 ₽",
-      "bpm": "",
-      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+4 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/684",
-      "ticket_url": "https://gotoparty.ru/place/view/684",
-      "is_demo": false
-    },
-    {
-      "id": "tg-fa7e9edec522",
-      "title": "NOVOSIBIRSK | FOREVERWAVE 26.12",
-      "date": "2026-12-26",
-      "time": "21:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 777,
-      "price_text": "от 777 ₽",
-      "bpm": "",
-      "description": "NOVOSIBIRSK | FOREVERWAVE 26.12\n♻️\nпоследний месяц вдохновил сделать\nвапорвейв тайп тусовку\nи послушать м у з ы к у. поэтому собираю вас, чтобы проводить этот год воспоминаниями о временах, которых никогда не было, в специальном тематическом выпуске FB1/EVENT\nчто будет?\nvaporwave, synthwave, cloud rap, jungle, vaportrap, barber beats, plunderphonics, etc...\nЗАБРАТЬ ПЕРВЫЕ БИЛЕТЫ\n⚫️\n26 декабря\n// 21:00 - 03:00 //\n18+\n@\nRebels, ул. Ленина 12\nartwork by\na.nickel",
-      "source_channel": "@udelalsya",
-      "source_url": "https://t.me/raveadvisor/3001",
-      "ticket_url": "https://novosibirsk.qtickets.events/283513-foreverwave",
-      "is_demo": false
-    },
-    {
-      "id": "web-4575daafc621",
-      "title": "Clockwork Heads",
-      "date": "2026-12-26",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 700,
-      "price_text": "от 700 ₽",
-      "bpm": "",
-      "description": "21.12.2026 в 22:56\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nLAUNCH\n,\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/5049",
-      "ticket_url": "https://gotoparty.ru/promo/view/5049",
-      "is_demo": false
-    },
-    {
-      "id": "tg-02ec089f8686",
-      "title": "OMUT by Cyclone",
-      "date": "2026-12-26",
-      "time": "22:00",
-      "club": "Powerhouse",
-      "metro": "Таганская",
-      "genres": [
-        "Hardcore",
-        "Rave"
-      ],
-      "price": 600,
-      "price_text": "от 600 ₽",
-      "bpm": "",
-      "description": "2/3\n🚘\nOMUT by Cyclone\n📍\nБольшая Никитская, 58\n🚨\nTHE LAST SATURDAY OF 2026, суббота, 26 декабря\n⏱️\n22:00\n😎\nKensho, Антон Морткович b2b Pozdnyakov, Denny Todd\n🕺\n💃\nfree, ФК/ДК\n🎼\n#melodic\n#afro\n#indiedance\n#house\n🖥\nhttps://t.me/omutbycyclone/943\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nKetch Up\n📍\nКузнецкий мост, 6/3с3\n🚨\n«DIGITAL EMOTIONS», суббота, 26 декабря\n⏱️\n22:00\n😎\nEmil Berber, Sister Sweet, Fonarev, Orchid Kid, Im.ser\n🕺\n💃\nfree\n🎼\n#progressive\n🖥\nhttps://t.me/Digitalemotionschat\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\nМесто Зангези\n📍\nГончарная, 7/4с1\n🚨\nITALLIKA × MAGNITOLA (посл…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4977",
-      "ticket_url": "https://itallika-magnitola.ticketscloud.org/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-341436ea3a4c",
-      "title": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM",
-      "date": "2026-12-26",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": 700,
-      "price_text": "от 700 ₽",
-      "bpm": "",
-      "description": "26 ДЕКАБРЯ | CLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс.\nDOC\nANATOMIIC (B-DAY)\nWINICK\nLAUNCH\nБИПКА (Санкт-Петербург)\nSCHELKUNOV\nКАТУШКА\nMOZDJ · GREY\nНачало: 22:00\nRNDM, Наставнический пер., 13–15с3\nБилеты:\nhttps://moscow.qtickets.events/275077-cwh-x",
-      "source_channel": "@rndmciub",
-      "source_url": "https://t.me/rndmcIub/517",
-      "ticket_url": "https://moscow.qtickets.events/275077-cwh-x",
-      "is_demo": false
-    },
-    {
-      "id": "tg-a6890a379136",
-      "title": "STAY TRUE, STAY PRIVATE",
-      "date": "2026-12-26",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Industrial"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "STAY TRUE, STAY PRIVATE\nМоменты с празднования нашего десятилетия в стенах\nDEX\n. Спасибо всем, кто разделил с нами эту ночь!\nДо встречи 26 декабря в «\nГрибоедове\n», а дальше — уже в новом году!\nФото:\nTomrus",
-      "source_channel": "@privatepersons",
-      "source_url": "https://t.me/privatepersons/2425",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "tg-3e278ef188e4",
-      "title": "SURPRISE.FM",
-      "date": "2026-12-26",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Industrial"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "SURPRISE.FM\n: PRIVATE PERSONS × GRIBOEDOV –\nHESPERMEN\nНачинаем публиковать записи эфиров\nPRIVATE PERSONS\n×\nГрибоедов\nс сентябрьского ПРОЛОГА.\nОткрываем серию сетом HESPERMEN – диджея, селектора, продюсера, основателя Private Persons, клуба DEX и\nSURPRISE.FM\n, а также сооснователя\nSTVOL.TV\n. В его сетах сочетаются плотная селекция, напряжённый грув и выверенная драматургия, за которыми стоят международный музыкальный вектор и безупречный вкус.\n📹\nСмотреть запись\nУже завтра,\n26 декабря\n, PRIVATE PERSONS вновь\nсоберут друзей и единомышленников в…",
-      "source_channel": "@privatepersons",
-      "source_url": "https://t.me/privatepersons/2437",
-      "ticket_url": "https://surprise.fm/episodes/574812",
-      "is_demo": false
-    },
     {
       "id": "tg-e15eea7a2200",
       "title": "Микс Afterparty",
@@ -224,6 +68,26 @@
       "is_demo": false
     },
     {
+      "id": "web-089442f28b90",
+      "title": "событие",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 3500,
+      "price_text": "от 3 500 ₽",
+      "bpm": "",
+      "description": "01.12.2026 в 12:43\nDex\nАрт пространство\nг Москва\nот 3500 ₽\nсобытие\nHappyNewDEX 2027\n31 декабря 2026\n22:00\nТрадиционная новогодняя встреча в клубе — повод проводить 2026-й и встретить новый год в компании друзей. В составе артистов — резиденты DEX и представители дружественных музыкальных объединений.\n18 артистов уже на афише, но новогодний лайнап на...\nHespermen\n,\nIldar Iksanov\n,\nТимур Птахин\n+10 artist\nelectro\nebm\nelectroclash\nelectropunk\n+\n0…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6485",
+      "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "is_demo": false
+    },
+    {
       "id": "web-0c2ed89dcc26",
       "title": "Community",
       "date": "2026-12-31",
@@ -240,25 +104,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/1794",
       "ticket_url": "https://gotoparty.ru/place/view/1794",
-      "is_demo": false
-    },
-    {
-      "id": "web-427faa634da7",
-      "title": "Leveldva Izakaya",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "21.12.2026 в 23:01\nLeveldva Izakaya\nБар\nг Москва\nFREE\nсобытие\nНовогодний Сеанс\n31 декабря 2026\n22:00\n31 декабря встречаем Новый год в Leveldva!\nНовогодняя ночь в Leveldva\nВойти в Leveldva в старом году, а выйти уже в новом. Предлагаем затеряться в междугодье, позвенеть бокалами игристого и немного поколдовать над собственным будущим...\nAgata\nhouse\ndeephouse\ntechhouse\ndomtempo\nlive\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/3085",
-      "ticket_url": "https://gotoparty.ru/place/view/3085",
       "is_demo": false
     },
     {
@@ -294,7 +139,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "23.12.2026 в 12:40\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
+      "description": "23.12.2026 в 12:40\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\n+1 artist\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
@@ -450,7 +295,7 @@
       "price": 900,
       "price_text": "от 900 ₽",
       "bpm": "",
-      "description": "24.12.2026 в 16:53\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nmaksimovna\n,\nIldar Iksanov\n,\nSly\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
+      "description": "24.12.2026 в 16:53\nБерезка\nАрт пространство\nг Москва\nот 900 ₽\nсобытие\nInvaders x Utop1a\n06 января 2027\n22:00\nАнонсируем коллаборацию двух промокоманд — INVADERS и UTOP1A. Самый громкий сочельник пройдёт в клубе «Берёзка» — концептуальном пространстве с двумя этажами...\nNemykin\n,\nSly\n,\nmaksimovna\n,\nIldar Iksanov\nukbass\nbreaks\nelectro\nebm\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6813",
       "ticket_url": "https://gotoparty.ru/place/view/6813",
