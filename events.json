@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T11:17:58+03:00",
+    "updated_at": "2026-12-29T18:55:18+03:00",
     "sources_checked": 25,
-    "total_events": 32,
+    "total_events": 35,
     "status": "live"
   },
   "events": [
@@ -75,10 +75,10 @@
         "Industrial",
         "Rave"
       ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
+      "price": 1700,
+      "price_text": "от 1 700 ₽",
       "bpm": "",
-      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nПо доброй традиции провожаем уходящий год и встречаем новый в стенах родного клуба, в компании резидентов, близких друзей и всех, с кем на протяжении года делили наш танцпол.\nВ ночь с 31 декабря на 1 января доверяем музыкальное сопровождение...\nDmitry Gasparov\n,\nEtrigan\n,\nRayme\n,\nShuliko\n+3 artist\ntechno\nelectro\nacidhouse\ndarktechno\n0\n0\n0",
+      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1700 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nПо доброй традиции провожаем уходящий год и встречаем новый в стенах родного клуба, в компании резидентов, близких друзей и всех, с кем на протяжении года делили наш танцпол.\nВ ночь с 31 декабря на 1 января доверяем музыкальное сопровождение...\nDmitry Gasparov\n,\nEtrigan\n,\nRayme\n,\nShuliko\n+3 artist\ntechno\nelectro\nacidhouse\ndarktechno\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
@@ -101,6 +101,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/6843",
       "ticket_url": "https://gotoparty.ru/place/view/6843",
+      "is_demo": false
+    },
+    {
+      "id": "tg-f0f39cb64a95",
+      "title": "31.12 NEW YEAR CEREMONY 2027. OSCAR GOES TO COMMUNITY.",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "🎄\n31.12 NEW YEAR CEREMONY 2027. OSCAR GOES TO COMMUNITY.\nСтань звездой главной ночи года!\nКрасная дорожка, папарацци, трёхметровая скульптура «Оскар» от художника Миши Most, голливудское трибьют-шоу, вручение наград, бой курантов и речь президента.\n16 артистов и 3 музыкальные точки на двух этажах - новогодняя церемония «Оскар 2027»\nот культурного центра Community и приложения для знакомств\nTwinby\n.\n🎧\nNEW YEAR LINE UP:\nAiwaska • Izhevski • Pola • Ava Li • Agata & Vlad Che • Masha Tsigal (pop hits) • Para Noir (live) • Deep • Sorkin • WilyamDe…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4980",
+      "ticket_url": "https://community-culture.timepad.ru/event/4317144/?utm_refcode=ff88abc7d743a99e5d44044fbc7bb1cf6d30e1dd",
       "is_demo": false
     },
     {
@@ -138,7 +157,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "15 часов назад\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data [vinyl edition]\n02 января 2027\n22:00\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп...\nDJ Dan\n,\nCutworx\n,\nTraffic\njungle\ndrumandbass\ndnb\ndrumnbass\nsoulful\n+\n0\n0\n0",
+      "description": "23 часа назад\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data [vinyl edition]\n02 января 2027\n22:00\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп...\nDJ Dan\n,\nCutworx\n,\nTraffic\njungle\ndrumandbass\ndnb\ndrumnbass\nsoulful\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2807",
       "ticket_url": "https://gotoparty.ru/promo/view/2807",
@@ -310,7 +329,7 @@
       "price": 6500,
       "price_text": "от 6 500 ₽",
       "bpm": "",
-      "description": "19 часов назад\nSAY Agency\nПромокоманда\nг Москва\nот 6500 ₽\nсобытие\nPaul van Dyk\n05 января 2027\n23:00\nВозвращение легенды. Paul van Dyk — с большим концертом в Москве. Уже 5 января Пол сыграет большой лайв-сет в VK Stadium. На саппорте - Alexander Popov и FEEL.\nИногда достаточно одного трека, чтобы заново влюбиться в транс. А у нас с вами впереди...\nPaul van Dyk\n,\nFeel\n,\nAlexander Popov\nprogressivetrance\ntrance\nuplifting\n0\n0\n0",
+      "description": "28.12.2026 в 15:35\nSAY Agency\nПромокоманда\nг Москва\nот 6500 ₽\nсобытие\nPaul van Dyk\n05 января 2027\n23:00\nВозвращение легенды. Paul van Dyk — с большим концертом в Москве. Уже 5 января Пол сыграет большой лайв-сет в VK Stadium. На саппорте - Alexander Popov и FEEL.\nИногда достаточно одного трека, чтобы заново влюбиться в транс. А у нас с вами впереди...\nPaul van Dyk\n,\nFeel\n,\nAlexander Popov\nprogressivetrance\ntrance\nuplifting\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6865",
       "ticket_url": "https://gotoparty.ru/promo/view/6865",
@@ -387,7 +406,7 @@
       "price": 1800,
       "price_text": "от 1 800 ₽",
       "bpm": "",
-      "description": "20 часов назад\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 1800 ₽\nсобытие\nГде Мой Евро Транс?\n09 января 2027\n19:00\nПомнишь время, когда Tiësto ещё играл транс?\nКогда музыка была настоящим путешествием, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, OceanLab и другие артисты золотой эры.\n8 января мы собираемся...\nAnastasia Dinastia\ntrance\nprogressivetrance\nvocaltrance\n0\n0\n0",
+      "description": "28.12.2026 в 14:54\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 1800 ₽\nсобытие\nГде Мой Евро Транс?\n09 января 2027\n19:00\nПомнишь время, когда Tiësto ещё играл транс?\nКогда музыка была настоящим путешествием, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, OceanLab и другие артисты золотой эры.\n8 января мы собираемся...\nAnastasia Dinastia\ntrance\nprogressivetrance\nvocaltrance\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2764",
       "ticket_url": "https://gotoparty.ru/promo/view/2764",
@@ -425,10 +444,29 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "20 часов назад\nDigital Emotions\nПромокоманда\nг Москва\nот 2500 ₽\nсобытие\nСумерки: Fonarev - 60 лет\n16 января 2027\n18:00\nFONAREV и \"Digital Emotions\" представляют мультимедийный проект : \"Сумерки\". \"Open To Close\"\nЛегенде 60! Вас ждет 5 - часовое музыкальное путешествие, на стыке дня и ночи, наполненное атмосферным звучанием от легендарного создателя Digital...\nFonarev\nprogressive\nprogressivehouse\nprogressivetrance\n0\n0\n0",
+      "description": "28.12.2026 в 15:13\nDigital Emotions\nПромокоманда\nг Москва\nот 2500 ₽\nсобытие\nСумерки: Fonarev - 60 лет\n16 января 2027\n18:00\nFONAREV и \"Digital Emotions\" представляют мультимедийный проект : \"Сумерки\". \"Open To Close\"\nЛегенде 60! Вас ждет 5 - часовое музыкальное путешествие, на стыке дня и ночи, наполненное атмосферным звучанием от легендарного создателя Digital...\nFonarev\nprogressive\nprogressivehouse\nprogressivetrance\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/374",
       "ticket_url": "https://gotoparty.ru/promo/view/374",
+      "is_demo": false
+    },
+    {
+      "id": "tg-ee394d2934aa",
+      "title": "Fast Noise Fest - 17.01.27 - Невротик",
+      "date": "2027-01-17",
+      "time": "18:00",
+      "club": "Невротик",
+      "metro": "Китай-город",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "Fast Noise Fest - 17.01.27 - Невротик\nЭкстремальный шум, фидбэк, сверхнизкие и ультравысокие частоты, быстрая сенсорная перегрузка. Фестиваль коротких выступлений по 10–15 минут для максимального воздействия на слушателей, где каждый артист представляет один законченный звуковой сэт, перформанс или иное художественное высказывание.\nФестиваль объединит несколько сообществ, промо-команд и оркестр в одном лайнапе из совершенно непохожих артистов, показывая только  небольшой срез локальной шумовой культуры Москвы на данный момент.\nКоманды и арти…",
+      "source_channel": "@neuroticlub",
+      "source_url": "https://t.me/neuroticlub/6068",
+      "ticket_url": "",
       "is_demo": false
     },
     {
@@ -511,25 +549,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-20871bdb712c",
-      "title": "Главная ночь этой зимы наступит 27 февраля в VK Stadium!",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "VK Stadium",
-      "metro": "Сокол",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Главная ночь этой зимы наступит 27 февраля в VK Stadium!\nБилеты:\ndrum.ru\n🐙",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22510",
-      "ticket_url": "http://drum.ru/",
-      "is_demo": false
-    },
-    {
       "id": "tg-7e0b75b0c8d9",
       "title": "Teddy Killerz выпустили необычный релиз",
       "date": "2027-02-27",
@@ -606,6 +625,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-9645c5a4e48c",
+      "title": "Мишки снова в деле 27 февраля в Стадиуме. Готовы?",
+      "date": "2027-02-27",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "🐻\n🐻\n🐻\nМишки снова в деле 27 февраля в Стадиуме. Готовы?\nБилеты:\ndrum.ru",
+      "source_channel": "@dnb_nation",
+      "source_url": "https://t.me/dnbnation/22530",
+      "ticket_url": "http://drum.ru/",
+      "is_demo": false
+    },
+    {
       "id": "web-b3b05470ceaf",
       "title": "RNDM",
       "date": "2027-03-15",
@@ -625,6 +663,27 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "tg-a90c8349c462",
+      "title": "За последние годы итальянский MRC цементировал звание сильнейшего промоутера Итали…",
+      "date": "2027-03-20",
+      "time": "23:15",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial",
+        "Rave",
+        "Hard Techno"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "За последние годы итальянский MRC цементировал звание сильнейшего промоутера Италии в жанре хард и индастриал техно и одного из лучших в Европе.\nМы рады представить Monasterio в Италии 20 марта.\nВот что пишут MRC об этом:\nMONASTERIO\npowered by MRC\n20 марта 2027\nСуббота\nОткрытие: 23:15\nЗакрытие: 08:00\n⚔️\nSRNDPT CLUB\n(Две крытые сцены)\n— BLACK STAGE\nA–Z\n93SOVAGE (Modular Live)\nBSLS (Hardware Live)\nChain Damage b2b SØRENGA\nINQUISITOR (Live)\nKrista Bourgeois (Modular Live)\nMain Sniffer Engineer (Live)\n— MIRROR STAGE\nA–Z\nANNYAH\nAxciid (Industrial…",
+      "source_channel": "@monasteriomoscow",
+      "source_url": "https://t.me/monasteriomoscow/7493",
+      "ticket_url": "https://xceed.me/en/foligno/event/monasterio-presented-by-mrc/257702/channel/mrc-ra",
       "is_demo": false
     }
   ]
