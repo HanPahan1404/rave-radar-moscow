@@ -1,33 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-28T18:55:07+03:00",
+    "updated_at": "2026-12-29T11:17:58+03:00",
     "sources_checked": 25,
-    "total_events": 31,
+    "total_events": 32,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-e15eea7a2200",
-      "title": "Микс Afterparty",
-      "date": "2026-12-27",
-      "time": "21:00",
-      "club": "Original",
-      "metro": "Курская",
-      "genres": [
-        "Hard Techno",
-        "Hardcore",
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "3/3\n🚘\nМикс Afterparty\n📍\n1-я Брестская, 2с3\n🚨\n«Суббота», суббота, 26 декабря\n⏱️\n23:59-12:00\n😎\nCroff, Bu.Di, Priorova, Gorin, Vartan\n🕺\n💃\nдо 3х часов free, ФК/ДК, 21+\n🎼\n#electronic\n#house\n#techno\n🖥\nhttps://t.me/mixafterparty/8494\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🎧\n🚘\n.Оригинал\n📍\nЗемляной Вал, 9А\n🚨\nPLAYLIST, суббота, 26 декабря\n⏱️\n21:00\n😎\nМирослав Лашкевич, Эльдар Калимулин, Даня Стеклов, Захар Чавкин, Ефим Белосорочка, Лена Николаева, Никита Санаев, Леша Барац, Слава Хаит, Света Ильевская, Катя Кононенко, Пётр Ануров\n🕺\n💃\nhttp://original.moscow/\n🎼\n#pop\n🖥\nhttps:…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4978",
-      "ticket_url": "https://rupor.events/event/2026-12-27-nevrotik-oskolki",
-      "is_demo": false
-    },
     {
       "id": "tg-d4466e6f8e13",
       "title": "30.12.26 ДАБ LIVE: HOLIDAYS",
@@ -148,6 +126,25 @@
       "is_demo": false
     },
     {
+      "id": "web-aa44357070dd",
+      "title": "data",
+      "date": "2027-01-02",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "15 часов назад\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data [vinyl edition]\n02 января 2027\n22:00\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп...\nDJ Dan\n,\nCutworx\n,\nTraffic\njungle\ndrumandbass\ndnb\ndrumnbass\nsoulful\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2807",
+      "ticket_url": "https://gotoparty.ru/promo/view/2807",
+      "is_demo": false
+    },
+    {
       "id": "tg-9611ed9b1190",
       "title": "2 ЯНВАРЯ | :data [VINYL EDITION]",
       "date": "2027-01-02",
@@ -206,6 +203,25 @@
       "is_demo": false
     },
     {
+      "id": "web-ab8d956373dd",
+      "title": "T.A.T.U | МОСКВА | 4 ЯНВАРЯ | VK STADIUM",
+      "date": "2027-01-04",
+      "time": "23:00",
+      "club": "VK Stadium",
+      "metro": "Сокол",
+      "genres": [
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "T.A.T.U | МОСКВА | 4 ЯНВАРЯ | VK STADIUM",
+      "source_channel": "rupor.events",
+      "source_url": "https://rupor.events/event/2027-01-04-vk-stadium-tatu-moskva-4-ianvaria",
+      "ticket_url": "https://rupor.events/event/2027-01-04-vk-stadium-tatu-moskva-4-ianvaria",
+      "is_demo": false
+    },
+    {
       "id": "web-460c3091510e",
       "title": "событие",
       "date": "2027-01-04",
@@ -256,7 +272,7 @@
       "price": 1200,
       "price_text": "от 1 200 ₽",
       "bpm": "",
-      "description": "23.12.2026 в 12:22\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nКаждое 5 января мы делаем Новогоднюю тусу. Продолжаем традицию уже в девятый раз!\nПриглашаем вас отметить важную для нас веху. Состав артистов подобрался праздничный \nВ хайлайтах 11-часовой вечеринки — представительница независимого лейбла Hot...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
+      "description": "23.12.2026 в 12:22\nRROOM\nПромокоманда\nг Москва\nот 1200 ₽\nсобытие\nRroom NY 2027\n05 января 2027\n19:00\nКаждое 5 января мы делаем Новогоднюю тусу. Продолжаем традицию уже в девятый раз. Приглашаем вас отметить важную для нас веху. Состав артистов подобрался праздничный .\nВ хайлайтах 11-часовой вечеринки — представительница независимого лейбла Hot...\nAnushka\n,\nGevorg Simonyan\n,\nPavel Gro\n,\nShyam\n+2 artist\nhouse\ntechhouse\nminimal\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/3320",
       "ticket_url": "https://gotoparty.ru/promo/view/3320",
@@ -294,7 +310,7 @@
       "price": 6500,
       "price_text": "от 6 500 ₽",
       "bpm": "",
-      "description": "3 часа назад\nSAY Agency\nПромокоманда\nг Москва\nот 6500 ₽\nсобытие\nPaul van Dyk\n05 января 2027\n23:00\nВозвращение легенды. Paul van Dyk — с большим концертом в Москве. Уже 5 января Пол сыграет большой лайв-сет в VK Stadium. На саппорте - Alexander Popov и FEEL.\nИногда достаточно одного трека, чтобы заново влюбиться в транс. А у нас с вами впереди...\nPaul van Dyk\n,\nFeel\n,\nAlexander Popov\nprogressivetrance\ntrance\nuplifting\n0\n0\n0",
+      "description": "19 часов назад\nSAY Agency\nПромокоманда\nг Москва\nот 6500 ₽\nсобытие\nPaul van Dyk\n05 января 2027\n23:00\nВозвращение легенды. Paul van Dyk — с большим концертом в Москве. Уже 5 января Пол сыграет большой лайв-сет в VK Stadium. На саппорте - Alexander Popov и FEEL.\nИногда достаточно одного трека, чтобы заново влюбиться в транс. А у нас с вами впереди...\nPaul van Dyk\n,\nFeel\n,\nAlexander Popov\nprogressivetrance\ntrance\nuplifting\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/6865",
       "ticket_url": "https://gotoparty.ru/promo/view/6865",
@@ -371,7 +387,7 @@
       "price": 1800,
       "price_text": "от 1 800 ₽",
       "bpm": "",
-      "description": "4 часа назад\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 1800 ₽\nсобытие\nГде Мой Евро Транс?\n09 января 2027\n19:00\nПомнишь время, когда Tiësto ещё играл транс?\nКогда музыка была настоящим путешествием, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, OceanLab и другие артисты золотой эры.\n8 января мы собираемся...\nAnastasia Dinastia\ntrance\nprogressivetrance\nvocaltrance\n0\n0\n0",
+      "description": "20 часов назад\nOrange (Ex Goa TV)\nПромокоманда\nг Москва\nот 1800 ₽\nсобытие\nГде Мой Евро Транс?\n09 января 2027\n19:00\nПомнишь время, когда Tiësto ещё играл транс?\nКогда музыка была настоящим путешествием, а от вокала бежали мурашки?\nКогда звучали Armin van Buuren, Above & Beyond, Paul van Dyk, ATB, OceanLab и другие артисты золотой эры.\n8 января мы собираемся...\nAnastasia Dinastia\ntrance\nprogressivetrance\nvocaltrance\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2764",
       "ticket_url": "https://gotoparty.ru/promo/view/2764",
@@ -409,7 +425,7 @@
       "price": 2500,
       "price_text": "от 2 500 ₽",
       "bpm": "",
-      "description": "3 часа назад\nDigital Emotions\nПромокоманда\nг Москва\nот 2500 ₽\nсобытие\nСумерки: Fonarev - 60 лет\n16 января 2027\n18:00\nFONAREV и \"Digital Emotions\" представляют мультимедийный проект : \"Сумерки\". \"Open To Close\"\nЛегенде 60! Вас ждет 5 - часовое музыкальное путешествие, на стыке дня и ночи, наполненное атмосферным звучанием от легендарного создателя Digital...\nFonarev\nprogressive\nprogressivehouse\nprogressivetrance\n0\n0\n0",
+      "description": "20 часов назад\nDigital Emotions\nПромокоманда\nг Москва\nот 2500 ₽\nсобытие\nСумерки: Fonarev - 60 лет\n16 января 2027\n18:00\nFONAREV и \"Digital Emotions\" представляют мультимедийный проект : \"Сумерки\". \"Open To Close\"\nЛегенде 60! Вас ждет 5 - часовое музыкальное путешествие, на стыке дня и ночи, наполненное атмосферным звучанием от легендарного создателя Digital...\nFonarev\nprogressive\nprogressivehouse\nprogressivetrance\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/374",
       "ticket_url": "https://gotoparty.ru/promo/view/374",
@@ -457,7 +473,7 @@
       "is_demo": false
     },
     {
-      "id": "tg-7e9ff134c75a",
+      "id": "tg-24917a72a9b7",
       "title": "Смотрим новое видео с выступления OPTIMUSS на второй сцене Monasterio Season 2026 …",
       "date": "2027-02-12",
       "time": "23:00",
@@ -469,9 +485,9 @@
       "price": null,
       "price_text": "Уточнять",
       "bpm": "",
-      "description": "Смотрим новое видео с выступления OPTIMUSS на второй сцене Monasterio Season 2026 Closing и участвуем в розыгрыше двух билетов на Monasterio Season 2027 Opening по\nссылке\n*\nРезультаты в ближайший понедельник!\n12 февраля состоится Monasterio Season 2027 Opening. Осталось менее 40% билетов шестого релиза, скоро подорожание.\n🎟\n➞\nhttps://monasterio.moscow/\n* Компания Meta Platforms Inc., которой принадлежит Instagram, признана экстремистской организацией, ее деятельность запрещена на территории РФ",
+      "description": "Смотрим новое видео с выступления OPTIMUSS на второй сцене Monasterio Season 2026 Closing и участвуем в розыгрыше двух билетов на Monasterio Season 2027 Opening по\nссылке\n*\nРезультаты в ближайший понедельник!\n12 февраля состоится Monasterio Season 2027 Opening. Осталось менее 22% билетов шестого релиза, скоро подорожание.\n🎟\n➞\nhttps://monasterio.moscow/\n* Компания Meta Platforms Inc., которой принадлежит Instagram, признана экстремистской организацией, ее деятельность запрещена на территории РФ",
       "source_channel": "@monasteriomoscow",
-      "source_url": "https://t.me/monasteriomoscow/7472",
+      "source_url": "https://t.me/monasteriomoscow/7474",
       "ticket_url": "https://monasterio.moscow/",
       "is_demo": false
     },
