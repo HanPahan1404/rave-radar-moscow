@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T18:55:18+03:00",
+    "updated_at": "2026-12-30T11:21:01+03:00",
     "sources_checked": 25,
-    "total_events": 35,
+    "total_events": 36,
     "status": "live"
   },
   "events": [
@@ -62,26 +62,6 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4975",
       "ticket_url": "https://discoklub.com/e311226",
-      "is_demo": false
-    },
-    {
-      "id": "web-803b807b41cc",
-      "title": "RNDM",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Industrial",
-        "Rave"
-      ],
-      "price": 1700,
-      "price_text": "от 1 700 ₽",
-      "bpm": "",
-      "description": "18.12.2026 в 00:12\nRNDM\nБар\nг Москва\nот 1700 ₽\nсобытие\nНовый год в Рандоме\n31 декабря 2026\n22:00\nПо доброй традиции провожаем уходящий год и встречаем новый в стенах родного клуба, в компании резидентов, близких друзей и всех, с кем на протяжении года делили наш танцпол.\nВ ночь с 31 декабря на 1 января доверяем музыкальное сопровождение...\nDmitry Gasparov\n,\nEtrigan\n,\nRayme\n,\nShuliko\n+3 artist\ntechno\nelectro\nacidhouse\ndarktechno\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
       "is_demo": false
     },
     {
@@ -148,7 +128,7 @@
       "id": "web-aa44357070dd",
       "title": "data",
       "date": "2027-01-02",
-      "time": "22:00",
+      "time": "19:30",
       "club": "RNDM",
       "metro": "Курская",
       "genres": [
@@ -157,7 +137,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "23 часа назад\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data [vinyl edition]\n02 января 2027\n22:00\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп...\nDJ Dan\n,\nCutworx\n,\nTraffic\njungle\ndrumandbass\ndnb\ndrumnbass\nsoulful\n+\n0\n0\n0",
+      "description": "28.12.2026 в 19:30\n:data\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\n:data [vinyl edition]\n02 января 2027\n22:00\nНовогодняя :data в RNDM, вся ночь на виниле. Джангл, атмосферный и соулфул drum and bass, нейрофанк и техстеп...\nDJ Dan\n,\nCutworx\n,\nTraffic\njungle\ndrumandbass\ndnb\ndrumnbass\nsoulful\n+\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2807",
       "ticket_url": "https://gotoparty.ru/promo/view/2807",
@@ -375,6 +355,26 @@
       "is_demo": false
     },
     {
+      "id": "tg-190c4f070d64",
+      "title": "ВПЛЯС возвращается! Рождественская ночь в ритме этноэлектроники!",
+      "date": "2027-01-06",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 600,
+      "price_text": "от 600 ₽",
+      "bpm": "",
+      "description": "🌟\nВПЛЯС возвращается! Рождественская ночь в ритме этноэлектроники!\n🌟\n6 января\nвстречаемся на особенной вечеринке, где древние народные мотивы встречаются с современными электронными битами, а гусли, балалайка и живые инструменты звучат в унисон с танцполом.\nВ программе:\n☀️\nIKARUSHKA (Пётр Нестеров)\n— народные напевы и мощная электроника.\n🌟\nRiya Volkova\n— карельские гусли, кантеле, йоухикко и северный транс.\n✨\nDJ KAPI1TAN\n— драм-энд-бейс, джангл и брейкбит с народными мотивами.\n💃\nМария Розалка\n— танцевальный интерактив, хороводы и «Волна ритм…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4981",
+      "ticket_url": "https://stantsiya-sveta.timepad.ru/event/4358398/",
+      "is_demo": false
+    },
+    {
       "id": "tg-4c9217b687f9",
       "title": "07.01.27 Jungle Bells x :data ft. Enei (UK / RU), Traffic (Мск)",
       "date": "2027-01-07",
@@ -410,6 +410,25 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/2764",
       "ticket_url": "https://gotoparty.ru/promo/view/2764",
+      "is_demo": false
+    },
+    {
+      "id": "web-91afb175700e",
+      "title": "RNDM",
+      "date": "2027-01-09",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 900,
+      "price_text": "от 900 ₽",
+      "bpm": "",
+      "description": "11 часов назад\nRNDM\nБар\nг Москва\nот 900 ₽\nсобытие\nNo More Bells\n09 января 2027\n23:00\nЛегендарный афтыч новогоднего ивент-марафона и уже традиционная построждественнская вечеринка в лучших традициях фирменного «рандомнайта»...\nDmitry Gasparov\n,\nWelleW\n,\nRoks\n,\nZaur Gapienko\ntechno\nelectro\nacidtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
       "is_demo": false
     },
     {
@@ -659,7 +678,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "06.03.2024 в 12:33\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\n△EKA▽ANCE\n15 марта 2024\n22:00\nКоманда Декаденс открывает весенний сезон в Рандоме: новый балетный техно-перформанс, музыкальная оттепель и разгон пульса в такт ускоренной бочки в свежей хард-техно программе...\nNastya Zimens\n,\nGemüt\ntechno\nhardcoretechno\nhardtechno\nspeedcore\n0\n0\n0",
+      "description": "06.03.2024 в 12:33\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\n△EKA▽ANCE\n15 марта 2024\n22:00\nКоманда Декаденс открывает весенний сезон в Рандоме: новый балетный техно-перформанс, музыкальная оттепель и разгон пульса в такт ускоренной бочки в свежей хард-техно программе...\nGemüt\ntechno\nhardcoretechno\nhardtechno\nspeedcore\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
