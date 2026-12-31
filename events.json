@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T11:20:36+03:00",
+    "updated_at": "2026-12-31T18:53:26+03:00",
     "sources_checked": 25,
-    "total_events": 38,
+    "total_events": 37,
     "status": "live"
   },
   "events": [
@@ -179,6 +179,25 @@
       "description": "31.12\nNEW YEAR RAVE\n🐐\n23:55\nЗверята, хватит спать! Пора собирать стаю!\n31 декабря в 23:55\nмы врываемся в\nновый год\nчерез сабы, стробоскопы и бешеный танцпол.\nПусть куранты бьют в такт кику, а стены пещеры дрожат от баса. Никаких чинных застолий — только\nМы, наша банда и грязный саунд до утра.\nline-up:\nXHIEDX\nFULLBLAST\nTOUCHMYSCEPTER\nFLATLINEESTATE\nINDRAX\nASMODEUS\nZЁMA\nLeXyCOM\nMARKA\nLOONYA\nTIEGUY\nCYBERIAN\nSEKTA DANCE\nPASHGUN\nзвуковой ландшафт\n:\nacidtechno\n,\nhardtechno\n,\njungle\n,\ndnb\n,\ncrossbreed\n,\nhardcore\nRAVEN CAVE\n31.12 | 23:55\nЗовите свои…",
       "source_channel": "@udelalsya",
       "source_url": "https://t.me/raveadvisor/3005",
+      "ticket_url": "http://ravencave.ru/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-a33c7f9c613b",
+      "title": "Первый в году Drum & Bass",
+      "date": "2027-01-01",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "01.01\nПервый в году Drum & Bass\n23:00\nЕсли вы, так же как и мы, не планируете спать на грядущих праздниках,  орать что ты снова в сновый год годом козы\n,\nто вот,\nнате\n.\n☠️\nline_up\nTIEGUY\nSOZERCALA\nONEIRONAUT\nMAGGIE\nРАКЕТА\n♥️\nКогда:\nПятница\n,\n01-е января | 23:55\n💚\nГде:\nRaven Cave\n, ул. Кошурникова,\n61\n💡\nБилеты\n: от\n500rur\nи подробности на сайте:\nravencave.ru\n. Успейте приобрести онлайн,\nна\nвходе цена будет выше\n.\nFC / DC / 18+",
+      "source_channel": "@udelalsya",
+      "source_url": "https://t.me/raveadvisor/3011",
       "ticket_url": "http://ravencave.ru/",
       "is_demo": false
     },
@@ -367,7 +386,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "21 час назад\nResonance Moscow\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\nNikita Zabelin All Night Long\n05 января 2027\n23:55\nТрадиционный олнайнтер Никиты Забелина в RNDM. Рассказывать про творческий путь этого артиста можно бесконечно. Поэтому лучше прийти и самому услышать...\ntechno\nelectro\nidm\nambient\n0\n0\n0",
+      "description": "30.12.2026 в 13:46\nResonance Moscow\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\nNikita Zabelin All Night Long\n05 января 2027\n23:55\nТрадиционный олнайнтер Никиты Забелина в RNDM. Рассказывать про творческий путь этого артиста можно бесконечно. Поэтому лучше прийти и самому услышать...\ntechno\nelectro\nidm\nambient\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/392",
       "ticket_url": "https://gotoparty.ru/promo/view/392",
@@ -604,44 +623,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5178",
       "ticket_url": "https://gotoparty.ru/promo/view/5178",
-      "is_demo": false
-    },
-    {
-      "id": "tg-7e0b75b0c8d9",
-      "title": "Teddy Killerz выпустили необычный релиз",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "🔥\nTeddy Killerz выпустили необычный релиз\nЛегендарное трио возвращается с интересным звуком и нетипичным для себя жанром. Да, «медведи» дропнули дабстеп!\nТехничный, современный и очень актуальный. Послушать новый сингл можно в\nVK\nи на других\nплощадках\n. А уже 27 февраля вы сможете и лично ребят послушать на\nНейропанке\n👀",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22515",
-      "ticket_url": "https://drum.ru/",
-      "is_demo": false
-    },
-    {
-      "id": "tg-c826eccdaff7",
-      "title": "Он снова с нами!",
-      "date": "2027-02-27",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "Он снова с нами!\nEnei\nвозвращается на\nNeuropunk 27 февраля в Москве\n🔥\nУспей купить билеты на\ndrum.ru",
-      "source_channel": "@dnb_nation",
-      "source_url": "https://t.me/dnbnation/22520",
-      "ticket_url": "http://drum.ru/",
       "is_demo": false
     },
     {
