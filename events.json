@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T18:55:07+03:00",
+    "updated_at": "2026-12-31T11:20:36+03:00",
     "sources_checked": 25,
     "total_events": 38,
     "status": "live"
@@ -307,8 +307,8 @@
       "genres": [
         "Rave"
       ],
-      "price": null,
-      "price_text": "Уточнять",
+      "price": 3050,
+      "price_text": "от 3 050 ₽",
       "bpm": "",
       "description": "😎\nLida\n😎\nLida — яркий хедлайнер современной сцены, сочетающий эстетику панка, рейва и мощную поп-энергетику. «Евробит», «ЧСВ», «Фото со звездой» и другие популярные треки совсем скоро прозвучат вживую на выступлении в Москве.\n🗓\n5 января 2027, вторник, 18:00\n📍\nAtmosphere, Шмитовский пр-д, 32а, стр. 1\n👉\nПодписаться на\nКонцерты Москвы",
       "source_channel": "@mskevents_ru",
@@ -367,7 +367,7 @@
       "price": 1000,
       "price_text": "от 1 000 ₽",
       "bpm": "",
-      "description": "5 часов назад\nResonance Moscow\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\nNikita Zabelin All Night Long\n05 января 2027\n23:55\nТрадиционный олнайнтер Никиты Забелина в RNDM. Рассказывать про творческий путь этого артиста можно бесконечно. Поэтому лучше прийти и самому услышать...\ntechno\nelectro\nidm\nambient\n0\n0\n0",
+      "description": "21 час назад\nResonance Moscow\nПромокоманда\nг Москва\nот 1000 ₽\nсобытие\nNikita Zabelin All Night Long\n05 января 2027\n23:55\nТрадиционный олнайнтер Никиты Забелина в RNDM. Рассказывать про творческий путь этого артиста можно бесконечно. Поэтому лучше прийти и самому услышать...\ntechno\nelectro\nidm\nambient\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/392",
       "ticket_url": "https://gotoparty.ru/promo/view/392",
@@ -464,7 +464,7 @@
       "price": 900,
       "price_text": "от 900 ₽",
       "bpm": "",
-      "description": "18 часов назад\nRNDM\nБар\nг Москва\nот 900 ₽\nсобытие\nNo More Bells\n09 января 2027\n23:00\nЛегендарный афтыч новогоднего ивент-марафона и уже традиционная построждественнская вечеринка в лучших традициях фирменного «рандомнайта»...\nDmitry Gasparov\n,\nWelleW\n,\nRoks\n,\nZaur Gapienko\ntechno\nelectro\nacidtechno\n0\n0\n0",
+      "description": "30.12.2026 в 00:18\nRNDM\nБар\nг Москва\nот 900 ₽\nсобытие\nNo More Bells\n09 января 2027\n23:00\nЛегендарный афтыч новогоднего ивент-марафона и уже традиционная построждественнская вечеринка в лучших традициях фирменного «рандомнайта»...\nDmitry Gasparov\n,\nWelleW\n,\nRoks\n,\nZaur Gapienko\ntechno\nelectro\nacidtechno\n0\n0\n0",
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/place/view/885",
       "ticket_url": "https://gotoparty.ru/place/view/885",
