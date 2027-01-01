@@ -1,69 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T18:53:26+03:00",
+    "updated_at": "2027-01-01T18:51:43+03:00",
     "sources_checked": 25,
-    "total_events": 37,
+    "total_events": 61,
     "status": "live"
   },
   "events": [
-    {
-      "id": "tg-d4466e6f8e13",
-      "title": "30.12.26 ДАБ LIVE: HOLIDAYS",
-      "date": "2026-12-30",
-      "time": "21:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": 0,
-      "price_text": "Бесплатно",
-      "bpm": "",
-      "description": "30.12.26 ДАБ LIVE: HOLIDAYS\nСаундсистемный корпоратив!\nВ предвкушении новогодних каникул устраиваем последнюю сессию в этом году\nОткрывают музыкальный вечер наши друзья — пионеры томской электронной сцены Виталя и Саша с живым инструментальным хип-хопом, рутсом и дабом\nДалее сканкаем под диджитал и степпер, не забывая чтить свои корни\n💃\n🕺\nПогружаемся в первобытный джангл, качаемся под правильные дабстепы и постепенно замедляемся в эхе и реверберациях даб-техно\nМесто\nLive Bar\nДвери\nс 21:00\nНачало\nв 22:00\nВход\nсвободный\nАдрес\nг. Томск, Пирогов…",
-      "source_channel": "@udelalsya",
-      "source_url": "https://t.me/raveadvisor/3000",
-      "ticket_url": "https://2gis.ru/tomsk/geo/70000001103306825/84.955921,56.461335",
-      "is_demo": false
-    },
-    {
-      "id": "tg-ae5451c04a0c",
-      "title": "ДАРИМ БИЛЕТЫ НА HAPPY NEW DEX 2027",
-      "date": "2026-12-30",
-      "time": "23:00",
-      "club": "DEX",
-      "metro": "Волгоградский проспект",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "ДАРИМ БИЛЕТЫ НА HAPPY NEW DEX 2027\n> подписаться на\nТУСАНАТУСЕ\n> подписаться на\nDEX\nитоги 30 декабря\nразыгрываем\n5 вип-билетов на приватный этаж\nв DEX Новый год будут отмечать две ночи подряд — более 40 артистов и широкий спектр электронной музыки от хауса до техно и экспериментальных направлений\nинтересно, как пройдет год, если провести его под техно?\n🤔",
-      "source_channel": "@club_dex",
-      "source_url": "https://t.me/club_dex/1975",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
-      "id": "tg-03738643108f",
-      "title": "ЗИМА ХОЛОДНАЯ, А МЫ ГОРЯЧИЕ!!! (У-У-У, ХOT-ХOT, БРРР, А-А-А!)",
-      "date": "2026-12-31",
-      "time": "21:00",
-      "club": "ДК Кристалл",
-      "metro": "Площадь Ильича",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "🥶\nЗИМА ХОЛОДНАЯ, А МЫ ГОРЯЧИЕ!!! (У-У-У, ХOT-ХOT, БРРР, А-А-А!)\n🌴\n🎄\n31.12\nСКАЗОЧНОЕ БАЛИ 2027 — БАЛИ-БАЛИ, НОВОГОДНИЙ МЕГА-ФЕСТИВАЛИ!!!\n31 ДЕКАБРЯ ДК «АЛЬФА КРИСТАЛЛ» ПРЕВРАТИТСЯ В САМУЮ СКАЗОЧНУЮ СКАЗКУ ВСЕХ СКАЗОК!!! ЗАБЫВАЕМ ПРО СНЕГ, СОСУЛЬКИ И ХОЛОДНЫЕ НОСЫ — НАС ЖДЁТ ПРАЗДНИК, КОТОРЫЙ БУДЕТ ПРОСТО ВАУ!!! (О-МАЙ-ГАД, ЭТО ЧТО, БАЛИ?!)\n✨\nДРЕСС-КОД — БАЛ ИГРУШЕК\n!\nДЖОН ГАЛЬЯНО + СОВЕТСКИЕ ЁЛОЧНЫЕ ИГРУШКИ = ФЭШН, ШИК, БЛЕСК И НОВОГОДНИЙ КОСМОС!!!\n🎭\nДО ПОЛУНОЧИ\n— ТЕАТР, КАБАРЕ, ИКРА, ШАМПАНСКОЕ И РОСКОШНЫЙ ПРАЗДНИЧНЫЙ УЖИН!!! КУШАЕМ, ПЬЁМ (Б…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4975",
-      "ticket_url": "https://discoklub.com/e311226",
-      "is_demo": false
-    },
     {
       "id": "tg-2160e3203522",
       "title": "Оригинал",
@@ -81,25 +23,6 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4985",
       "ticket_url": "https://afisha.yandex.ru/moscow/party/moi-2008-novogodniaia-noch",
-      "is_demo": false
-    },
-    {
-      "id": "web-4216b9bb0f83",
-      "title": "Окта",
-      "date": "2026-12-31",
-      "time": "22:00",
-      "club": "Атмосфера",
-      "metro": "Шелепиха",
-      "genres": [
-        "Rave"
-      ],
-      "price": 2500,
-      "price_text": "от 2 500 ₽",
-      "bpm": "",
-      "description": "23.12.2026 в 12:40\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\n+1 artist\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/6843",
-      "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     },
     {
@@ -158,6 +81,25 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4986",
       "ticket_url": "https://afisha.yandex.ru/moscow/party/yasmi-novogodniaia-noch-2027",
+      "is_demo": false
+    },
+    {
+      "id": "tg-f096697c3a0a",
+      "title": "Режем салатики под Стволовидение 2027, который снят в стенах DEX и конечно же, жде…",
+      "date": "2026-12-31",
+      "time": "22:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Industrial"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "Режем салатики под Стволовидение 2027, который снят в стенах DEX и конечно же, ждем вас сегодня\n— в 22:00 открываем двери в клубе!\nВосемь стран вступают в борьбу за победу, и именно ваши голоса решат исход конкурса.\nСобирайте друзей, поддерживайте своих фаворитов и встречайте Новый год вместе с нами в прямом эфире на\nstvolvision.com\nи с нами в клубе 31 декабря — 2 января!\nБилеты\n🎫",
+      "source_channel": "@privatepersons",
+      "source_url": "https://t.me/privatepersons/2445",
+      "ticket_url": "https://dexclub.net/event/311226-dex-new-year",
       "is_demo": false
     },
     {
@@ -240,6 +182,25 @@
       "is_demo": false
     },
     {
+      "id": "tg-5b89d8cb468a",
+      "title": "Базовое Техно • 2.1.27 Тень",
+      "date": "2027-01-02",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "Базовое Техно • 2.1.27 Тень\nКоманда БТ падает в грядущий год на двух танцполах нового клуба. Похмельная тусовка, продолжение марафона или возможность пуститься в омут после цивильной ночи в окружении семьи — выбирайте по ситуации.\nВ лайнапе — контрастные выходцы из разных миров техно-сцены Петербурга и Москвы. На флешках — широкий спектр техно и авангардные авторские селекты.\nAnn Germann\nDenis Shubin (Tekstil)\nShatov b2b Bondar (Kartel)\nKeyser (БТ)\nRayme (RNDM)\nMesca\nNovikov (Грибоедов)\nUltranoise (БТ)\nYansyet (probleme)\nZugzwang (БТ)\nКогда:…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4998",
+      "ticket_url": "https://clck.ru/3XQvVc",
+      "is_demo": false
+    },
+    {
       "id": "web-2b37d9c9f2c4",
       "title": "Q for Quintessence",
       "date": "2027-01-03",
@@ -256,26 +217,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/1426",
       "ticket_url": "https://gotoparty.ru/promo/view/1426",
-      "is_demo": false
-    },
-    {
-      "id": "tg-742256aeedd4",
-      "title": "3 января встречаемся на масштабном фестивале",
-      "date": "2027-01-03",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Drum & Bass",
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "3 января встречаемся на масштабном фестивале\nGO DNB\nот\nTimeofnight DNB\nв\nклубе\nSound\n🔘\nНачинаем год правильно с мощным аудио-визуальным шоу и любимой музыкой от истоков британского андеграунда до современного звучания мировой сцены сразу на двух танцполах:\nХедлайнеры фестиваля:\nAPHRODITE\n(UK) - легенда мирового dnb-звучания\nENEI\n(UK)\nOzma\n/\nLowriderz\n/\nMC Smoky D\n/\nHoly Polly\n/\nPasha Nuts\n/\nTrash Talk\n2nd floor\nThematic\n/\nVein\n/\nMistwist\n/\nWellVally\n/\nSparks\n/\nNRJA\n/\nDj Quant\nБилеты:\ngodnb.ru\nСпециальная цена по промокоду\nTECHNOKALENDAR\n📍\nSO…",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4979",
-      "ticket_url": "https://t.me/timeofnight",
       "is_demo": false
     },
     {
@@ -371,6 +312,26 @@
       "source_channel": "@techno_kalendar",
       "source_url": "https://t.me/techno_kalendar/4988",
       "ticket_url": "https://m.16tons.ru/concert/2027-mind-vortex-05jan/",
+      "is_demo": false
+    },
+    {
+      "id": "tg-552da9ef83fb",
+      "title": "ASYLUM",
+      "date": "2027-01-05",
+      "time": "23:00",
+      "club": "ARMA",
+      "metro": "Дубровка",
+      "genres": [
+        "Hardcore",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "ASYLUM\nсостоится 5 января в клубе\nDEX\n!\nБилеты —\nhttps://t.me/QticketsBuyBot/buy?startapp=276557\nНаша первая вечеринка в 2027 году объединит пять шоукейсов:\nDUST\nиз Минска,\nBLACKOUT\n,\nNOT UNDERGROUND\n,\nREHAB\nи\nSUBVERSION\nиз Москвы.\nЭтой ночью на трёх танцполах выступят 35 артистов, которые представят различные грани электронной музыки — от гипнотического техно до хардкора.\nХедлайнерами события станут\nDIE+RICH\nи\nDRAAG\nиз Санкт-Петербурга, которые отыграют эксклюзивный B2B!\nARI\n[Беларусь]\nFRIERÈN\n[Беларусь]\nLINAFIRE\n[Беларусь]\nSIGNTONE\n[Белару…",
+      "source_channel": "@techno_kalendar",
+      "source_url": "https://t.me/techno_kalendar/4999",
+      "ticket_url": "https://t.me/QticketsBuyBot/buy?startapp=276557",
       "is_demo": false
     },
     {
@@ -490,25 +451,6 @@
       "is_demo": false
     },
     {
-      "id": "tg-ea4e1a2b556c",
-      "title": "ЗВЕРСТВО: \"НА СЛИЯНИИ ТЬМЫ И БЕТОНА\"",
-      "date": "2027-01-15",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Rave"
-      ],
-      "price": null,
-      "price_text": "Уточнять",
-      "bpm": "",
-      "description": "ЗВЕРСТВО: \"НА СЛИЯНИИ ТЬМЫ И БЕТОНА\"\nНИ КТО НЕ ЗНАЕТ ЧТО ЭТО!\nПока что!\nНовая команда! Новый город! Новая жизнь!\nМы не из тех кто обещает \"легендарный рейв\". Мы просто включаем, и смотрим, кто выдержит!\nЗа эксперимент будут отвечать:\nYFM\nTØXIC TØY\nLERROS\nAXONØFF\nDIANA DARK\nSSS\nREX RAWHEAD\nSPECIAL GUEST\n🗓\n15/01/27\n🕚\n23:00\nEnter: FREE + DONATION\nМосква\nБолотная набережная 7 с3\nТы либо с нами, либо узнаешь о нас позже.\nИз чужих сторис.\n😉",
-      "source_channel": "@techno_kalendar",
-      "source_url": "https://t.me/techno_kalendar/4974",
-      "ticket_url": "",
-      "is_demo": false
-    },
-    {
       "id": "web-b11621e6de58",
       "title": "Digital Emotions",
       "date": "2027-01-16",
@@ -563,28 +505,6 @@
       "source_channel": "gotoparty.ru",
       "source_url": "https://gotoparty.ru/promo/view/5",
       "ticket_url": "https://gotoparty.ru/promo/view/5",
-      "is_demo": false
-    },
-    {
-      "id": "web-1c325c4480d7",
-      "title": "Monasterio",
-      "date": "2027-02-09",
-      "time": "23:00",
-      "club": "Москва (площадка уточняется)",
-      "metro": "Москва",
-      "genres": [
-        "Uptempo",
-        "Hardcore",
-        "Industrial",
-        "Rave"
-      ],
-      "price": 2000,
-      "price_text": "от 2 000 ₽",
-      "bpm": "",
-      "description": "11.01.2024 в 19:38\nMonasterio\nПромокоманда\nг Москва\nот 2000 ₽\nсобытие\nMonasterio Season 2024 Opening\n09 февраля 2024\n23:00\nMonasterio ворвется в 2024 год большим московским ивентом MONASTERIO SEASON 2024 OPENING, который пройдет 9 февраля.\nМейн задышит сетом одного из триумфаторов Monasterio 10 Years — лучшего ивента 2023 года — Volunt Barbati, который за последний...\nGemüt\n,\nIgor Starshinov\n,\nkyk\n,\nMrac\n,\nRoks\n+2 artist\ntechno\nspeedcore\nhardc…",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/promo/view/868",
-      "ticket_url": "https://gotoparty.ru/promo/view/868",
       "is_demo": false
     },
     {
@@ -683,28 +603,6 @@
       "is_demo": false
     },
     {
-      "id": "web-b3b05470ceaf",
-      "title": "RNDM",
-      "date": "2027-03-15",
-      "time": "22:00",
-      "club": "RNDM",
-      "metro": "Курская",
-      "genres": [
-        "Hard Techno",
-        "Uptempo",
-        "Hardcore",
-        "Rave"
-      ],
-      "price": 1000,
-      "price_text": "от 1 000 ₽",
-      "bpm": "",
-      "description": "06.03.2024 в 12:33\nRNDM\nБар\nг Москва\nот 1000 ₽\nсобытие\n△EKA▽ANCE\n15 марта 2024\n22:00\nКоманда Декаденс открывает весенний сезон в Рандоме: новый балетный техно-перформанс, музыкальная оттепель и разгон пульса в такт ускоренной бочки в свежей хард-техно программе...\nNastya Zimens\n,\nGemüt\ntechno\nhardcoretechno\nhardtechno\nspeedcore\n0\n0\n0",
-      "source_channel": "gotoparty.ru",
-      "source_url": "https://gotoparty.ru/place/view/885",
-      "ticket_url": "https://gotoparty.ru/place/view/885",
-      "is_demo": false
-    },
-    {
       "id": "tg-a90c8349c462",
       "title": "За последние годы итальянский MRC цементировал звание сильнейшего промоутера Итали…",
       "date": "2027-03-20",
@@ -723,6 +621,599 @@
       "source_channel": "@monasteriomoscow",
       "source_url": "https://t.me/monasteriomoscow/7493",
       "ticket_url": "https://xceed.me/en/foligno/event/monasterio-presented-by-mrc/257702/channel/mrc-ra",
+      "is_demo": false
+    },
+    {
+      "id": "web-213775b3bd84",
+      "title": "GMB PROMO",
+      "date": "2027-05-15",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hardcore",
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "05.05.2026 в 09:08\nGMB PROMO\nПромокоманда\nг Москва\nFREE\nсобытие\nБасс Аттак\n15 мая 2026\n23:00\nПриготовьтесь к самой эпичной ночи этой весны, где мир разделится на две мощные звуковые арены! Мы объединяем силу DNB и TECHNO, чтобы создать незабываемое путешествие для каждого любителя электронной музыки. Это будет БАСС АТТАК, который вы не забудете!...\ntechno\nneurofunk\nhardcoretechno\ndnb\n+\n1\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6739",
+      "ticket_url": "https://gotoparty.ru/promo/view/6739",
+      "is_demo": false
+    },
+    {
+      "id": "web-ff01bb12ee9f",
+      "title": "Monasterio",
+      "date": "2027-08-07",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 3200,
+      "price_text": "от 3 200 ₽",
+      "bpm": "",
+      "description": "30.06.2026 в 15:41\nMonasterio\nПромокоманда\nг Москва\nот 3200 ₽\nсобытие\nMonasterio Hard Night 2026\n07 августа 2026\n23:00\nMONAS✚ERIO HARD NIGHT 2026 призовет 7 августа в Москву новых и старых героев европейского хардтехно – пылкого итальянца GIANNI DI BERNARDO и своего любимца, венгра BANDEE. \nСамым ожидаемым дебютом большой сцены станет SØRENGA из Словакии, который...\nkyk\n,\nMrac\n,\nAlod\n,\nUnbalance\n,\nYaroslav Lebedinskiy\ntechno\nhardtechno\nhardcor…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/868",
+      "ticket_url": "https://gotoparty.ru/promo/view/868",
+      "is_demo": false
+    },
+    {
+      "id": "web-6b22dbf201d3",
+      "title": "БАУНС",
+      "date": "2027-08-30",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Uptempo",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 1700,
+      "price_text": "от 1 700 ₽",
+      "bpm": "",
+      "description": "26.08.2024 в 16:16\nБАУНС\nНочной клуб\nг Москва\nот 1700 ₽\nсобытие\nAsylum Reload\n30 августа 2024\n22:00\nAsylum Reload содрогнёт землю громким возвращением и фееричным составом хедлайнеров.\n30 августа на двух сценах клуба БАУНС произойдет самое мощное завершение этого лета. На этот раз мы приготовили небывалый состав артистов от уже полюбившихся резидентов Asylum до иностранных...\ntechno\nspeedcore\nhardcoretechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/5681",
+      "ticket_url": "https://gotoparty.ru/place/view/5681",
+      "is_demo": false
+    },
+    {
+      "id": "web-b5f5f47edb95",
+      "title": "RNDM",
+      "date": "2027-09-13",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Hard Techno",
+        "Uptempo",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 750,
+      "price_text": "от 750 ₽",
+      "bpm": "",
+      "description": "20.08.2024 в 13:27\nRNDM\nБар\nг Москва\nот 750 ₽\nсобытие\nZloba Friday 13\n13 сентября 2024\n23:00\nВ эту ночь «Злоба» снова выпустит на свободу свои истинные черты — безжалостные, беспощадные. В том самом переулке Москвы, где даже луна во время «Злобы» боится светить, состоится ночь, которая запомнится не только резким звуком хард-техно, но и...\nGemüt\n,\nZaur Gapienko\ntechno\nspeedcore\nhardcoretechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "web-4f386dbf8af7",
+      "title": "СИНDИКАТ",
+      "date": "2027-11-13",
+      "time": "20:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Hardcore",
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "22.10.2026 в 17:13\nСИНDИКАТ\nПромокоманда\nг Москва\nFREE\nсобытие\nСинdикат\n13 ноября 2026\n20:00\nЭй, народ! На связи СИНDИКАТ! \nСоскучились? Мы точно — не могли дождаться этого момента. А повод для встречи — просто отличный: у нашей любимой подруги и коллеги по цеху,  Полины NEUROBI, день рождения. Давайте отметим вместе — будет нереально круто...\nPsykoteknology\n,\nBIPOLAR\nhardcore\nhardtechno\ndrumandbass\ndnb\n+\n1\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6800",
+      "ticket_url": "https://gotoparty.ru/promo/view/6800",
+      "is_demo": false
+    },
+    {
+      "id": "web-85fa773f7a9a",
+      "title": "Extreme team",
+      "date": "2027-11-14",
+      "time": "23:00",
+      "club": "Урбан",
+      "metro": "Дмитровская",
+      "genres": [
+        "Uptempo",
+        "Hardcore"
+      ],
+      "price": 2200,
+      "price_text": "от 2 200 ₽",
+      "bpm": "",
+      "description": "20.10.2026 в 21:37\nExtreme team\nПромокоманда\nг Москва\nот 2200 ₽\nсобытие\nKonflict 2.0\n14 ноября 2026\n23:00\nСигнал принят. Две силы входят в зону столкновения. 14 ноября клуб Урбан станет эпицентром продолжения космической битвы MOSCOW MADNESS Konflict 2.0 за музыкальное господство московской сцены и Резонанс!\nИменно вы решите, кто уйдет с победой, а...\nGuyver\n,\nRevolxist\n,\nThe Hammerz\n,\nMC B-Kicker\n,\nKibo\nhardcore\nuptempo\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2776",
+      "ticket_url": "https://gotoparty.ru/promo/view/2776",
+      "is_demo": false
+    },
+    {
+      "id": "web-8695e58c28da",
+      "title": "Бар «Край»",
+      "date": "2027-11-20",
+      "time": "20:55",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hardcore",
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 800,
+      "price_text": "от 800 ₽",
+      "bpm": "",
+      "description": "09.11.2026 в 20:55\nБар «Край»\nБар\nг Москва\nот 800 ₽\nсобытие\nКамерная вечеринка\n20 ноября 2026\n21:00\nСамая мультижанровая вечеринка года в баре \"Край\", построенном вокруг русских мотивов. Каждый год (и один раз в год) мы празднуем день рождения Jeny Power (CEO & founder проекта ГРЯДЁТ) в таком вот свободном формате, где каждый артист играет, что...\nJeny Power\n,\nAnton Borin\ntechno\nelectro\nhardcore\ndrumandbass\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6541",
+      "ticket_url": "https://gotoparty.ru/place/view/6541",
+      "is_demo": false
+    },
+    {
+      "id": "web-5a4afb55dbd1",
+      "title": "Synesthesia",
+      "date": "2027-11-20",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Hard Techno",
+        "Hardcore",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 1999,
+      "price_text": "от 1 999 ₽",
+      "bpm": "",
+      "description": "15.10.2026 в 00:17\nSynesthesia\nПромокоманда\nг Москва\nот 1999 ₽\nсобытие\nEctogenesis\n20 ноября 2026\n23:00\n20 ноября клуб DEX превратится в единый живой организм. Четыре пространства — четыре стадии формирования новой жизни, где каждый гость станет активной клеткой биологической матрицы. важной частью ночи станет мощный шоукейс KONTRKULT, а масштабная...\nPoima\n,\nXandr.vasiliev\n,\npeach touch\n,\nGuyver\n+2 artist\ntechno\nidm\nebm\nhardtechno\nhardcore\n+…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6306",
+      "ticket_url": "https://gotoparty.ru/promo/view/6306",
+      "is_demo": false
+    },
+    {
+      "id": "web-69b1d1084045",
+      "title": "Signal",
+      "date": "2027-11-21",
+      "time": "21:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": 3400,
+      "price_text": "от 3 400 ₽",
+      "bpm": "",
+      "description": "04.11.2026 в 22:38\nSignal\nФестиваль\nг Москва\nот 3400 ₽\nсобытие\nSignal City\n21 ноября 2026\n21:00\nФестиваль открывает новый жизненный цикл в уникальной локации в центре Москвы. Пять десятков артистов, шесть сцен и два дня музыки в лабиринтах дворца культуры завода «Серп и молот»...\nGescu\n,\nShadowax\n,\nAbelle\n,\nAsenssia\n+28 artist\ntechno\nminimal\nhouse\nwitchhouse\nbreakbeat\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/508",
+      "ticket_url": "https://gotoparty.ru/promo/view/508",
+      "is_demo": false
+    },
+    {
+      "id": "web-daf2def8f2ef",
+      "title": "событие",
+      "date": "2027-11-21",
+      "time": "23:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Hard Techno",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 2200,
+      "price_text": "от 2 200 ₽",
+      "bpm": "",
+      "description": "20.10.2026 в 22:44\nDex\nАрт пространство\nг Москва\nот 2200 ₽\nсобытие\nAsylum 4 years\n21 ноября 2026\n23:00\nASYLUM 4 YEARS состоится 21 ноября в клубе DEX!\nНа нашем дне рождения выступят 5 артистов из-за рубежа, а шоукейсы представят DELIRIUM CHAMBER с Кипра, HARD LINE, MASTERWIDE и SMENA.HARD.STAGE из Санкт-Петербурга, LOGOVO из Владимира, SOLID SIGN...\nAltruck\n,\nBloodFire\ntechno\nhardgroovetechno\nhardtechno\nhardcore\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6485",
+      "ticket_url": "https://gotoparty.ru/place/view/6485",
+      "is_demo": false
+    },
+    {
+      "id": "web-f5b78b281eef",
+      "title": "Zaur Gapienko Dj / продюсер",
+      "date": "2027-11-27",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": 1600,
+      "price_text": "от 1 600 ₽",
+      "bpm": "",
+      "description": "24.11.2026 в 17:15\nZaur Gapienko\nDj / продюсер\nот 1600 ₽\nсобытие\nVampatmo\n27 ноября 2026\n23:00\nКаждый год холодный воздух всё настойчивее врезается в лёгкие, и каждый год это значит одно: тьма зовёт нас обратно, а имя ей VAMPATMO. \nОт [vamp] и [atmo]\nВечеринка о мире, где красота и риск живут рядом, а ночь особенно пестрит...\nСpsl\n,\nZaur Gapienko\ntechno\nidm\nhardtechno\nacidtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/6146",
+      "ticket_url": "https://gotoparty.ru/artist/view/6146",
+      "is_demo": false
+    },
+    {
+      "id": "web-60bc0dcfb017",
+      "title": "BIPOLAR",
+      "date": "2027-11-28",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "20.11.2026 в 23:28\nBIPOLAR\nDj / продюсер\nг Москва\nFREE\nсобытие\nСИНDИКАТ\n28 ноября 2026\n22:00\nЭй, народ!  На связи СИНDИКАТ! Мы готовим новую вечеринку в стиле techno / hard techno.\nБерите друзей и свое самое отвязное настроение – ведь лучшие тусовки рождаются вместе! До встречи на танцполе!...\nBIPOLAR\n,\nPsykoteknology\ntechno\nhardtechno\n1\n0\n1",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/6740",
+      "ticket_url": "https://gotoparty.ru/artist/view/6740",
+      "is_demo": false
+    },
+    {
+      "id": "web-0c51254f1b9a",
+      "title": "System108",
+      "date": "2027-11-28",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Rave",
+        "Hardcore"
+      ],
+      "price": 4000,
+      "price_text": "от 4 000 ₽",
+      "bpm": "",
+      "description": "24.11.2026 в 00:34\nSystem108\nПромокоманда\nг Москва\nот 4000 ₽\nсобытие\nPolice in Paris в Москве\n28 ноября 2026\n23:00\nВ одной афише сошлись белорусское хард-техно Police in Paris, уфимский хаус с вкраплениями хип-хопа ЛАУД, Roma Hard с его жёсткой версией «рваных джинсов» и Shalze, который собирает шранц-сеты.\nЕсли хочется угадать, чьё имя мы оставили за кадром,...\nЛАУД\nhardtechno\nelectro\nbreakbeat\nacidhouse\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/570",
+      "ticket_url": "https://gotoparty.ru/promo/view/570",
+      "is_demo": false
+    },
+    {
+      "id": "web-74b4ad1591ed",
+      "title": "mmm-Drop?",
+      "date": "2027-11-28",
+      "time": "23:30",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 500,
+      "price_text": "от 500 ₽",
+      "bpm": "",
+      "description": "13.11.2026 в 16:57\nmmm-Drop?\nПромокоманда\nг Москва\nот 500 ₽\nсобытие\nМинистерство ломаного бита x mmm-Drop?\n28 ноября 2026\n23:30\nДве команды, две сцены и одна ночь, посвященная ломаным ритмам и андерграундной музыке...\nDJ Dan\n,\nUntrue\ndrumandbass\njungle\nbreaks\nbreakbeat\ndnb\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6698",
+      "ticket_url": "https://gotoparty.ru/promo/view/6698",
+      "is_demo": false
+    },
+    {
+      "id": "web-3349ac79e370",
+      "title": "Свобода",
+      "date": "2027-11-28",
+      "time": "23:50",
+      "club": "Свобода",
+      "metro": "Дмитровская",
+      "genres": [
+        "Uptempo",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 1900,
+      "price_text": "от 1 900 ₽",
+      "bpm": "",
+      "description": "22.10.2026 в 21:24\nСвобода\nКонцертная площадка\nг Москва\nот 1900 ₽\nсобытие\nСлавянский рейв\n28 ноября 2026\n23:50\nМульти-форматный фестиваль электронной музыки в славянско-скандинавской эстетике и атмосфере.\nМы открываем портал между тяжелым рейвом и высоким искусством, и представим вам первую в мире рейв-ораторию, где хардкор-кик и хор из 100 + человек...\nGuyver\n,\nKibo\n,\nUltarior\n,\nRevolxist\n,\nA-Bomb\nhardcore\nhardbass\nhardstyle\nuptempo\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6556",
+      "ticket_url": "https://gotoparty.ru/place/view/6556",
+      "is_demo": false
+    },
+    {
+      "id": "web-4aff3182d717",
+      "title": "fābula HQ",
+      "date": "2027-12-04",
+      "time": "23:00",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 1400,
+      "price_text": "от 1 400 ₽",
+      "bpm": "",
+      "description": "09.11.2026 в 20:39\nfābula HQ\nАрт пространство\nг Москва\nот 1400 ₽\nсобытие\nWires\n04 декабря 2026\n23:00\nМы долго ждали правильного момента и идеальной локации, чтобы снова сойтись в едином ритме. Индустриальные стены, бетон, темнота. Пространство Fābula HQ на «Кристалле» с его брутальными промышленными масштабами буквально создано для этой ночи.\nВас ждет аудиовизуальный...\nfuturebass\nwitchhouse\nhardcore\nhappyhardcore\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6332",
+      "ticket_url": "https://gotoparty.ru/place/view/6332",
+      "is_demo": false
+    },
+    {
+      "id": "web-8cb1a5d3e1aa",
+      "title": "Kelayx Dj / продюсер г Балашиха",
+      "date": "2027-12-05",
+      "time": "19:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "09.11.2026 в 19:35\nKelayx\nDj / продюсер\nг Балашиха\nFREE\nсобытие\nПрешас\n05 декабря 2026\n19:00\nЗакрываем 2026 год громко. Завезём вам декабрьский годный грув, синтез и пару лишних килограммов баса. Последняя вечеринка - не пропусти финальный замес. Встречаемся на танцполе в 19:00...\nDj Puza TGK\n,\nKelayx\n,\nAnton Make\n,\nNeinzge\n,\nGogen\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/4228",
+      "ticket_url": "https://gotoparty.ru/artist/view/4228",
+      "is_demo": false
+    },
+    {
+      "id": "web-515a5e917d75",
+      "title": "Prodigy Con Family",
+      "date": "2027-12-05",
+      "time": "21:00",
+      "club": "DEX",
+      "metro": "Волгоградский проспект",
+      "genres": [
+        "Drum & Bass",
+        "Rave"
+      ],
+      "price": 2900,
+      "price_text": "от 2 900 ₽",
+      "bpm": "",
+      "description": "10.11.2026 в 03:12\nProdigy Con Family\nФестиваль\nг Москва\nот 2900 ₽\nсобытие\nRavers Con\n05 декабря 2026\n21:00\nRavers Con — масштабный фестиваль электронной музыки в Москве! От создателей нашумевшего Prodigy Con!\n5 декабря московский клуб DEX превратится в эпицентр рейв-культуры! 9 часов музыки, 3 танцпола, 20 артистов и атмосфера настоящего...\nLeeroy Thornhill\n,\nFonarev\n,\nLady Waks\n,\nMIZO\n+6 artist\nbreakbeat\ndrumnbass\ndrumandbass\nbreaks\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6230",
+      "ticket_url": "https://gotoparty.ru/promo/view/6230",
+      "is_demo": false
+    },
+    {
+      "id": "web-29ee9b9fefff",
+      "title": "fābula HQ",
+      "date": "2027-12-05",
+      "time": "22:00",
+      "club": "fābula HQ",
+      "metro": "Курская / Бауманская",
+      "genres": [
+        "Hard Techno",
+        "Rave"
+      ],
+      "price": 1500,
+      "price_text": "от 1 500 ₽",
+      "bpm": "",
+      "description": "10.11.2026 в 03:26\nfābula HQ\nАрт пространство\nг Москва\nот 1500 ₽\nсобытие\nЛКМ\n05 декабря 2026\n22:00\nВосемь лет ростовская публика проверяла, насколько круто мы делаем вечеринки. Пора признать — круто.\nТеперь пришло время Москве нас тоже затестить. 5 декабря — первая самостоятельная вечеринка ЛКМ в столице. Везём с собой друзей, музыку, немного...\nWelleW\n,\nAbelle\n,\nMark S\n,\nNikita Zabelin\n+2 artist\ntechno\ntrance\nidm\nhardtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6332",
+      "ticket_url": "https://gotoparty.ru/place/view/6332",
+      "is_demo": false
+    },
+    {
+      "id": "web-ce509731c20c",
+      "title": "RNDM",
+      "date": "2027-12-05",
+      "time": "23:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Hard Techno",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 1350,
+      "price_text": "от 1 350 ₽",
+      "bpm": "",
+      "description": "02.12.2026 в 14:45\nRNDM\nБар\nг Москва\nот 1350 ₽\nсобытие\nVolya\n05 декабря 2026\n23:00\nДебютная вечеринка команды VOLYA в RNDM. В лайнапе APOLLINARIS, бэк-ту-бэк HORNY и VASILII VOLCHOK, гость из Петербурга KATSURA, лайв VOLCHIY VOY, LAVIA, STEPAN BORIN и VASI RAVE.\nОрганизаторы о вечеринке:\n«мы так долго ждали этот момент.. наша...\nKatsura\n,\nHorny\n,\nStepan Borin\ntechno\nhardtechno\nidm\nindustrialtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/885",
+      "ticket_url": "https://gotoparty.ru/place/view/885",
+      "is_demo": false
+    },
+    {
+      "id": "web-6a64229b8dc7",
+      "title": "Not Underground",
+      "date": "2027-12-05",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Hardcore",
+        "Rave"
+      ],
+      "price": 3100,
+      "price_text": "от 3 100 ₽",
+      "bpm": "",
+      "description": "30.12.2026 в 00:11\nNot Underground\nПромокоманда\nг Москва\nот 3100 ₽\nсобытие\nАсайсум\n05 декабря 2026\n23:00\nПервая вечеринка Asylum в 2027 объединит пять шоукейсов: Dust из Минска, Blackout, Not Underground, Rehab и Subversion из Москвы.\n35 диджеев на трёх танцполах представят от гипнотического техно до хардкора. Ждём эксклюзивный бэк-ту-бэк Die+Rich и...\nDraag\ntechno\nhardtechno\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6056",
+      "ticket_url": "https://gotoparty.ru/promo/view/6056",
+      "is_demo": false
+    },
+    {
+      "id": "web-7524e4a8b116",
+      "title": "Monasterio",
+      "date": "2027-12-11",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Hard Techno",
+        "Schranz",
+        "Industrial",
+        "Rave"
+      ],
+      "price": 3200,
+      "price_text": "от 3 200 ₽",
+      "bpm": "",
+      "description": "04.11.2026 в 01:21\nMonasterio\nПромокоманда\nг Москва\nот 3200 ₽\nсобытие\nMonasterio Season 2026 Closing\n11 декабря 2026\n23:00\nMonasterio представляет танцевальное фаталити года – 11 декабря в Москве. Провожать год булут празднично в компании десятка зарубежных артистов из Нидерландов, Италии, Германии, Испании, Франции, Уругвая, Эквадора, Чили, Колумбии и сильнейших...\nkyk\n,\nYaroslav Lebedinskiy\n,\nMrac\n,\nGemüt\ntechno\nhardtechno\nshranz\ndarktechno…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/868",
+      "ticket_url": "https://gotoparty.ru/promo/view/868",
+      "is_demo": false
+    },
+    {
+      "id": "web-b3c425832d1c",
+      "title": "Hespermen",
+      "date": "2027-12-12",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 3000,
+      "price_text": "от 3 000 ₽",
+      "bpm": "",
+      "description": "11.11.2026 в 20:54\nHespermen\nDj / продюсер\nг Москва\nот 3000 ₽\nсобытие\nPrivate Persons X\n12 декабря 2026\n23:00\nДолгожданный юбилей — нашему лейблу исполняется 10 лет.\nЦелая декада, которую сложно уместить в несколько строк. За это время менялись города, пространства, поколения и контекст вокруг, но кое-что оставалось неизменным: собственный курс, стиль,...\nDiana Napirelly\n,\nLocked Club\n,\nPoima\n+4 artist\nelectropunk\nebm\nelectro\nelectroclash\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/artist/view/3805",
+      "ticket_url": "https://gotoparty.ru/artist/view/3805",
+      "is_demo": false
+    },
+    {
+      "id": "web-569edfe711fe",
+      "title": "KOS.MOS.MUSIC / Русский Космос",
+      "date": "2027-12-18",
+      "time": "20:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": null,
+      "price_text": "Уточнять",
+      "bpm": "",
+      "description": "11.11.2026 в 14:13\nKOS.MOS.MUSIC / Русский Космос\nЛейбл\nг Москва\nFREE\nсобытие\nКос.Мос.Митинг: Корпоратив\n18 декабря 2026\n20:00\nКос.Мос.Митинг: Корпоратив Бар Край, 18 декабря.\n \nГод подходит к концу и мы объявляем свой корпоратив! Достойно проводим 2026 и с новыми идеями и устремлениями двинемся в Новый 2027 Год!\nКак обычно, будет работать два танцпола: один - днб/джангл,...\nElectrosoul System\n,\nAnna Sunnet\n,\nChillhomers\n+2 artist\ndnb\ntechstep…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6560",
+      "ticket_url": "https://gotoparty.ru/promo/view/6560",
+      "is_demo": false
+    },
+    {
+      "id": "web-67a59dea2d60",
+      "title": "internetghetto",
+      "date": "2027-12-18",
+      "time": "23:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Uptempo",
+        "Hardcore"
+      ],
+      "price": 2300,
+      "price_text": "от 2 300 ₽",
+      "bpm": "",
+      "description": "17.11.2026 в 01:21\ninternetghetto\nЛейбл\nг Москва\nот 2300 ₽\nсобытие\nСКТБ X Galaxydrome\n18 декабря 2026\n23:00\nСпециальный гость вечеринки — основательница японского лейбла perfecteducation.hardcore и звезда хардкор-сцены Миюки Омура, которая выступит на сцене GALAXYDROME.\nВажно! Событие переносится на 18 декабря.\nВсе ранее приобретённые билеты остаются...\nBroosnica\n,\nMetelitsa\n,\nSummer of Haze\n,\nAL-90\n+4 artist\nhardcore\nhappyhardcore\nuptempo\nwit…",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/6690",
+      "ticket_url": "https://gotoparty.ru/promo/view/6690",
+      "is_demo": false
+    },
+    {
+      "id": "web-3b1f18b32d98",
+      "title": "Applique",
+      "date": "2027-12-25",
+      "time": "22:00",
+      "club": "Москва (площадка уточняется)",
+      "metro": "Москва",
+      "genres": [
+        "Industrial",
+        "Rave"
+      ],
+      "price": 1000,
+      "price_text": "от 1 000 ₽",
+      "bpm": "",
+      "description": "19.11.2026 в 20:24\nApplique\nЛейбл\nг Москва\nот 1000 ₽\nсобытие\nПредновогодний Бал\n25 декабря 2026\n22:00\n25 декабря приглашаем вас на предновогодний бал для всех знаков зодиака — в преддверии наступающего 2027.\n \nApplique подготовил большой новогодний сюрприз и приглашает на встречу Красной Огненной Лошади с Красной Огненной Козой в индустриальном...\nShapovalov\n,\nRaumtester\n,\nSÉXXXSTASY\n+5 artist\ntechno\nidm\nelectro\nebm\nbass\ntrance\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/2429",
+      "ticket_url": "https://gotoparty.ru/promo/view/2429",
+      "is_demo": false
+    },
+    {
+      "id": "web-88c7ccf9815c",
+      "title": "Pravda",
+      "date": "2027-12-26",
+      "time": "20:45",
+      "club": "PRAVDA",
+      "metro": "Нагатинская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 1130,
+      "price_text": "от 1 130 ₽",
+      "bpm": "",
+      "description": "11.11.2026 в 20:45\nPravda\nКонцертная площадка\nг Москва\nот 1130 ₽\nсобытие\nJungle Planet Festival 9\n26 декабря 2026\n23:30\nФестиваль Jungle Planet возвращается в Москву с девятым эпизодом, который пройдёт 26 декабря 2026 г. в клубе «ПРАВДА»...\nGreen Vibes\n,\nКоля Маню\n,\nSteppa Style\n,\nNoiz\n+5 artist\njungle\ndrumandbass\ndnb\ndrumnbass\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/684",
+      "ticket_url": "https://gotoparty.ru/place/view/684",
+      "is_demo": false
+    },
+    {
+      "id": "web-38452f347a8d",
+      "title": "Clockwork Heads",
+      "date": "2027-12-26",
+      "time": "22:00",
+      "club": "RNDM",
+      "metro": "Курская",
+      "genres": [
+        "Drum & Bass"
+      ],
+      "price": 700,
+      "price_text": "от 700 ₽",
+      "bpm": "",
+      "description": "21.12.2026 в 22:56\nClockwork Heads\nПромокоманда\nг Москва\nот 700 ₽\nсобытие\nClockwork Heads x Вертикаль Soundsystem\n26 декабря 2026\n22:00\nCLOCKWORK HEADS x ВЕРТИКАЛЬ SOUNDSYSTEM\nСовместная вечеринка Clockwork Heads и Вертикаль Soundsystem в RNDM. Джангл и драм-н-бэйс...\nLAUNCH\n,\nMOZDJ\n,\nSchelkunov\n,\nWinick\n,\nDoc\n,\nGrey\ndrumandbass\ndnb\ndrumnbass\njungle\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/promo/view/5049",
+      "ticket_url": "https://gotoparty.ru/promo/view/5049",
+      "is_demo": false
+    },
+    {
+      "id": "web-eb0e33d71135",
+      "title": "Окта",
+      "date": "2027-12-31",
+      "time": "22:00",
+      "club": "Атмосфера",
+      "metro": "Шелепиха",
+      "genres": [
+        "Rave"
+      ],
+      "price": 2500,
+      "price_text": "от 2 500 ₽",
+      "bpm": "",
+      "description": "23.12.2026 в 12:40\nОкта\nБар\nг Москва\nот 2500 ₽\nсобытие\nНовый Год\n31 декабря 2026\n22:00\nПланы на Новый год: ужинаем в «Окте» в дружеской атмосфере с 22:00 под сет Даши Стиш — музыкального диггера и участницы дуэта «Кассиопея», поднимаем бокалы под бой курантов и лайв «Метрополитен» — пожалуй, самого эстетского и дикого гитарного...\nDenis Kostitsyn\n,\nRVBBT\n,\nVlas Leskin\n,\nDestroy\n+1 artist\nhouse\nelectro\nbreakbeat\nghetto\ntechno\n+\n0\n0\n0",
+      "source_channel": "gotoparty.ru",
+      "source_url": "https://gotoparty.ru/place/view/6843",
+      "ticket_url": "https://gotoparty.ru/place/view/6843",
       "is_demo": false
     }
   ]
